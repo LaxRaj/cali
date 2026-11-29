@@ -73,6 +73,14 @@
       "score": 87
     },
     {
+      "id": "exa",
+      "label": "Exa",
+      "type": "startup",
+      "degree": 12,
+      "website": "https://exa.ai",
+      "score": 90
+    },
+    {
       "id": "chariot claims",
       "label": "Chariot Claims",
       "type": "startup",
@@ -133,14 +141,6 @@
       "degree": 10,
       "website": "https://humynlabs.ai",
       "score": 80
-    },
-    {
-      "id": "exa",
-      "label": "Exa",
-      "type": "startup",
-      "degree": 10,
-      "website": "https://exa.ai",
-      "score": 81
     },
     {
       "id": "tako",
@@ -491,20 +491,20 @@
       "score": 79
     },
     {
-      "id": "miracly.ai",
-      "label": "Miracly.ai",
-      "type": "startup",
-      "degree": 6,
-      "website": "https://www.miracly.ai",
-      "score": 92
-    },
-    {
       "id": "mecka ai",
       "label": "Mecka AI",
       "type": "startup",
       "degree": 6,
       "website": "https://www.mecka.ai",
       "score": 71
+    },
+    {
+      "id": "miracly.ai",
+      "label": "Miracly.ai",
+      "type": "startup",
+      "degree": 6,
+      "website": "https://www.miracly.ai",
+      "score": 72
     },
     {
       "id": "one silicon chip photonics (oscp)",
@@ -653,6 +653,14 @@
       "degree": 5,
       "website": "https://www.kabilio.es",
       "score": 72
+    },
+    {
+      "id": "nextesy",
+      "label": "nextesy",
+      "type": "startup",
+      "degree": 5,
+      "website": "https://nextesy.com",
+      "score": 71
     },
     {
       "id": "guillaume miara",
@@ -1019,14 +1027,6 @@
       "score": 85
     },
     {
-      "id": "consus",
-      "label": "Consus",
-      "type": "startup",
-      "degree": 3,
-      "website": "https://consus.io",
-      "score": 67
-    },
-    {
       "id": "atlis health, llc",
       "label": "Atlis Health, LLC",
       "type": "startup",
@@ -1041,6 +1041,22 @@
       "degree": 3,
       "website": "https://qvyon.com",
       "score": 67
+    },
+    {
+      "id": "korben",
+      "label": "Korben",
+      "type": "startup",
+      "degree": 3,
+      "website": "https://www.korbenforpeople.com",
+      "score": 72
+    },
+    {
+      "id": "consus",
+      "label": "Consus",
+      "type": "startup",
+      "degree": 3,
+      "website": "https://consus.io",
+      "score": 72
     },
     {
       "id": "vishnu",
@@ -4948,16 +4964,6 @@
       }
     },
     {
-      "id": "tal broda",
-      "label": "Tal Broda",
-      "type": "person",
-      "degree": 1,
-      "role": "Advisor",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/talbroda/"
-      }
-    },
-    {
       "id": "tim silk",
       "label": "Tim Silk",
       "type": "person",
@@ -6953,6 +6959,44 @@
       }
     },
     {
+      "id": "tal broda",
+      "label": "Tal Broda",
+      "type": "person",
+      "degree": 1,
+      "role": "Advisor",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/talbroda/"
+      }
+    },
+    {
+      "id": "jeffrey wang",
+      "label": "Jeffrey Wang",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {}
+    },
+    {
+      "id": "william bryk",
+      "label": "William Bryk",
+      "type": "person",
+      "degree": 1,
+      "role": "Co‑founder/CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/william-bryk"
+      }
+    },
+    {
+      "id": "lucas goumarre",
+      "label": "Lucas Goumarre",
+      "type": "person",
+      "degree": 1,
+      "role": "Cofondateur",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/goumarrelucas"
+      }
+    },
+    {
       "id": "endgrate",
       "label": "Endgrate",
       "type": "org",
@@ -8689,6 +8733,48 @@
     {
       "id": "rbcx",
       "label": "RBCx",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "swisscom ventures",
+      "label": "Swisscom Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "hiag beteiligung holding ag",
+      "label": "HIAG Beteiligung Holding AG",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "fifth quarter ventures",
+      "label": "Fifth Quarter Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "herbert vc",
+      "label": "Herbert VC",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "look ai ventures",
+      "label": "Look AI Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "thierry andrieux",
+      "label": "Thierry Andrieux",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "bpifrance",
+      "label": "BPIFrance",
       "type": "org",
       "degree": 1
     },
@@ -17335,26 +17421,6 @@
       ]
     },
     {
-      "source": "benchmark",
-      "target": "exa",
-      "rel": "invested_in",
-      "evidence": "Series B funding round led by Benchmark",
-      "sources": [
-        {
-          "source_url": "https://exa.ai/blog/announcing-series-b",
-          "run_id": "20261028T122235Z",
-          "first_seen": "2026-10-28T12:26:24+00:00",
-          "last_seen": "2026-10-28T12:26:24+00:00"
-        },
-        {
-          "source_url": "https://www.startuphub.ai/ai-news/startup-news/2025/exa-raises-85m-to-build-a-search-engine-for-ais",
-          "run_id": "20261104T135833Z",
-          "first_seen": "2026-11-04T14:02:27+00:00",
-          "last_seen": "2026-11-04T14:02:27+00:00"
-        }
-      ]
-    },
-    {
       "source": "lightspeed",
       "target": "exa",
       "rel": "invested_in",
@@ -18838,26 +18904,6 @@
       "sources": [
         {
           "source_url": "https://techfundingnews.com/marble-imaging-6m-sovereign-satellite-imagery-spacex-launch/",
-          "run_id": "20261109T153423Z",
-          "first_seen": "2026-11-09T15:36:56+00:00",
-          "last_seen": "2026-11-09T15:36:56+00:00"
-        }
-      ]
-    },
-    {
-      "source": "tal broda",
-      "target": "exa",
-      "rel": "advises",
-      "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)",
-      "sources": [
-        {
-          "source_url": "https://exa.ai/blog/announcing-series-b",
-          "run_id": "20261028T122235Z",
-          "first_seen": "2026-10-28T12:26:24+00:00",
-          "last_seen": "2026-10-28T12:26:24+00:00"
-        },
-        {
-          "source_url": "https://siliconangle.com/2025/09/03/nvidia-backs-85m-round-ai-search-startup-exa/",
           "run_id": "20261109T153423Z",
           "first_seen": "2026-11-09T15:36:56+00:00",
           "last_seen": "2026-11-09T15:36:56+00:00"
@@ -22845,38 +22891,6 @@
       ]
     },
     {
-      "source": "will bryk",
-      "target": "exa",
-      "rel": "founded",
-      "evidence": "Will Bryk, CEO, and Jeff Wang, co‑founders of Exa",
-      "sources": [
-        {
-          "source_url": "https://exa.ai/blog/announcing-series-b",
-          "run_id": "20261028T122235Z",
-          "first_seen": "2026-10-28T12:26:24+00:00",
-          "last_seen": "2026-10-28T12:26:24+00:00"
-        },
-        {
-          "source_url": "https://www.silicon.co.uk/press-release/exa-raises-22mm-to-build-the-search-engine-for-ai",
-          "run_id": "20261101T125409Z",
-          "first_seen": "2026-11-01T12:57:45+00:00",
-          "last_seen": "2026-11-01T12:57:45+00:00"
-        },
-        {
-          "source_url": "https://www.startuphub.ai/ai-news/startup-news/2025/exa-raises-85m-to-build-a-search-engine-for-ais",
-          "run_id": "20261104T135833Z",
-          "first_seen": "2026-11-04T14:02:27+00:00",
-          "last_seen": "2026-11-04T14:02:27+00:00"
-        },
-        {
-          "source_url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-exa-to-power-ai-search",
-          "run_id": "20261124T171117Z",
-          "first_seen": "2026-11-24T17:13:43+00:00",
-          "last_seen": "2026-11-24T17:13:43+00:00"
-        }
-      ]
-    },
-    {
       "source": "jeff wang",
       "target": "exa",
       "rel": "cofounded",
@@ -25595,6 +25609,236 @@
           "run_id": "backfill-2026-11-28",
           "first_seen": "2026-11-13T14:14:03+00:00",
           "last_seen": "2026-11-28T16:46:41+00:00"
+        }
+      ]
+    },
+    {
+      "source": "swisscom ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hiag beteiligung holding ag",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fifth quarter ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "herbert vc",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "look ai ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "benchmark",
+      "target": "exa",
+      "rel": "invested_in",
+      "evidence": "Investors include Benchmark",
+      "sources": [
+        {
+          "source_url": "https://exa.ai/blog/announcing-series-b",
+          "run_id": "20261028T122235Z",
+          "first_seen": "2026-10-28T12:26:24+00:00",
+          "last_seen": "2026-10-28T12:26:24+00:00"
+        },
+        {
+          "source_url": "https://www.startuphub.ai/ai-news/startup-news/2025/exa-raises-85m-to-build-a-search-engine-for-ais",
+          "run_id": "20261104T135833Z",
+          "first_seen": "2026-11-04T14:02:27+00:00",
+          "last_seen": "2026-11-04T14:02:27+00:00"
+        },
+        {
+          "source_url": "https://startupintros.com/orgs/exa",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "will bryk",
+      "target": "exa",
+      "rel": "founded",
+      "evidence": "Will Bryk",
+      "sources": [
+        {
+          "source_url": "https://exa.ai/blog/announcing-series-b",
+          "run_id": "20261028T122235Z",
+          "first_seen": "2026-10-28T12:26:24+00:00",
+          "last_seen": "2026-10-28T12:26:24+00:00"
+        },
+        {
+          "source_url": "https://www.silicon.co.uk/press-release/exa-raises-22mm-to-build-the-search-engine-for-ai",
+          "run_id": "20261101T125409Z",
+          "first_seen": "2026-11-01T12:57:45+00:00",
+          "last_seen": "2026-11-01T12:57:45+00:00"
+        },
+        {
+          "source_url": "https://www.startuphub.ai/ai-news/startup-news/2025/exa-raises-85m-to-build-a-search-engine-for-ais",
+          "run_id": "20261104T135833Z",
+          "first_seen": "2026-11-04T14:02:27+00:00",
+          "last_seen": "2026-11-04T14:02:27+00:00"
+        },
+        {
+          "source_url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-exa-to-power-ai-search",
+          "run_id": "20261124T171117Z",
+          "first_seen": "2026-11-24T17:13:43+00:00",
+          "last_seen": "2026-11-24T17:13:43+00:00"
+        },
+        {
+          "source_url": "https://startupintros.com/orgs/exa",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tal broda",
+      "target": "exa",
+      "rel": "advises",
+      "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)",
+      "sources": [
+        {
+          "source_url": "https://exa.ai/blog/announcing-series-b",
+          "run_id": "20261028T122235Z",
+          "first_seen": "2026-10-28T12:26:24+00:00",
+          "last_seen": "2026-10-28T12:26:24+00:00"
+        },
+        {
+          "source_url": "https://siliconangle.com/2025/09/03/nvidia-backs-85m-round-ai-search-startup-exa/",
+          "run_id": "20261109T153423Z",
+          "first_seen": "2026-11-09T15:36:56+00:00",
+          "last_seen": "2026-11-09T15:36:56+00:00"
+        },
+        {
+          "source_url": "https://startupintros.com/orgs/exa",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jeffrey wang",
+      "target": "exa",
+      "rel": "founded",
+      "evidence": "Jeffrey Wang (Founder)",
+      "sources": [
+        {
+          "source_url": "https://startupintros.com/orgs/exa",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "william bryk",
+      "target": "exa",
+      "rel": "cofounded",
+      "evidence": "William Bryk (co‑founder/CEO)",
+      "sources": [
+        {
+          "source_url": "https://startupintros.com/orgs/exa",
+          "run_id": "20261129T151708Z",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:29+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lucas goumarre",
+      "target": "korben",
+      "rel": "cofounded",
+      "evidence": "Co‑founded by Goumarre in 2015, Korben develops control software...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-11-29",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:31+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thierry andrieux",
+      "target": "korben",
+      "rel": "invested_in",
+      "evidence": "TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-11-29",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:31+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "korben",
+      "rel": "invested_in",
+      "evidence": "BPIFrance contributed €2 million...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-11-29",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-11-29T15:18:31+00:00"
         }
       ]
     }

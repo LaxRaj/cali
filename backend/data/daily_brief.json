@@ -1,62 +1,76 @@
 {
-  "generated_at": "2026-11-28T15:16:35+00:00",
+  "generated_at": "2026-11-29T15:18:29+00:00",
   "findings": [
     {
-      "company_name": "Maple",
-      "core_product": "A privacy‑first AI chat and desktop assistant that runs user data inside encrypted trusted execution environments so the company never sees the raw data.",
+      "company_name": "nextesy",
+      "core_product": "AI‑based software that automates business administration for SMEs, freelancers and fiduciaries.",
       "tech_stack": [
-        "trusted execution environment (TEE)",
-        "open‑source LLMs (DeepSeek, Kimi, GLM, Inkling, Gemma, GPT‑OSS)",
-        "cloud infrastructure"
+        "AI agents",
+        "eOS",
+        "cloud"
       ],
-      "likely_bottleneck": "scaling secure, low‑latency inference inside TEEs while supporting multiple models",
-      "value_prop_pitch": "You could offload the heavy model serving to a Next.js edge layer that pre‑filters requests and caches vector embeddings, dramatically reducing the number of calls that need to hit the TEE. Then add a semantic search index so the AI only processes the most relevant context, cutting compute time and cost inside the secure enclave.",
+      "likely_bottleneck": "scaling the orchestration of AI agents while guaranteeing Swiss data‑privacy compliance",
+      "value_prop_pitch": "We can integrate a Next.js front‑end with a vector‑semantic search layer to instantly surface relevant financial documents, letting your AI agents work on clean, indexed data. This will cut latency and reduce the engineering effort needed to keep the system GDPR‑Swiss compliant as you scale.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$5.3M",
-      "hq": "Austin and San Francisco",
-      "website": "https://maple.ai",
-      "source_url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "discovered_at": "2026-11-28T15:15:16+00:00",
+      "funding_amount": "€9.48 million",
+      "hq": "Zurich",
+      "website": "https://nextesy.com",
+      "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "discovered_at": "2026-11-29T15:17:33+00:00",
       "source": "rss",
-      "score": 85,
+      "score": 71,
       "gaps": [
+        "founder",
+        "people profiles",
         "phone"
       ],
       "contact": {
-        "website": "https://maple.ai",
+        "website": "https://nextesy.com",
         "emails": [
           {
-            "value": "support@maple.ai",
-            "kind": "support",
-            "source_url": "https://maple.ai/"
+            "value": "customers@nextesy.com",
+            "kind": "person",
+            "source_url": "https://nextesy.com/en-ch/"
           }
         ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/trymapleai",
-          "linkedin": "https://www.linkedin.com/company/trymapleai",
-          "github": "https://github.com/MaplePrivacyLabs"
+          "linkedin": "https://www.linkedin.com/company/nextesy"
         },
         "contact_page": "",
         "product_access": [
           {
-            "label": "Pricing",
-            "url": "https://maple.ai/pricing"
+            "label": "Try for free",
+            "url": "https://app.nextesy.com/register?_orig_ref=%24direct&_landing=https%3A%2F%2Fnextesy.com%2Fen-ch%2F"
+          },
+          {
+            "label": "Try for free",
+            "url": "https://app.nextesy.com/register?_orig_ref=%24direct&_landing=https%3A%2F%2Fnextesy.com%2Fen-ch%2F404"
           }
         ],
         "pages_crawled": [
-          "https://maple.ai/",
-          "https://maple.ai/about"
+          "https://nextesy.com/en-ch/",
+          "https://nextesy.com/en-ch/404",
+          "https://nextesy.com/en-ch/404",
+          "https://nextesy.com/en-ch/404"
         ],
-        "enriched_at": "2026-11-28T15:15:51+00:00",
+        "enriched_at": "2026-11-29T15:18:00+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Astro",
-            "category": "framework"
+            "name": "Framer",
+            "category": "cms"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
           }
         ]
       },
@@ -64,108 +78,206 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 24 Nov 2026 21:19:52 +0000",
-          "seen_at": "2026-11-28T15:15:49+00:00"
+          "posted_at": "Fri, 27 Nov 2026 12:37:07 +0000",
+          "seen_at": "2026-11-29T15:17:56+00:00"
         }
       ],
-      "people": [
-        {
-          "name": "Mark Suman",
-          "role": "CEO & Co‑founder",
-          "org": "Maple",
-          "evidence": "“We wanted to build something that was not only encrypted but also could be proven, and that people could go look at the open‑source code…\" explains Maple co‑founder and CEO Mark Suman",
-          "linkedin": "https://www.linkedin.com/in/marksuman/",
-          "twitter": "https://x.com/marksuman",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
-        },
-        {
-          "name": "Anthony Ronning",
-          "role": "CTO & Co‑founder",
-          "org": "Maple",
-          "evidence": "His co‑founder, Anthony Ronning (CTO), has a background in defense tech, security, and networking.",
-          "linkedin": "https://www.linkedin.com/in/anthonyronning/",
-          "twitter": "https://x.com/anthonyronning",
-          "github": "https://github.com/AnthonyRonning",
-          "homepage": "",
-          "link_source": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
-        }
-      ],
+      "people": [],
       "edges": [
         {
-          "src": "Anthony Ronning",
-          "rel": "cofounded",
-          "dst": "Maple",
-          "evidence": "His co‑founder, Anthony Ronning (CTO)"
+          "src": "Swisscom Ventures",
+          "rel": "invested_in",
+          "dst": "nextesy",
+          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
         },
         {
-          "src": "Epic Ventures",
+          "src": "HIAG Beteiligung Holding AG",
           "rel": "invested_in",
-          "dst": "Maple",
-          "evidence": "The oversubscribed seed round was led by Epic Ventures"
+          "dst": "nextesy",
+          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
         },
         {
-          "src": "Draper Associates",
+          "src": "Fifth Quarter Ventures",
           "rel": "invested_in",
-          "dst": "Maple",
-          "evidence": "participation from Draper Associates"
+          "dst": "nextesy",
+          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
+        },
+        {
+          "src": "Herbert VC",
+          "rel": "invested_in",
+          "dst": "nextesy",
+          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
+        },
+        {
+          "src": "Look AI Ventures",
+          "rel": "invested_in",
+          "dst": "nextesy",
+          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
         }
       ]
     },
     {
-      "company_name": "each::labs",
-      "core_product": "A generative media platform offering an API that provides over 600 models for images, video, and audio, plus its own trained models.",
-      "tech_stack": [],
-      "likely_bottleneck": "Ensuring low‑latency, reliable inference at scale for multimodal generative models.",
-      "value_prop_pitch": "You can wrap your inference layer in a Next.js front‑end that caches embeddings and routes requests through a vector‑semantic search layer, eliminating the need for costly round‑trips to multiple model endpoints. This will push success rates to 100 % while shaving milliseconds off each request, letting you handle a million daily runs without over‑provisioning compute.",
+      "company_name": "Korben",
+      "core_product": "A robotics software and AI platform that enables fleets of service robots to operate autonomously.",
+      "tech_stack": [
+        "OVH Cloud",
+        "AI"
+      ],
+      "likely_bottleneck": "Scaling AI-driven fleet coordination while maintaining low-latency performance on French-hosted cloud infrastructure.",
+      "value_prop_pitch": "I can help you build a high‑performance dashboard with Next.js that surfaces real‑time robot telemetry and uses vector semantic search to instantly retrieve relevant AI models and logs. This will cut down the time your engineers spend hunting for the right data and let you scale your fleet faster.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$7M",
-      "hq": "San Francisco",
-      "website": "https://www.eachlabs.ai",
-      "source_url": "https://thenextweb.com/news/each-labs-seed-funding-ebrd-revo",
-      "discovered_at": "2026-11-28T15:15:16+00:00",
-      "source": "web",
-      "score": 91,
+      "funding_amount": "€10.2 million",
+      "hq": "Paris, France",
+      "website": "https://www.korbenforpeople.com",
+      "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "discovered_at": "2026-11-29T15:17:33+00:00",
+      "source": "rss",
+      "score": 72,
       "gaps": [
-        "tech stack",
+        "founder",
+        "email"
+      ],
+      "contact": {
+        "website": "https://www.korbenforpeople.com",
+        "emails": [],
+        "phones": [
+          {
+            "value": "+33188837355",
+            "kind": "main",
+            "source_url": "https://www.korbenforpeople.com/"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/korbenforpeople"
+        },
+        "contact_page": "https://www.korbenforpeople.com/contact/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.korbenforpeople.com/",
+          "https://www.korbenforpeople.com/contact/"
+        ],
+        "enriched_at": "2026-11-29T15:18:03+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Fri, 27 Nov 2026 10:18:05 +0000",
+          "seen_at": "2026-11-29T15:17:56+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Lucas Goumarre",
+          "role": "Cofondateur",
+          "org": "Korben",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/goumarrelucas",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.korbenforpeople.com/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Lucas Goumarre",
+          "rel": "cofounded",
+          "dst": "Korben",
+          "evidence": "Co‑founded by Goumarre in 2015, Korben develops control software..."
+        },
+        {
+          "src": "Thierry Andrieux",
+          "rel": "invested_in",
+          "dst": "Korben",
+          "evidence": "TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds..."
+        },
+        {
+          "src": "BPIFrance",
+          "rel": "invested_in",
+          "dst": "Korben",
+          "evidence": "BPIFrance contributed €2 million..."
+        }
+      ]
+    },
+    {
+      "company_name": "Exa",
+      "core_product": "An AI-native web search engine and API platform that provides semantically rich, structured data for large language models and AI applications.",
+      "tech_stack": [
+        "Python",
+        "Node.js",
+        "AWS",
+        "Kubernetes",
+        "embeddings",
+        "vector search",
+        "REST API"
+      ],
+      "likely_bottleneck": "scaling low‑latency vector similarity search across a constantly updating web index",
+      "value_prop_pitch": "I can integrate a Next.js front‑end with server‑side rendering to cache and prefetch your most common query embeddings, dramatically cutting latency for end‑users. Coupled with a dedicated vector semantic search layer, this will let Exa serve billions of AI‑driven requests while keeping response times sub‑second.",
+      "is_relevant": true,
+      "funding_stage": "Series B",
+      "funding_amount": "$85M",
+      "hq": "San Francisco",
+      "website": "https://exa.ai",
+      "source_url": "https://startupintros.com/orgs/exa",
+      "discovered_at": "2026-11-29T15:17:33+00:00",
+      "source": "web",
+      "score": 90,
+      "gaps": [
         "phone"
       ],
       "contact": {
-        "website": "https://www.eachlabs.ai",
+        "website": "https://exa.ai",
         "emails": [
           {
-            "value": "support@eachlabs.ai",
+            "value": "press@exa.ai",
+            "kind": "press",
+            "source_url": "https://exa.ai/contact"
+          },
+          {
+            "value": "support@exa.ai",
             "kind": "support",
-            "source_url": "https://www.eachlabs.ai/contact"
+            "source_url": "https://exa.ai/"
           }
         ],
         "phones": [],
         "socials": {
-          "github": "https://github.com/eachlabs",
-          "twitter": "https://x.com/eachlabs",
-          "linkedin": "https://www.linkedin.com/company/eachlabs"
+          "twitter": "https://x.com/exaailabs",
+          "linkedin": "https://www.linkedin.com/company/exa-ai",
+          "github": "https://github.com/exa-labs"
         },
-        "contact_page": "https://www.eachlabs.ai/contact",
+        "contact_page": "https://exa.ai/contact",
         "product_access": [
           {
-            "label": "Pricing",
-            "url": "https://www.eachlabs.ai/pricing"
+            "label": "Docs",
+            "url": "https://exa.ai/docs"
           },
           {
-            "label": "Docs",
-            "url": "https://docs.eachlabs.ai/introduction"
+            "label": "Pricing",
+            "url": "https://exa.ai/pricing"
+          },
+          {
+            "label": "Sign up API Dashboard",
+            "url": "https://dashboard.exa.ai/?exa_cta=nav_primary"
           }
         ],
         "pages_crawled": [
-          "https://www.eachlabs.ai/",
-          "https://www.eachlabs.ai/contact"
+          "https://exa.ai/",
+          "https://exa.ai/about",
+          "https://exa.ai/contact"
         ],
-        "enriched_at": "2026-11-28T15:16:12+00:00",
+        "enriched_at": "2026-11-29T15:18:12+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -175,12 +287,12 @@
             "category": "framework"
           },
           {
-            "name": "PostHog",
+            "name": "Google Analytics",
             "category": "analytics"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Vercel",
+            "category": "hosting"
           },
           {
             "name": "React",
@@ -192,348 +304,130 @@
         {
           "type": "funding",
           "source": "web",
-          "url": "https://thenextweb.com/news/each-labs-seed-funding-ebrd-revo",
+          "url": "https://startupintros.com/orgs/exa",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-11-28T15:15:49+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Eftal Yurtseven",
-          "role": "co-founder and CEO",
-          "org": "each::labs",
-          "evidence": "“Before generative media, if you couldn’t draw, you couldn’t show anyone what was in your head. Now you can, but only after fighting the tool for it,” said Eftal Yurtseven, co-founder and CEO of each::labs.",
-          "linkedin": "https://www.linkedin.com/in/eftalyurtseven",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
+          "seen_at": "2026-11-29T15:17:56+00:00"
         },
         {
-          "name": "Canberk Sinangil",
-          "role": "co-founder",
-          "org": "each::labs",
-          "evidence": "each::labs co-founders Eftal Yurtseven and Canberk Sinangil",
-          "linkedin": "https://www.linkedin.com/in/canberksinangil",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Eftal Yurtseven",
-          "rel": "founded",
-          "dst": "each::labs",
-          "evidence": "each::labs co-founders Eftal Yurtseven and Canberk Sinangil"
-        },
-        {
-          "src": "Canberk Sinangil",
-          "rel": "founded",
-          "dst": "each::labs",
-          "evidence": "each::labs co-founders Eftal Yurtseven and Canberk Sinangil"
-        },
-        {
-          "src": "Revo Capital",
-          "rel": "invested_in",
-          "dst": "each::labs",
-          "evidence": "Revo Capital and the European Bank for Reconstruction and Development (EBRD) co-leading the investment"
-        },
-        {
-          "src": "European Bank for Reconstruction and Development (EBRD)",
-          "rel": "invested_in",
-          "dst": "each::labs",
-          "evidence": "Revo Capital and the European Bank for Reconstruction and Development (EBRD) co-leading the investment"
-        },
-        {
-          "src": "Eftal Yurtseven",
-          "rel": "previously_at",
-          "dst": "Getir",
-          "evidence": "Yurtseven ran the data platform team at grocery delivery firm Getir before starting the company"
-        },
-        {
-          "src": "Eftal Yurtseven",
-          "rel": "previously_at",
-          "dst": "Insider",
-          "evidence": "starting the company with a fellow ex-Insider engineer"
-        }
-      ]
-    },
-    {
-      "company_name": "Nimble",
-      "core_product": "An AI‑powered platform that instantly converts web data into curated data tables for enterprise AI applications.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling high‑volume, reliable web data ingestion for enterprise customers.",
-      "value_prop_pitch": "We can wrap your ingestion UI in a fast, SEO‑friendly Next.js front‑end that lets you monitor and debug pipelines in real time. Then we’ll add a vector‑based semantic search layer so your agents can retrieve the right scraped records instantly, eliminating latency at scale.",
-      "is_relevant": true,
-      "funding_stage": "Series B",
-      "funding_amount": "$47M",
-      "hq": "New York",
-      "website": "https://www.nimble.com",
-      "source_url": "https://www.techtarget.com/searchdatamanagement/news/366639416/Web-data-curator-Nimble-secures-47M-to-fuel-growth",
-      "discovered_at": "2026-11-28T15:15:16+00:00",
-      "source": "web",
-      "score": 67,
-      "gaps": [
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.nimble.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "twitter": "https://x.com/nimble",
-          "linkedin": "https://www.linkedin.com/company/nimblecrm"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.nimble.com/pricing/"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.nimble.com/",
-          "https://www.nimble.com/",
-          "https://www.nimble.com/team"
-        ],
-        "enriched_at": "2026-11-28T15:16:28+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "WordPress",
-            "category": "cms"
-          },
-          {
-            "name": "Intercom",
-            "category": "support"
-          },
-          {
-            "name": "Mixpanel",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
+          "type": "launch",
           "source": "web",
-          "url": "https://www.techtarget.com/searchdatamanagement/news/366639416/Web-data-curator-Nimble-secures-47M-to-fuel-growth",
+          "url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-exa-to-power-ai-search",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-11-28T15:15:49+00:00"
+          "seen_at": "2026-11-24T17:12:52+00:00"
         }
       ],
       "people": [
         {
-          "name": "Uriel Knorovich",
-          "role": "Co‑founder and CEO",
-          "org": "Nimble",
-          "evidence": "Nimble plans to use the new funding to fuel continued improvement and expansion of its web data ingestion platform, according to Uriel Knorovich, the vendor’s co‑founder and CEO.",
-          "linkedin": "https://www.linkedin.com/in/urik",
+          "name": "Jeffrey Wang",
+          "role": "Founder",
+          "org": "Exa",
+          "evidence": "Jeffrey Wang (Founder)",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "William Bryk",
+          "role": "Co‑founder/CEO",
+          "org": "Exa",
+          "evidence": "William Bryk (co‑founder/CEO)",
+          "linkedin": "https://www.linkedin.com/in/william-bryk",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": "search"
+        },
+        {
+          "name": "Will Bryk",
+          "role": "Founder",
+          "org": "Exa",
+          "evidence": "Will Bryk",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Tal Broda",
+          "role": "Advisor",
+          "org": "Exa",
+          "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)",
+          "linkedin": "https://www.linkedin.com/in/talbroda/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         }
       ],
       "edges": [
         {
-          "src": "Uriel Knorovich",
+          "src": "Jeffrey Wang",
+          "rel": "founded",
+          "dst": "Exa",
+          "evidence": "Jeffrey Wang (Founder)"
+        },
+        {
+          "src": "William Bryk",
           "rel": "cofounded",
-          "dst": "Nimble",
-          "evidence": "Nimble plans to use the new funding to fuel continued improvement and expansion of its web data ingestion platform, according to Uriel Knorovich, the vendor’s co‑founder and CEO."
+          "dst": "Exa",
+          "evidence": "William Bryk (co‑founder/CEO)"
         },
         {
-          "src": "Norwest",
+          "src": "Benchmark",
           "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
+          "dst": "Exa",
+          "evidence": "Investors include Benchmark"
         },
         {
-          "src": "Databricks Ventures",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
+          "src": "Will Bryk",
+          "rel": "founded",
+          "dst": "Exa",
+          "evidence": "Will Bryk"
         },
         {
-          "src": "Target Global",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "Square Peg",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "Hetz Ventures",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "Slow Ventures",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "R‑Squared Ventures",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "J‑Ventures",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
-        },
-        {
-          "src": "InvestInData",
-          "rel": "invested_in",
-          "dst": "Nimble",
-          "evidence": "The Series B round... was led by Norwest and included investors Databricks Ventures, Target Global, Square Peg, Hetz Ventures, Slow Ventures, R‑Squared Ventures, J‑Ventures and InvestInData."
+          "src": "Tal Broda",
+          "rel": "advises",
+          "dst": "Exa",
+          "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)"
         }
       ]
-    },
-    {
-      "company_name": "Better Stack",
-      "core_product": "We are software builders at :heart: CEO is a software engineer, COO is a software engineer, and you guessed it, CTO is an engineer, too. We are engineers, making the tools we always wanted. If you love building amazing software, you're at t",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://betterstack.com",
-      "source_url": "https://news.ycombinator.com/item?id=50339853",
-      "discovered_at": "2026-11-28T15:15:49+00:00",
-      "source": "hiring",
-      "score": 36,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://betterstack.com",
-        "emails": [
-          {
-            "value": "hello@betterstack.com",
-            "kind": "general",
-            "source_url": "https://betterstack.com/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+16289003830",
-            "kind": "main",
-            "source_url": "https://betterstack.com/"
-          }
-        ],
-        "socials": {
-          "twitter": "https://x.com/betterstackhq",
-          "linkedin": "https://www.linkedin.com/company/betterstack",
-          "github": "https://github.com/BetterStackHQ"
-        },
-        "contact_page": "https://betterstack.com/contact",
-        "product_access": [
-          {
-            "label": "Documentation",
-            "url": "https://betterstack.com/docs/"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://betterstack.com/pricing"
-          },
-          {
-            "label": "Sign up",
-            "url": "https://betterstack.com/users/sign-up"
-          }
-        ],
-        "pages_crawled": [
-          "https://betterstack.com/",
-          "https://betterstack.com/about",
-          "https://betterstack.com/team",
-          "https://betterstack.com/contact"
-        ],
-        "enriched_at": "2026-11-28T15:16:35+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Calendly",
-            "category": "scheduling"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50339853",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-11-02T17:02:08Z",
-          "seen_at": "2026-11-28T15:15:49+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Maple",
-        "score": 85,
+        "company": "nextesy",
+        "score": 71,
         "source": "rss"
       },
       {
-        "company": "each::labs",
-        "score": 91,
-        "source": "web"
-      },
-      {
-        "company": "Better Stack",
-        "score": 36,
-        "source": "hiring"
+        "company": "Korben",
+        "score": 72,
+        "source": "rss"
       }
     ],
     "updated": [
       {
-        "company": "Nimble",
-        "score": 67,
-        "score_before": 79,
+        "company": "Exa",
+        "score": 90,
+        "score_before": 81,
         "source": "web"
       }
     ]
   },
-  "watchlist_hits": []
+  "watchlist_hits": [
+    {
+      "company": "Exa",
+      "why": [
+        "keyword: vector search"
+      ]
+    }
+  ]
 }
