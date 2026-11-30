@@ -1,76 +1,53 @@
 {
-  "generated_at": "2026-11-29T15:18:29+00:00",
+  "generated_at": "2026-11-30T18:44:39+00:00",
   "findings": [
     {
-      "company_name": "nextesy",
-      "core_product": "AI‑based software that automates business administration for SMEs, freelancers and fiduciaries.",
-      "tech_stack": [
-        "AI agents",
-        "eOS",
-        "cloud"
-      ],
-      "likely_bottleneck": "scaling the orchestration of AI agents while guaranteeing Swiss data‑privacy compliance",
-      "value_prop_pitch": "We can integrate a Next.js front‑end with a vector‑semantic search layer to instantly surface relevant financial documents, letting your AI agents work on clean, indexed data. This will cut latency and reduce the engineering effort needed to keep the system GDPR‑Swiss compliant as you scale.",
+      "company_name": "Ace Waves",
+      "core_product": "An AI‑powered customer support platform that uses Agent Graph technology to turn support interactions into revenue for ecommerce and subscription brands.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling and maintaining the Agent Graph infrastructure while integrating with many disparate ecommerce systems.",
+      "value_prop_pitch": "You can accelerate your Agent Graph scaling by building a unified Next.js front‑end that caches vector‑based semantic search results for each workflow, dramatically reducing latency and integration overhead. This lets your engineers focus on core AI improvements instead of plumbing, and gives your customers instant, context‑aware support across all channels.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€9.48 million",
-      "hq": "Zurich",
-      "website": "https://nextesy.com",
-      "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-      "discovered_at": "2026-11-29T15:17:33+00:00",
+      "funding_stage": "Series A",
+      "funding_amount": "$10M",
+      "hq": "Kaunas, Lithuania",
+      "website": "https://acewaves.com",
+      "source_url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+      "discovered_at": "2026-11-30T18:42:59+00:00",
       "source": "rss",
-      "score": 71,
+      "score": 85,
       "gaps": [
-        "founder",
-        "people profiles",
+        "tech stack",
         "phone"
       ],
       "contact": {
-        "website": "https://nextesy.com",
+        "website": "https://acewaves.com",
         "emails": [
           {
-            "value": "customers@nextesy.com",
-            "kind": "person",
-            "source_url": "https://nextesy.com/en-ch/"
+            "value": "info@acewaves.com",
+            "kind": "general",
+            "source_url": "https://acewaves.com/"
           }
         ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/nextesy"
+          "linkedin": "https://www.linkedin.com/company/ace-waves",
+          "twitter": "https://x.com/AceWavesAI"
         },
         "contact_page": "",
-        "product_access": [
-          {
-            "label": "Try for free",
-            "url": "https://app.nextesy.com/register?_orig_ref=%24direct&_landing=https%3A%2F%2Fnextesy.com%2Fen-ch%2F"
-          },
-          {
-            "label": "Try for free",
-            "url": "https://app.nextesy.com/register?_orig_ref=%24direct&_landing=https%3A%2F%2Fnextesy.com%2Fen-ch%2F404"
-          }
-        ],
+        "product_access": [],
         "pages_crawled": [
-          "https://nextesy.com/en-ch/",
-          "https://nextesy.com/en-ch/404",
-          "https://nextesy.com/en-ch/404",
-          "https://nextesy.com/en-ch/404"
+          "https://acewaves.com/",
+          "https://acewaves.com/about/"
         ],
-        "enriched_at": "2026-11-29T15:18:00+00:00",
+        "enriched_at": "2026-11-30T18:43:38+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Astro",
+            "category": "framework"
           }
         ]
       },
@@ -78,206 +55,113 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Fri, 27 Nov 2026 12:37:07 +0000",
-          "seen_at": "2026-11-29T15:17:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": [
-        {
-          "src": "Swisscom Ventures",
-          "rel": "invested_in",
-          "dst": "nextesy",
-          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
-        },
-        {
-          "src": "HIAG Beteiligung Holding AG",
-          "rel": "invested_in",
-          "dst": "nextesy",
-          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
-        },
-        {
-          "src": "Fifth Quarter Ventures",
-          "rel": "invested_in",
-          "dst": "nextesy",
-          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
-        },
-        {
-          "src": "Herbert VC",
-          "rel": "invested_in",
-          "dst": "nextesy",
-          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
-        },
-        {
-          "src": "Look AI Ventures",
-          "rel": "invested_in",
-          "dst": "nextesy",
-          "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors"
-        }
-      ]
-    },
-    {
-      "company_name": "Korben",
-      "core_product": "A robotics software and AI platform that enables fleets of service robots to operate autonomously.",
-      "tech_stack": [
-        "OVH Cloud",
-        "AI"
-      ],
-      "likely_bottleneck": "Scaling AI-driven fleet coordination while maintaining low-latency performance on French-hosted cloud infrastructure.",
-      "value_prop_pitch": "I can help you build a high‑performance dashboard with Next.js that surfaces real‑time robot telemetry and uses vector semantic search to instantly retrieve relevant AI models and logs. This will cut down the time your engineers spend hunting for the right data and let you scale your fleet faster.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€10.2 million",
-      "hq": "Paris, France",
-      "website": "https://www.korbenforpeople.com",
-      "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-      "discovered_at": "2026-11-29T15:17:33+00:00",
-      "source": "rss",
-      "score": 72,
-      "gaps": [
-        "founder",
-        "email"
-      ],
-      "contact": {
-        "website": "https://www.korbenforpeople.com",
-        "emails": [],
-        "phones": [
-          {
-            "value": "+33188837355",
-            "kind": "main",
-            "source_url": "https://www.korbenforpeople.com/"
-          }
-        ],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/korbenforpeople"
-        },
-        "contact_page": "https://www.korbenforpeople.com/contact/",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.korbenforpeople.com/",
-          "https://www.korbenforpeople.com/contact/"
-        ],
-        "enriched_at": "2026-11-29T15:18:03+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Fri, 27 Nov 2026 10:18:05 +0000",
-          "seen_at": "2026-11-29T15:17:56+00:00"
+          "posted_at": "Mon, 30 Nov 2026 10:23:59 +0000",
+          "seen_at": "2026-11-30T18:43:35+00:00"
         }
       ],
       "people": [
         {
-          "name": "Lucas Goumarre",
-          "role": "Cofondateur",
-          "org": "Korben",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/goumarrelucas",
+          "name": "Antanas Bakšys",
+          "role": "CEO",
+          "org": "Ace Waves",
+          "evidence": "The company was founded in 2025 by a team working on their second company, led by CEO Antanas Bakšys.",
+          "linkedin": "https://uk.linkedin.com/in/baksys",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://www.korbenforpeople.com/"
+          "link_source": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/"
+        },
+        {
+          "name": "Eva Arh",
+          "role": "General Partner",
+          "org": "3VC",
+          "evidence": "Eva Arh, general partner at 3VC, said: “AI agents that resolve customer issues are becoming core infrastructure for every consumer brand…",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Rytis Vitkauskas",
+          "role": "Partner",
+          "org": "DIG Ventures",
+          "evidence": "Rytis Vitkauskas, DIG Ventures partner, reported the company’s earlier $7 million funding…",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         }
       ],
       "edges": [
         {
-          "src": "Lucas Goumarre",
-          "rel": "cofounded",
-          "dst": "Korben",
-          "evidence": "Co‑founded by Goumarre in 2015, Korben develops control software..."
+          "src": "Antanas Bakšys",
+          "rel": "founded",
+          "dst": "Ace Waves",
+          "evidence": "The company was founded in 2025 by a team working on their second company, led by CEO Antanas Bakšys."
         },
         {
-          "src": "Thierry Andrieux",
+          "src": "Eva Arh",
           "rel": "invested_in",
-          "dst": "Korben",
-          "evidence": "TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds..."
+          "dst": "Ace Waves",
+          "evidence": "Eva Arh, general partner at 3VC, said: “AI agents that resolve customer issues are becoming core infrastructure for every consumer brand…"
         },
         {
-          "src": "BPIFrance",
+          "src": "Rytis Vitkauskas",
           "rel": "invested_in",
-          "dst": "Korben",
-          "evidence": "BPIFrance contributed €2 million..."
+          "dst": "Ace Waves",
+          "evidence": "Rytis Vitkauskas, DIG Ventures partner, reported the company’s earlier $7 million funding…"
         }
       ]
     },
     {
-      "company_name": "Exa",
-      "core_product": "An AI-native web search engine and API platform that provides semantically rich, structured data for large language models and AI applications.",
+      "company_name": "MetAI Technology Inc",
+      "core_product": "Industrial simulation and synthetic data generation platform (MetGen) for warehouses and semiconductors",
       "tech_stack": [
+        "Next.js",
         "Python",
-        "Node.js",
-        "AWS",
-        "Kubernetes",
-        "embeddings",
-        "vector search",
-        "REST API"
+        "CUDA",
+        "USD"
       ],
-      "likely_bottleneck": "scaling low‑latency vector similarity search across a constantly updating web index",
-      "value_prop_pitch": "I can integrate a Next.js front‑end with server‑side rendering to cache and prefetch your most common query embeddings, dramatically cutting latency for end‑users. Coupled with a dedicated vector semantic search layer, this will let Exa serve billions of AI‑driven requests while keeping response times sub‑second.",
+      "likely_bottleneck": "Scaling the generation and retrieval of massive synthetic training datasets across diverse industrial scenarios",
+      "value_prop_pitch": "You could wrap the data‑generation UI in a Next.js front‑end that streams query results instantly, while a vector‑semantic index lets engineers retrieve the exact scenario they need in milliseconds. This removes the latency and scaling pain of pulling the right synthetic asset from a huge library, letting your team focus on model training instead of data wrangling.",
       "is_relevant": true,
-      "funding_stage": "Series B",
-      "funding_amount": "$85M",
-      "hq": "San Francisco",
-      "website": "https://exa.ai",
-      "source_url": "https://startupintros.com/orgs/exa",
-      "discovered_at": "2026-11-29T15:17:33+00:00",
-      "source": "web",
-      "score": 90,
+      "funding_stage": "seed",
+      "funding_amount": "$1.33M",
+      "hq": "Dover, Delaware",
+      "website": "https://www.met-ai.com",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+      "discovered_at": "2026-11-30T18:42:59+00:00",
+      "source": "edgar",
+      "score": 68,
       "gaps": [
+        "people profiles",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://exa.ai",
-        "emails": [
-          {
-            "value": "press@exa.ai",
-            "kind": "press",
-            "source_url": "https://exa.ai/contact"
-          },
-          {
-            "value": "support@exa.ai",
-            "kind": "support",
-            "source_url": "https://exa.ai/"
-          }
-        ],
+        "website": "https://www.met-ai.com",
+        "emails": [],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/exaailabs",
-          "linkedin": "https://www.linkedin.com/company/exa-ai",
-          "github": "https://github.com/exa-labs"
+          "linkedin": "https://www.linkedin.com/company/metai-technology-co-ltd"
         },
-        "contact_page": "https://exa.ai/contact",
+        "contact_page": "https://www.met-ai.com/en/contact-us",
         "product_access": [
           {
-            "label": "Docs",
-            "url": "https://exa.ai/docs"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://exa.ai/pricing"
-          },
-          {
-            "label": "Sign up API Dashboard",
-            "url": "https://dashboard.exa.ai/?exa_cta=nav_primary"
+            "label": "Try MetGen",
+            "url": "https://www.met-ai.com/en/contact-us"
           }
         ],
         "pages_crawled": [
-          "https://exa.ai/",
-          "https://exa.ai/about",
-          "https://exa.ai/contact"
+          "https://www.met-ai.com/en",
+          "https://www.met-ai.com/en/contact-us"
         ],
-        "enriched_at": "2026-11-29T15:18:12+00:00",
+        "enriched_at": "2026-11-30T18:43:42+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -285,14 +169,6 @@
           {
             "name": "Next.js",
             "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
           },
           {
             "name": "React",
@@ -303,63 +179,21 @@
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://startupintros.com/orgs/exa",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-11-29T15:17:56+00:00"
-        },
-        {
-          "type": "launch",
-          "source": "web",
-          "url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-exa-to-power-ai-search",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-11-24T17:12:52+00:00"
+          "posted_at": "2026-11-30T12:55:32-05:00",
+          "seen_at": "2026-11-30T18:43:35+00:00"
         }
       ],
       "people": [
         {
-          "name": "Jeffrey Wang",
-          "role": "Founder",
-          "org": "Exa",
-          "evidence": "Jeffrey Wang (Founder)",
+          "name": "Daniel Uajiarapan",
+          "role": "CEO",
+          "org": "MetAI Technology Inc",
+          "evidence": "Signed by Daniel Uajiarapan, CEO.",
           "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "William Bryk",
-          "role": "Co‑founder/CEO",
-          "org": "Exa",
-          "evidence": "William Bryk (co‑founder/CEO)",
-          "linkedin": "https://www.linkedin.com/in/william-bryk",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Will Bryk",
-          "role": "Founder",
-          "org": "Exa",
-          "evidence": "Will Bryk",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Tal Broda",
-          "role": "Advisor",
-          "org": "Exa",
-          "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)",
-          "linkedin": "https://www.linkedin.com/in/talbroda/",
           "twitter": "",
           "github": "",
           "homepage": "",
@@ -368,66 +202,485 @@
       ],
       "edges": [
         {
-          "src": "Jeffrey Wang",
-          "rel": "founded",
-          "dst": "Exa",
-          "evidence": "Jeffrey Wang (Founder)"
-        },
-        {
-          "src": "William Bryk",
-          "rel": "cofounded",
-          "dst": "Exa",
-          "evidence": "William Bryk (co‑founder/CEO)"
-        },
-        {
-          "src": "Benchmark",
-          "rel": "invested_in",
-          "dst": "Exa",
-          "evidence": "Investors include Benchmark"
-        },
-        {
-          "src": "Will Bryk",
-          "rel": "founded",
-          "dst": "Exa",
-          "evidence": "Will Bryk"
-        },
-        {
-          "src": "Tal Broda",
-          "rel": "advises",
-          "dst": "Exa",
-          "evidence": "Advised by Tal Broda (former VP of Compute, OpenAI)"
+          "src": "NVIDIA",
+          "rel": "backed_by",
+          "dst": "MetAI Technology Inc",
+          "evidence": "Backed by NVIDIA"
         }
       ]
+    },
+    {
+      "company_name": "Rhem Labs",
+      "core_product": "Rhosie is a fully autonomous care robot that monitors safety, health, mood and daily assistance for elders and disabled individuals via voice commands and onboard sensors.",
+      "tech_stack": [
+        "robotics",
+        "computer vision",
+        "embedded systems",
+        "AI",
+        "sensor fusion"
+      ],
+      "likely_bottleneck": "Ensuring reliable real‑time perception and decision‑making across diverse home environments while maintaining safety guarantees.",
+      "value_prop_pitch": "I can help you build a robust data layer with Next.js that streams sensor feeds into a searchable vector store, letting you quickly retrieve and debug edge cases across homes. Then you can run semantic queries to surface similar failure patterns and accelerate safety validation cycles.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.rhem.ai",
+      "source_url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
+      "discovered_at": "2026-11-30T18:42:59+00:00",
+      "source": "yc",
+      "score": 70,
+      "gaps": [
+        "location",
+        "funding amount",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.rhem.ai",
+        "emails": [
+          {
+            "value": "support@rhem.ai",
+            "kind": "support",
+            "source_url": "https://www.rhem.ai/contact"
+          },
+          {
+            "value": "cancel@rhem.ai",
+            "kind": "person",
+            "source_url": "https://www.rhem.ai/contact"
+          },
+          {
+            "value": "service@rhem.ai",
+            "kind": "person",
+            "source_url": "https://www.rhem.ai/contact"
+          },
+          {
+            "value": "privacy@rhem.ai",
+            "kind": "other",
+            "source_url": "https://www.rhem.ai/contact"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://www.rhem.ai/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.rhem.ai/",
+          "https://www.rhem.ai/contact"
+        ],
+        "enriched_at": "2026-11-30T18:43:50+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Intercom",
+            "category": "support"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-11-30T18:43:35+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jacob Shen",
+          "role": "founder / founding engineer",
+          "org": "Rhem Labs",
+          "evidence": "Jacob Shen: Berkeley CS & DS, researcher at Berkeley AI Research (BAIR) with a focus on full-stack autonomous driving and simulation training, founding engineer at Mattoboard.",
+          "linkedin": "https://www.linkedin.com/in/jacobshenn",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Huey Shen",
+          "role": "founder / executive leader",
+          "org": "Rhem Labs",
+          "evidence": "Huey Shen: Executive leader with 30+ years of experience building smart hardware with embedded software at scale and leading global operations across North America, Europe and Asia.",
+          "linkedin": "https://www.linkedin.com/in/jacobshenn",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Jacob Shen",
+          "rel": "founded",
+          "dst": "Rhem Labs",
+          "evidence": "Jacob Shen: ... founding engineer at Mattoboard."
+        },
+        {
+          "src": "Huey Shen",
+          "rel": "founded",
+          "dst": "Rhem Labs",
+          "evidence": "Huey Shen: Executive leader with 30+ years of experience building smart hardware..."
+        }
+      ]
+    },
+    {
+      "company_name": "Strac",
+      "core_product": "Strac AI Security discovers and controls AI tools, agents, and plugins on laptops to prevent data loss and risky actions.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling real‑time, on‑device monitoring and policy enforcement across thousands of diverse AI agents and plugins.",
+      "value_prop_pitch": "You could offload the heavy lifting of real‑time policy checks to a Next.js front‑end that surfaces vector‑based semantic insights into each agent's behavior, letting security teams query \"what does this tool access?\" in milliseconds. Then a lightweight edge service can use those vectors to instantly block or allow actions without pulling the laptop offline.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "Bellevue, US",
+      "website": "https://www.strac.io",
+      "source_url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
+      "discovered_at": "2026-11-30T18:42:59+00:00",
+      "source": "yc",
+      "score": 69,
+      "gaps": [
+        "funding amount",
+        "tech stack",
+        "investors"
+      ],
+      "contact": {
+        "website": "https://www.strac.io",
+        "emails": [
+          {
+            "value": "hello@strac.io",
+            "kind": "general",
+            "source_url": "https://www.strac.io/"
+          }
+        ],
+        "phones": [
+          {
+            "value": "+19499540314",
+            "kind": "main",
+            "source_url": "https://www.strac.io/about"
+          },
+          {
+            "value": "+14185470286",
+            "kind": "main",
+            "source_url": "https://www.strac.io/contact"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/in/aatishmandelecha",
+          "twitter": "https://x.com/aatishm"
+        },
+        "contact_page": "https://www.strac.io/contact",
+        "product_access": [
+          {
+            "label": "Demo PII PHI",
+            "url": "https://www.strac.io/demo-videos"
+          },
+          {
+            "label": "Get started",
+            "url": "https://www.strac.io/pricing"
+          },
+          {
+            "label": "Pricing Single CMS",
+            "url": "https://darktemplate.webflow.io/product/advanced"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.strac.io/",
+          "https://www.strac.io/about",
+          "https://www.strac.io/contact"
+        ],
+        "enriched_at": "2026-11-30T18:44:01+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "Intercom",
+            "category": "support"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Calendly",
+            "category": "scheduling"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-11-30T18:43:35+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Aatish M",
+          "role": "Founder",
+          "org": "Strac",
+          "evidence": "I'm Aatish, founder of Strac",
+          "linkedin": "https://www.linkedin.com/in/aatishmandelecha",
+          "twitter": "https://x.com/aatishm",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.strac.io/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Aatish M",
+          "rel": "founded",
+          "dst": "Strac",
+          "evidence": "I'm Aatish, founder of Strac"
+        }
+      ]
+    },
+    {
+      "company_name": "CNH",
+      "core_product": "Work on autonomy and precision agriculture, applying AI, machine learning, and computer vision to real-world agricultural problems. You'll help develop, evaluate, and deploy models alongside our engineering team.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://join.cnh.com",
+      "source_url": "https://news.ycombinator.com/item?id=50339641",
+      "discovered_at": "2026-11-30T18:43:35+00:00",
+      "source": "hiring",
+      "score": 29,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://join.cnh.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/cnh",
+          "twitter": "https://x.com/CNHIndustrial"
+        },
+        "contact_page": "https://join.cnh.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://join.cnh.com/",
+          "https://join.cnh.com/about",
+          "https://join.cnh.com/contact",
+          "https://join.cnh.com/team"
+        ],
+        "enriched_at": "2026-11-30T18:44:31+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Vue",
+            "category": "framework"
+          },
+          {
+            "name": "WordPress",
+            "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50339641",
+          "roles": [
+            "AI Engineer Intern"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-11-02T16:48:54Z",
+          "seen_at": "2026-11-30T18:43:35+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Juro",
+      "core_product": "Juro is an AI contract automation platform used by in-house legal and business teams. Our Agentic team builds Operator, the agent that works across contracts inside Juro: it answers questions and takes action on legal data. You'd build the ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://juro.com",
+      "source_url": "https://news.ycombinator.com/item?id=50339551",
+      "discovered_at": "2026-11-30T18:43:35+00:00",
+      "source": "hiring",
+      "score": 35,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://juro.com",
+        "emails": [
+          {
+            "value": "support@juro.com",
+            "kind": "support",
+            "source_url": "https://juro.com/about-us"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/juro",
+          "twitter": "https://x.com/GetJuro",
+          "github": "https://github.com/juro-privacy"
+        },
+        "contact_page": "https://juro.com/contact-us",
+        "product_access": [
+          {
+            "label": "TRY COPILOT + JURO",
+            "url": "https://juro.com/integrations/copilot"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://juro.com/pricing"
+          },
+          {
+            "label": "Sign up now",
+            "url": "https://juro.com/events/skills-webinar"
+          }
+        ],
+        "pages_crawled": [
+          "https://juro.com/",
+          "https://juro.com/about-us",
+          "https://juro.com/contact-us"
+        ],
+        "enriched_at": "2026-11-30T18:44:38+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "Intercom",
+            "category": "support"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Mixpanel",
+            "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50339551",
+          "roles": [
+            "AI Engineer (Agentic team)"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-11-02T16:43:55Z",
+          "seen_at": "2026-11-30T18:43:35+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "nextesy",
-        "score": 71,
+        "company": "Ace Waves",
+        "score": 85,
         "source": "rss"
       },
       {
-        "company": "Korben",
-        "score": 72,
-        "source": "rss"
+        "company": "MetAI Technology Inc",
+        "score": 68,
+        "source": "edgar"
+      },
+      {
+        "company": "Rhem Labs",
+        "score": 70,
+        "source": "yc"
+      },
+      {
+        "company": "Strac",
+        "score": 69,
+        "source": "yc"
+      },
+      {
+        "company": "CNH",
+        "score": 29,
+        "source": "hiring"
+      },
+      {
+        "company": "Juro",
+        "score": 35,
+        "source": "hiring"
       }
     ],
-    "updated": [
-      {
-        "company": "Exa",
-        "score": 90,
-        "score_before": 81,
-        "source": "web"
-      }
-    ]
+    "updated": []
   },
-  "watchlist_hits": [
-    {
-      "company": "Exa",
-      "why": [
-        "keyword: vector search"
-      ]
-    }
-  ]
+  "watchlist_hits": []
 }

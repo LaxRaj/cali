@@ -504,7 +504,7 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 92
+      "score": 72
     },
     {
       "id": "one silicon chip photonics (oscp)",
@@ -1059,6 +1059,14 @@
       "score": 61
     },
     {
+      "id": "ace waves",
+      "label": "Ace Waves",
+      "type": "startup",
+      "degree": 3,
+      "website": "https://acewaves.com",
+      "score": 80
+    },
+    {
       "id": "vishnu",
       "label": "Vishnu",
       "type": "person",
@@ -1236,6 +1244,12 @@
     {
       "id": "garage capital",
       "label": "Garage Capital",
+      "type": "org",
+      "degree": 3
+    },
+    {
+      "id": "nvidia",
+      "label": "Nvidia",
       "type": "org",
       "degree": 3
     },
@@ -1574,6 +1588,14 @@
       "degree": 2,
       "website": "https://rivet.dev",
       "score": 61
+    },
+    {
+      "id": "rhem labs",
+      "label": "Rhem Labs",
+      "type": "startup",
+      "degree": 2,
+      "website": "https://www.rhem.ai",
+      "score": 70
     },
     {
       "id": "eric",
@@ -2183,12 +2205,6 @@
       "degree": 2
     },
     {
-      "id": "nvidia",
-      "label": "Nvidia",
-      "type": "org",
-      "degree": 2
-    },
-    {
       "id": "odyssey ventures",
       "label": "Odyssey Ventures",
       "type": "org",
@@ -2683,6 +2699,22 @@
       "degree": 1,
       "website": "https://www.paradedb.com",
       "score": 64
+    },
+    {
+      "id": "metai technology inc",
+      "label": "MetAI Technology Inc",
+      "type": "startup",
+      "degree": 1,
+      "website": "https://www.met-ai.com",
+      "score": 68
+    },
+    {
+      "id": "strac",
+      "label": "Strac",
+      "type": "startup",
+      "degree": 1,
+      "website": "https://www.strac.io",
+      "score": 69
     },
     {
       "id": "alex rosenberg",
@@ -6997,6 +7029,63 @@
       }
     },
     {
+      "id": "antanas bakšys",
+      "label": "Antanas Bakšys",
+      "type": "person",
+      "degree": 1,
+      "role": "CEO",
+      "links": {
+        "linkedin": "https://uk.linkedin.com/in/baksys"
+      }
+    },
+    {
+      "id": "eva arh",
+      "label": "Eva Arh",
+      "type": "person",
+      "degree": 1,
+      "role": "General Partner",
+      "links": {}
+    },
+    {
+      "id": "rytis vitkauskas",
+      "label": "Rytis Vitkauskas",
+      "type": "person",
+      "degree": 1,
+      "role": "Partner",
+      "links": {}
+    },
+    {
+      "id": "jacob shen",
+      "label": "Jacob Shen",
+      "type": "person",
+      "degree": 1,
+      "role": "founder / founding engineer",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/jacobshenn"
+      }
+    },
+    {
+      "id": "huey shen",
+      "label": "Huey Shen",
+      "type": "person",
+      "degree": 1,
+      "role": "founder / executive leader",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/jacobshenn"
+      }
+    },
+    {
+      "id": "aatish m",
+      "label": "Aatish M",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/aatishmandelecha",
+        "twitter": "https://x.com/aatishm"
+      }
+    },
+    {
       "id": "endgrate",
       "label": "Endgrate",
       "type": "org",
@@ -9923,6 +10012,22 @@
       "score": 64
     },
     {
+      "id": "cnh",
+      "label": "CNH",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://join.cnh.com",
+      "score": 29
+    },
+    {
+      "id": "juro",
+      "label": "Juro",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://juro.com",
+      "score": 35
+    },
+    {
       "id": "kevin hartz",
       "label": "Kevin Hartz",
       "type": "person",
@@ -12591,6 +12696,14 @@
       "links": {
         "linkedin": "https://www.linkedin.com/in/kimberly-boydston"
       }
+    },
+    {
+      "id": "daniel uajiarapan",
+      "label": "Daniel Uajiarapan",
+      "type": "person",
+      "degree": 0,
+      "role": "CEO",
+      "links": {}
     }
   ],
   "edges": [
@@ -25845,6 +25958,104 @@
           "run_id": "backfill-2026-11-29",
           "first_seen": "2026-11-04T14:02:27+00:00",
           "last_seen": "2026-11-29T16:52:53+00:00"
+        }
+      ]
+    },
+    {
+      "source": "antanas bakšys",
+      "target": "ace waves",
+      "rel": "founded",
+      "evidence": "The company was founded in 2025 by a team working on their second company, led by CEO Antanas Bakšys.",
+      "sources": [
+        {
+          "source_url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eva arh",
+      "target": "ace waves",
+      "rel": "invested_in",
+      "evidence": "Eva Arh, general partner at 3VC, said: “AI agents that resolve customer issues are becoming core infrastructure for every consumer brand…",
+      "sources": [
+        {
+          "source_url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rytis vitkauskas",
+      "target": "ace waves",
+      "rel": "invested_in",
+      "evidence": "Rytis Vitkauskas, DIG Ventures partner, reported the company’s earlier $7 million funding…",
+      "sources": [
+        {
+          "source_url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "metai technology inc",
+      "rel": "backed_by",
+      "evidence": "Backed by NVIDIA",
+      "sources": [
+        {
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jacob shen",
+      "target": "rhem labs",
+      "rel": "founded",
+      "evidence": "Jacob Shen: ... founding engineer at Mattoboard.",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "huey shen",
+      "target": "rhem labs",
+      "rel": "founded",
+      "evidence": "Huey Shen: Executive leader with 30+ years of experience building smart hardware...",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aatish m",
+      "target": "strac",
+      "rel": "founded",
+      "evidence": "I'm Aatish, founder of Strac",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
+          "run_id": "20261130T184227Z",
+          "first_seen": "2026-11-30T18:44:39+00:00",
+          "last_seen": "2026-11-30T18:44:39+00:00"
         }
       ]
     }

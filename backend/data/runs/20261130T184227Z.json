@@ -1,0 +1,505 @@
+{
+  "run_id": "20261130T184227Z",
+  "started_at": "2026-11-30T18:42:27+00:00",
+  "duration_s": 144.1,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 235,
+    "selected": 6,
+    "crawled": 5,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4
+  },
+  "tokens": 18167,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 120,
+    "hn": 37,
+    "rss": 44,
+    "edgar": 4,
+    "web": 18
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round November 2026",
+      "Series A round for developer tooling startup building vector search API for Next.js apps",
+      "seed funding announced for retrieval-augmented generation startup targeting web app developers",
+      "founder interview with RAG startup enabling data-heavy SaaS search solutions November 2026",
+      "venture capital invests in early-stage search infrastructure startup building real-time vector indexes"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG tooling",
+      "vector API",
+      "developer search",
+      "next.js search"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 27,
+        "accepted": 18,
+        "score_sum": 1416,
+        "yield": 0.667,
+        "avg_score": 78.7
+      },
+      "edgar": {
+        "crawled": 24,
+        "accepted": 4,
+        "score_sum": 280,
+        "yield": 0.167,
+        "avg_score": 70.0
+      },
+      "yc": {
+        "crawled": 20,
+        "accepted": 20,
+        "score_sum": 1201,
+        "yield": 1.0,
+        "avg_score": 60.0
+      },
+      "hiring": {
+        "crawled": 12,
+        "accepted": 12,
+        "score_sum": 423,
+        "yield": 1.0,
+        "avg_score": 35.2
+      },
+      "launch_hn": {
+        "crawled": 5,
+        "accepted": 5,
+        "score_sum": 287,
+        "yield": 1.0,
+        "avg_score": 57.4
+      },
+      "web": {
+        "crawled": 11,
+        "accepted": 8,
+        "score_sum": 647,
+        "yield": 0.727,
+        "avg_score": 80.9
+      },
+      "hn": {
+        "crawled": 4,
+        "accepted": 1,
+        "score_sum": 40,
+        "yield": 0.25,
+        "avg_score": 40.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 2,
+      "web": 2,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 86,
+    "fallbacks": 0,
+    "avg_latency_ms": 39.3,
+    "jev_input_tokens": 41148,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-11-30T18:42:27+00:00",
+      "offset_s": 0.0,
+      "duration_s": 15.52,
+      "status": "ok",
+      "counts": {
+        "candidates": 235,
+        "src_hn": 34,
+        "src_launch_hn": 3,
+        "src_rss": 44,
+        "src_yc": 12,
+        "src_web": 18,
+        "src_edgar": 4,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-11-30T18:42:43+00:00",
+      "offset_s": 15.52,
+      "duration_s": 3.2,
+      "status": "ok",
+      "counts": {
+        "in": 235,
+        "selected": 6,
+        "hiring_lane": 2,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 2, 'web': 2, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-11-30T18:42:46+00:00",
+      "offset_s": 18.72,
+      "duration_s": 13.46,
+      "status": "ok",
+      "counts": {
+        "requested": 6,
+        "crawled": 5
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-11-30T18:42:59+00:00",
+      "offset_s": 32.18,
+      "duration_s": 36.01,
+      "status": "ok",
+      "counts": {
+        "extracted": 5,
+        "relevant": 4,
+        "valid": 4
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-11-30T18:43:35+00:00",
+      "offset_s": 68.2,
+      "duration_s": 63.26,
+      "status": "ok",
+      "counts": {
+        "startups": 6,
+        "websites": 6,
+        "emails": 7,
+        "phones": 2
+      },
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-11-30T18:44:39+00:00",
+      "offset_s": 131.45,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 59
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-11-30T18:44:39+00:00",
+      "offset_s": 131.45,
+      "duration_s": 3.29,
+      "status": "ok",
+      "counts": {
+        "startups": 6,
+        "people": 7,
+        "edges": 7
+      },
+      "notes": []
+    },
+    {
+      "name": "backfill",
+      "started_at": "2026-11-30T18:44:42+00:00",
+      "offset_s": 134.74,
+      "duration_s": 6.23,
+      "status": "ok",
+      "counts": {
+        "startups": 1,
+        "emails": 1
+      },
+      "notes": [
+        "Juro: ok, score 35"
+      ]
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.33,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 0.95,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 37,
+      "seconds": 1.89,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 44,
+      "seconds": 2.54,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 4,
+      "seconds": 11.67,
+      "error": ""
+    },
+    "web": {
+      "candidates": 18,
+      "seconds": 14.79,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 15539,
+    "completion_tokens": 2628,
+    "total_tokens": 18167,
+    "calls": 10,
+    "by_purpose": {
+      "plan": {
+        "prompt_tokens": 340,
+        "completion_tokens": 170,
+        "total_tokens": 510,
+        "calls": 1
+      },
+      "extract": {
+        "prompt_tokens": 9663,
+        "completion_tokens": 2324,
+        "total_tokens": 11987,
+        "calls": 5
+      },
+      "team": {
+        "prompt_tokens": 5536,
+        "completion_tokens": 134,
+        "total_tokens": 5670,
+        "calls": 4
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 15539,
+        "completion_tokens": 2628,
+        "total_tokens": 18167,
+        "calls": 10
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 15539,
+        "completion_tokens": 2628,
+        "total_tokens": 18167,
+        "calls": 10
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 235,
+    "crawled": 5,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4,
+    "sources": {
+      "rss": 1,
+      "edgar": 1,
+      "yc": 2
+    },
+    "people": 7,
+    "edges": 7,
+    "dropped_ungrounded": 0,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 6,
+    "with_website": 6,
+    "with_email": 4,
+    "with_phone": 1,
+    "people_linked": 4,
+    "avg_score": 59.3,
+    "qualified": 4,
+    "avg_qualified_score": 73.0,
+    "issues": {
+      "not a relevant startup page": 1,
+      "warn: empty tech_stack": 2
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Ace Waves",
+      "url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+      "source": "rss",
+      "people": 3,
+      "edges": 3,
+      "score": 85,
+      "gaps": [
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://acewaves.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "MetAI Technology Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+      "source": "edgar",
+      "people": 1,
+      "edges": 1,
+      "score": 68,
+      "gaps": [
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.met-ai.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Rhem Labs",
+      "url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
+      "source": "yc",
+      "people": 2,
+      "edges": 2,
+      "score": 70,
+      "gaps": [
+        "location",
+        "funding amount",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.rhem.ai",
+      "emails": 4,
+      "phones": 0
+    },
+    {
+      "company": "Strac",
+      "url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
+      "source": "yc",
+      "people": 1,
+      "edges": 1,
+      "score": 69,
+      "gaps": [
+        "funding amount",
+        "tech stack",
+        "investors"
+      ],
+      "website": "https://www.strac.io",
+      "emails": 1,
+      "phones": 2
+    },
+    {
+      "company": "CNH",
+      "url": "https://join.cnh.com/job/AI-Engineer-Intern/5686-en_US",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 29,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://join.cnh.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Juro",
+      "url": "https://juro.notion.site/aie",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 35,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://juro.com",
+      "emails": 1,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2124039/000212403926000002/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://techfundingnews.com/yc-backed-signatur-biosciences-raises-5m-to-bring-breast-cancer-gene-testing-to-local-hospital-labs/",
+      "source": "rss",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "Ace Waves",
+        "score": 85,
+        "source": "rss"
+      },
+      {
+        "company": "MetAI Technology Inc",
+        "score": 68,
+        "source": "edgar"
+      },
+      {
+        "company": "Rhem Labs",
+        "score": 70,
+        "source": "yc"
+      },
+      {
+        "company": "Strac",
+        "score": 69,
+        "source": "yc"
+      },
+      {
+        "company": "CNH",
+        "score": 29,
+        "source": "hiring"
+      },
+      {
+        "company": "Juro",
+        "score": 35,
+        "source": "hiring"
+      }
+    ],
+    "updated": []
+  }
+}
