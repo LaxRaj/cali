@@ -1,53 +1,60 @@
 {
-  "generated_at": "2026-11-30T18:44:39+00:00",
+  "generated_at": "2026-12-02T01:40:28+00:00",
   "findings": [
     {
-      "company_name": "Ace Waves",
-      "core_product": "An AI‑powered customer support platform that uses Agent Graph technology to turn support interactions into revenue for ecommerce and subscription brands.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling and maintaining the Agent Graph infrastructure while integrating with many disparate ecommerce systems.",
-      "value_prop_pitch": "You can accelerate your Agent Graph scaling by building a unified Next.js front‑end that caches vector‑based semantic search results for each workflow, dramatically reducing latency and integration overhead. This lets your engineers focus on core AI improvements instead of plumbing, and gives your customers instant, context‑aware support across all channels.",
+      "company_name": "Scry Bio",
+      "core_product": "DNA‑based computers that run AI directly on biological samples for detection of pathogens and biomarkers.",
+      "tech_stack": [
+        "DNA computing",
+        "AI/ML",
+        "synthetic biology"
+      ],
+      "likely_bottleneck": "scaling DNA synthesis and reliable assay integration for high‑throughput testing",
+      "value_prop_pitch": "You can accelerate your assay data pipeline by building a Next.js dashboard that surfaces real‑time sequencing results with instant search powered by vector semantic indexing. This lets your team iterate faster on DNA‑computer designs without building custom back‑ends.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$10M",
-      "hq": "Kaunas, Lithuania",
-      "website": "https://acewaves.com",
-      "source_url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
-      "discovered_at": "2026-11-30T18:42:59+00:00",
+      "funding_stage": "pre-seed",
+      "funding_amount": "$7.4M USD",
+      "hq": "Toronto",
+      "website": "https://www.scrybio.ai",
+      "source_url": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
+      "discovered_at": "2026-12-02T01:37:32+00:00",
       "source": "rss",
-      "score": 85,
+      "score": 95,
       "gaps": [
-        "tech stack",
         "phone"
       ],
       "contact": {
-        "website": "https://acewaves.com",
+        "website": "https://www.scrybio.ai",
         "emails": [
           {
-            "value": "info@acewaves.com",
-            "kind": "general",
-            "source_url": "https://acewaves.com/"
+            "value": "farshad@scrybio.ai",
+            "kind": "person",
+            "source_url": "https://www.scrybio.ai/about"
           }
         ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/ace-waves",
-          "twitter": "https://x.com/AceWavesAI"
+          "linkedin": "https://www.linkedin.com/company/108413028"
         },
-        "contact_page": "",
+        "contact_page": "https://www.scrybio.ai/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://acewaves.com/",
-          "https://acewaves.com/about/"
+          "https://www.scrybio.ai/about",
+          "https://www.scrybio.ai/team",
+          "https://www.scrybio.ai/contact"
         ],
-        "enriched_at": "2026-11-30T18:43:38+00:00",
+        "enriched_at": "2026-12-02T01:39:03+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Astro",
-            "category": "framework"
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
           }
         ]
       },
@@ -55,30 +62,19 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/",
+          "url": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Mon, 30 Nov 2026 10:23:59 +0000",
-          "seen_at": "2026-11-30T18:43:35+00:00"
+          "posted_at": "Tue, 01 Dec 2026 20:38:37 +0000",
+          "seen_at": "2026-12-02T01:39:00+00:00"
         }
       ],
       "people": [
         {
-          "name": "Antanas Bakšys",
-          "role": "CEO",
-          "org": "Ace Waves",
-          "evidence": "The company was founded in 2025 by a team working on their second company, led by CEO Antanas Bakšys.",
-          "linkedin": "https://uk.linkedin.com/in/baksys",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://techfundingnews.com/ace-waves-raises-10m-ai-customer-support-agents/"
-        },
-        {
-          "name": "Eva Arh",
-          "role": "General Partner",
-          "org": "3VC",
-          "evidence": "Eva Arh, general partner at 3VC, said: “AI agents that resolve customer issues are becoming core infrastructure for every consumer brand…",
+          "name": "Farshad Murtada",
+          "role": "CEO & Co‑founder",
+          "org": "Scry Bio",
+          "evidence": "Scry co‑founder and CEO Farshad Murtada explained by email",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -86,520 +82,283 @@
           "link_source": ""
         },
         {
-          "name": "Rytis Vitkauskas",
-          "role": "Partner",
-          "org": "DIG Ventures",
-          "evidence": "Rytis Vitkauskas, DIG Ventures partner, reported the company’s earlier $7 million funding…",
+          "name": "Ryan Lee",
+          "role": "CTO & Co‑founder",
+          "org": "Scry Bio",
+          "evidence": "met his co‑founders, CTO Ryan Lee and chief scientific officer Eric Tseng",
           "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": ""
+        },
+        {
+          "name": "Eric Tseng",
+          "role": "Chief Scientific Officer & Co‑founder",
+          "org": "Scry Bio",
+          "evidence": "met his co‑founders, CTO Ryan Lee and chief scientific officer Eric Tseng",
+          "linkedin": "https://www.linkedin.com/in/chungyitseng",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
         }
       ],
       "edges": [
         {
-          "src": "Antanas Bakšys",
+          "src": "Farshad Murtada",
           "rel": "founded",
-          "dst": "Ace Waves",
-          "evidence": "The company was founded in 2025 by a team working on their second company, led by CEO Antanas Bakšys."
+          "dst": "Scry Bio",
+          "evidence": "Scry co‑founder and CEO Farshad Murtada explained by email"
         },
         {
-          "src": "Eva Arh",
-          "rel": "invested_in",
-          "dst": "Ace Waves",
-          "evidence": "Eva Arh, general partner at 3VC, said: “AI agents that resolve customer issues are becoming core infrastructure for every consumer brand…"
+          "src": "Ryan Lee",
+          "rel": "cofounded",
+          "dst": "Scry Bio",
+          "evidence": "met his co‑founders, CTO Ryan Lee and chief scientific officer Eric Tseng"
         },
         {
-          "src": "Rytis Vitkauskas",
+          "src": "Eric Tseng",
+          "rel": "cofounded",
+          "dst": "Scry Bio",
+          "evidence": "met his co‑founders, CTO Ryan Lee and chief scientific officer Eric Tseng"
+        },
+        {
+          "src": "Outlander VC",
           "rel": "invested_in",
-          "dst": "Ace Waves",
-          "evidence": "Rytis Vitkauskas, DIG Ventures partner, reported the company’s earlier $7 million funding…"
+          "dst": "Scry Bio",
+          "evidence": "announced a $7.4‑million USD ... equity pre‑seed round on Tuesday led by Outlander VC"
+        },
+        {
+          "src": "Draper Associates",
+          "rel": "invested_in",
+          "dst": "Scry Bio",
+          "evidence": "with participation from fellow US investors Draper Associates"
         }
       ]
     },
     {
-      "company_name": "MetAI Technology Inc",
-      "core_product": "Industrial simulation and synthetic data generation platform (MetGen) for warehouses and semiconductors",
-      "tech_stack": [
-        "Next.js",
-        "Python",
-        "CUDA",
-        "USD"
-      ],
-      "likely_bottleneck": "Scaling the generation and retrieval of massive synthetic training datasets across diverse industrial scenarios",
-      "value_prop_pitch": "You could wrap the data‑generation UI in a Next.js front‑end that streams query results instantly, while a vector‑semantic index lets engineers retrieve the exact scenario they need in milliseconds. This removes the latency and scaling pain of pulling the right synthetic asset from a huge library, letting your team focus on model training instead of data wrangling.",
+      "company_name": "AutoInference",
+      "core_product": "An AI inference automation platform that optimizes model performance across workloads, engines, and chips to reduce cost and complexity.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling and continuously tuning inference workloads across diverse hardware without specialized performance engineers.",
+      "value_prop_pitch": "We can build a Next.js dashboard that surfaces real‑time inference performance metrics and lets you query optimization patterns with vector semantic search, cutting the manual tuning time dramatically. This lets your engineers focus on model innovation instead of low‑level performance tweaks.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$1.33M",
-      "hq": "Dover, Delaware",
-      "website": "https://www.met-ai.com",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
-      "discovered_at": "2026-11-30T18:42:59+00:00",
-      "source": "edgar",
-      "score": 68,
+      "funding_stage": "pre-seed",
+      "funding_amount": "$8 million",
+      "hq": "Toronto",
+      "website": "https://www.autoinference.ai",
+      "source_url": "https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/",
+      "discovered_at": "2026-12-02T01:37:32+00:00",
+      "source": "rss",
+      "score": 89,
       "gaps": [
-        "people profiles",
-        "email",
+        "tech stack",
         "phone"
       ],
       "contact": {
-        "website": "https://www.met-ai.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/metai-technology-co-ltd"
-        },
-        "contact_page": "https://www.met-ai.com/en/contact-us",
-        "product_access": [
+        "website": "https://www.autoinference.ai",
+        "emails": [
           {
-            "label": "Try MetGen",
-            "url": "https://www.met-ai.com/en/contact-us"
+            "value": "hello@autoinference.ai",
+            "kind": "general",
+            "source_url": "https://www.autoinference.ai/contact"
           }
         ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/autoinference"
+        },
+        "contact_page": "https://www.autoinference.ai/contact",
+        "product_access": [],
         "pages_crawled": [
-          "https://www.met-ai.com/en",
-          "https://www.met-ai.com/en/contact-us"
+          "https://www.autoinference.ai/",
+          "https://www.autoinference.ai/about",
+          "https://www.autoinference.ai/contact",
+          "https://www.autoinference.ai/contact?interest=partner"
         ],
-        "enriched_at": "2026-11-30T18:43:42+00:00",
+        "enriched_at": "2026-12-02T01:39:15+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+          "source": "rss",
+          "url": "https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "2026-11-30T12:55:32-05:00",
-          "seen_at": "2026-11-30T18:43:35+00:00"
+          "posted_at": "Tue, 01 Dec 2026 19:31:39 +0000",
+          "seen_at": "2026-12-02T01:39:00+00:00"
         }
       ],
       "people": [
         {
-          "name": "Daniel Uajiarapan",
-          "role": "CEO",
-          "org": "MetAI Technology Inc",
-          "evidence": "Signed by Daniel Uajiarapan, CEO.",
-          "linkedin": "",
+          "name": "Deval Pandya",
+          "role": "co‑founder and CEO",
+          "org": "AutoInference",
+          "evidence": "co‑founder and CEO Deval Pandya, Vector’s former head of AI engineering, told BetaKit",
+          "linkedin": "https://www.linkedin.com/in/dpenergytransition",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "https://www.autoinference.ai/about"
+        },
+        {
+          "name": "John Willes",
+          "role": "co‑founder and CTO",
+          "org": "AutoInference",
+          "evidence": "CTO John Willes",
+          "linkedin": "https://www.linkedin.com/in/johnwilles",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.autoinference.ai/about"
+        },
+        {
+          "name": "Marshall Wang",
+          "role": "co‑founder and member of technical staff",
+          "org": "AutoInference",
+          "evidence": "member of technical staff Marshall Wang",
+          "linkedin": "https://www.linkedin.com/in/marshall-xuekun-wang",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.autoinference.ai/about"
         }
       ],
       "edges": [
         {
-          "src": "NVIDIA",
-          "rel": "backed_by",
-          "dst": "MetAI Technology Inc",
-          "evidence": "Backed by NVIDIA"
+          "src": "Deval Pandya",
+          "rel": "founded",
+          "dst": "AutoInference",
+          "evidence": "co‑founder and CEO Deval Pandya"
+        },
+        {
+          "src": "John Willes",
+          "rel": "cofounded",
+          "dst": "AutoInference",
+          "evidence": "CTO John Willes"
+        },
+        {
+          "src": "Marshall Wang",
+          "rel": "cofounded",
+          "dst": "AutoInference",
+          "evidence": "member of technical staff Marshall Wang"
+        },
+        {
+          "src": "Staircase Ventures",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "led by Staircase Ventures"
+        },
+        {
+          "src": "Radical Ventures",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "help from fellow Toronto firm Radical Ventures"
+        },
+        {
+          "src": "Congruent Ventures",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "US‑based Congruent Ventures"
+        },
+        {
+          "src": "Encoded Ventures",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "Encoded Ventures"
+        },
+        {
+          "src": "Gandhi AI Fund",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "Gandhi AI Fund"
+        },
+        {
+          "src": "Octave Fund",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "Octave Fund"
+        },
+        {
+          "src": "Propagator Ventures",
+          "rel": "invested_in",
+          "dst": "AutoInference",
+          "evidence": "Norway’s Propagator Ventures"
         }
       ]
     },
     {
-      "company_name": "Rhem Labs",
-      "core_product": "Rhosie is a fully autonomous care robot that monitors safety, health, mood and daily assistance for elders and disabled individuals via voice commands and onboard sensors.",
-      "tech_stack": [
-        "robotics",
-        "computer vision",
-        "embedded systems",
-        "AI",
-        "sensor fusion"
-      ],
-      "likely_bottleneck": "Ensuring reliable real‑time perception and decision‑making across diverse home environments while maintaining safety guarantees.",
-      "value_prop_pitch": "I can help you build a robust data layer with Next.js that streams sensor feeds into a searchable vector store, letting you quickly retrieve and debug edge cases across homes. Then you can run semantic queries to surface similar failure patterns and accelerate safety validation cycles.",
+      "company_name": "Keenable",
+      "core_product": "An AI‑focused web search index and API that lets agents retrieve and ground information from over 100 billion documents.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling vector‑semantic retrieval across a web‑scale index while keeping compute costs low.",
+      "value_prop_pitch": "We can build a Next.js front‑end that lets you query your index in real time while leveraging a vector‑semantic search layer to prune results before they hit your storage tier. This reduces latency and compute costs, letting you serve billions of documents without exploding your infrastructure budget.",
       "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
+      "funding_stage": "seed",
+      "funding_amount": "$26 million",
       "hq": "",
-      "website": "https://www.rhem.ai",
-      "source_url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
-      "discovered_at": "2026-11-30T18:42:59+00:00",
-      "source": "yc",
-      "score": 70,
+      "website": "https://keenable.ai",
+      "source_url": "https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/",
+      "discovered_at": "2026-12-02T01:37:32+00:00",
+      "source": "web",
+      "score": 83,
       "gaps": [
         "location",
-        "funding amount",
-        "investors",
+        "tech stack",
         "phone"
       ],
       "contact": {
-        "website": "https://www.rhem.ai",
+        "website": "https://keenable.ai",
         "emails": [
           {
-            "value": "support@rhem.ai",
+            "value": "support@keenable.ai",
             "kind": "support",
-            "source_url": "https://www.rhem.ai/contact"
-          },
-          {
-            "value": "cancel@rhem.ai",
-            "kind": "person",
-            "source_url": "https://www.rhem.ai/contact"
-          },
-          {
-            "value": "service@rhem.ai",
-            "kind": "person",
-            "source_url": "https://www.rhem.ai/contact"
-          },
-          {
-            "value": "privacy@rhem.ai",
-            "kind": "other",
-            "source_url": "https://www.rhem.ai/contact"
+            "source_url": "https://keenable.ai/contact"
           }
         ],
         "phones": [],
-        "socials": {},
-        "contact_page": "https://www.rhem.ai/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.rhem.ai/",
-          "https://www.rhem.ai/contact"
-        ],
-        "enriched_at": "2026-11-30T18:43:50+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Intercom",
-            "category": "support"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Xi2-meet-rhosie-the-fully-autonomous-care-robot",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-11-30T18:43:35+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Jacob Shen",
-          "role": "founder / founding engineer",
-          "org": "Rhem Labs",
-          "evidence": "Jacob Shen: Berkeley CS & DS, researcher at Berkeley AI Research (BAIR) with a focus on full-stack autonomous driving and simulation training, founding engineer at Mattoboard.",
-          "linkedin": "https://www.linkedin.com/in/jacobshenn",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Huey Shen",
-          "role": "founder / executive leader",
-          "org": "Rhem Labs",
-          "evidence": "Huey Shen: Executive leader with 30+ years of experience building smart hardware with embedded software at scale and leading global operations across North America, Europe and Asia.",
-          "linkedin": "https://www.linkedin.com/in/jacobshenn",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Jacob Shen",
-          "rel": "founded",
-          "dst": "Rhem Labs",
-          "evidence": "Jacob Shen: ... founding engineer at Mattoboard."
-        },
-        {
-          "src": "Huey Shen",
-          "rel": "founded",
-          "dst": "Rhem Labs",
-          "evidence": "Huey Shen: Executive leader with 30+ years of experience building smart hardware..."
-        }
-      ]
-    },
-    {
-      "company_name": "Strac",
-      "core_product": "Strac AI Security discovers and controls AI tools, agents, and plugins on laptops to prevent data loss and risky actions.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling real‑time, on‑device monitoring and policy enforcement across thousands of diverse AI agents and plugins.",
-      "value_prop_pitch": "You could offload the heavy lifting of real‑time policy checks to a Next.js front‑end that surfaces vector‑based semantic insights into each agent's behavior, letting security teams query \"what does this tool access?\" in milliseconds. Then a lightweight edge service can use those vectors to instantly block or allow actions without pulling the laptop offline.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "Bellevue, US",
-      "website": "https://www.strac.io",
-      "source_url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
-      "discovered_at": "2026-11-30T18:42:59+00:00",
-      "source": "yc",
-      "score": 69,
-      "gaps": [
-        "funding amount",
-        "tech stack",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://www.strac.io",
-        "emails": [
-          {
-            "value": "hello@strac.io",
-            "kind": "general",
-            "source_url": "https://www.strac.io/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+19499540314",
-            "kind": "main",
-            "source_url": "https://www.strac.io/about"
-          },
-          {
-            "value": "+14185470286",
-            "kind": "main",
-            "source_url": "https://www.strac.io/contact"
-          }
-        ],
         "socials": {
-          "linkedin": "https://www.linkedin.com/in/aatishmandelecha",
-          "twitter": "https://x.com/aatishm"
+          "github": "https://github.com/keenableai",
+          "linkedin": "https://www.linkedin.com/company/keenableai",
+          "twitter": "https://x.com/KeenableAI"
         },
-        "contact_page": "https://www.strac.io/contact",
+        "contact_page": "https://keenable.ai/contact",
         "product_access": [
           {
-            "label": "Demo PII PHI",
-            "url": "https://www.strac.io/demo-videos"
+            "label": "Docs",
+            "url": "https://app.keenable.ai/docs"
           },
           {
-            "label": "Get started",
-            "url": "https://www.strac.io/pricing"
+            "label": "Try now",
+            "url": "https://app.keenable.ai/signup"
           },
           {
-            "label": "Pricing Single CMS",
-            "url": "https://darktemplate.webflow.io/product/advanced"
+            "label": "Docs",
+            "url": "https://docs.keenable.ai"
+          },
+          {
+            "label": "sign up",
+            "url": "https://keenable.ai/signup"
           }
         ],
         "pages_crawled": [
-          "https://www.strac.io/",
-          "https://www.strac.io/about",
-          "https://www.strac.io/contact"
+          "https://keenable.ai/",
+          "https://keenable.ai/about",
+          "https://keenable.ai/team",
+          "https://keenable.ai/contact"
         ],
-        "enriched_at": "2026-11-30T18:44:01+00:00",
+        "enriched_at": "2026-12-02T01:39:18+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Webflow",
-            "category": "cms"
-          },
-          {
-            "name": "Intercom",
-            "category": "support"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Calendly",
-            "category": "scheduling"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-11-30T18:43:35+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Aatish M",
-          "role": "Founder",
-          "org": "Strac",
-          "evidence": "I'm Aatish, founder of Strac",
-          "linkedin": "https://www.linkedin.com/in/aatishmandelecha",
-          "twitter": "https://x.com/aatishm",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.strac.io/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Aatish M",
-          "rel": "founded",
-          "dst": "Strac",
-          "evidence": "I'm Aatish, founder of Strac"
-        }
-      ]
-    },
-    {
-      "company_name": "CNH",
-      "core_product": "Work on autonomy and precision agriculture, applying AI, machine learning, and computer vision to real-world agricultural problems. You'll help develop, evaluate, and deploy models alongside our engineering team.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://join.cnh.com",
-      "source_url": "https://news.ycombinator.com/item?id=50339641",
-      "discovered_at": "2026-11-30T18:43:35+00:00",
-      "source": "hiring",
-      "score": 29,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://join.cnh.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/cnh",
-          "twitter": "https://x.com/CNHIndustrial"
-        },
-        "contact_page": "https://join.cnh.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://join.cnh.com/",
-          "https://join.cnh.com/about",
-          "https://join.cnh.com/contact",
-          "https://join.cnh.com/team"
-        ],
-        "enriched_at": "2026-11-30T18:44:31+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Vue",
-            "category": "framework"
-          },
-          {
-            "name": "WordPress",
-            "category": "cms"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50339641",
-          "roles": [
-            "AI Engineer Intern"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-11-02T16:48:54Z",
-          "seen_at": "2026-11-30T18:43:35+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Juro",
-      "core_product": "Juro is an AI contract automation platform used by in-house legal and business teams. Our Agentic team builds Operator, the agent that works across contracts inside Juro: it answers questions and takes action on legal data. You'd build the ",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://juro.com",
-      "source_url": "https://news.ycombinator.com/item?id=50339551",
-      "discovered_at": "2026-11-30T18:43:35+00:00",
-      "source": "hiring",
-      "score": 35,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://juro.com",
-        "emails": [
-          {
-            "value": "support@juro.com",
-            "kind": "support",
-            "source_url": "https://juro.com/about-us"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/juro",
-          "twitter": "https://x.com/GetJuro",
-          "github": "https://github.com/juro-privacy"
-        },
-        "contact_page": "https://juro.com/contact-us",
-        "product_access": [
-          {
-            "label": "TRY COPILOT + JURO",
-            "url": "https://juro.com/integrations/copilot"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://juro.com/pricing"
-          },
-          {
-            "label": "Sign up now",
-            "url": "https://juro.com/events/skills-webinar"
-          }
-        ],
-        "pages_crawled": [
-          "https://juro.com/",
-          "https://juro.com/about-us",
-          "https://juro.com/contact-us"
-        ],
-        "enriched_at": "2026-11-30T18:44:38+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Webflow",
+            "name": "Framer",
             "category": "cms"
           },
           {
@@ -607,19 +366,151 @@
             "category": "marketing"
           },
           {
-            "name": "Intercom",
-            "category": "support"
-          },
-          {
             "name": "PostHog",
             "category": "analytics"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Supabase",
+            "category": "backend"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Andrey Styskin",
+          "role": "Co‑founder",
+          "org": "Keenable",
+          "evidence": "Andrey Styskin, who previously led Russian search giant Yandex’s search, AI, and cloud division, ... are working to solve that problem with their new startup, Keenable",
+          "linkedin": "https://www.linkedin.com/in/andrey-styskin",
+          "twitter": "https://x.com/styskin",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Matthias Petri",
+          "role": "Co‑founder",
+          "org": "Keenable",
+          "evidence": "German AI scientist Matthias Petri are working to solve that problem with their new startup, Keenable",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Zhenya Loginov",
+          "role": "Partner",
+          "org": "Accel",
+          "evidence": "According to Accel partner Zhenya Loginov, who led the investment, AI players have very few options ...",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Andrey Styskin",
+          "rel": "founded",
+          "dst": "Keenable",
+          "evidence": "Andrey Styskin ... are working to solve that problem with their new startup, Keenable"
+        },
+        {
+          "src": "Matthias Petri",
+          "rel": "cofounded",
+          "dst": "Keenable",
+          "evidence": "German AI scientist Matthias Petri are working to solve that problem with their new startup, Keenable"
+        },
+        {
+          "src": "Accel",
+          "rel": "invested_in",
+          "dst": "Keenable",
+          "evidence": "Accel led the funding round, which also saw participation from Conviction Partners and some business angels"
+        },
+        {
+          "src": "Conviction Partners",
+          "rel": "invested_in",
+          "dst": "Keenable",
+          "evidence": "Accel led the funding round, which also saw participation from Conviction Partners and some business angels"
+        },
+        {
+          "src": "Zhenya Loginov",
+          "rel": "invested_in",
+          "dst": "Keenable",
+          "evidence": "According to Accel partner Zhenya Loginov, who led the investment, AI players have very few options"
+        }
+      ]
+    },
+    {
+      "company_name": "Aevius Labs, Inc.",
+      "core_product": "Aevius builds a patient intelligence platform that uses foundation models to integrate medical records, imaging and other clinical data over time.",
+      "tech_stack": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "AWS"
+      ],
+      "likely_bottleneck": "scaling multimodal medical data pipelines and keeping the vector embeddings up‑to‑date across billions of records",
+      "value_prop_pitch": "You could wrap your data ingestion and UI in a Next.js app that lazily loads patient views while you pre‑compute embeddings in the background. Then a vector‑semantic search layer would let clinicians instantly retrieve the most relevant longitudinal insights without rebuilding the whole model each time.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "$20.00M",
+      "hq": "Boston, Massachusetts",
+      "website": "https://aevius.ai",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/",
+      "discovered_at": "2026-12-02T01:37:32+00:00",
+      "source": "edgar",
+      "score": 82,
+      "gaps": [
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://aevius.ai",
+        "emails": [
+          {
+            "value": "partners@aevius.ai",
+            "kind": "sales",
+            "source_url": "https://aevius.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/aevius-labs",
+          "twitter": "https://x.com/aeviuslabs"
+        },
+        "contact_page": "https://aevius.ai/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://aevius.ai/",
+          "https://aevius.ai/about",
+          "https://aevius.ai/contact",
+          "https://aevius.ai/#team"
+        ],
+        "enriched_at": "2026-12-02T01:39:25+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
           },
           {
-            "name": "Mixpanel",
+            "name": "Google Analytics",
             "category": "analytics"
           },
           {
@@ -630,17 +521,1187 @@
       },
       "signals": [
         {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-01T17:20:38-05:00",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Rowland Pettit, MD, PhD, MBA",
+          "role": "CEO & Co-Founder",
+          "org": "Aevius Labs, Inc.",
+          "evidence": "Rowland Pettit, MD, PhD, MBA — Executive Officer, Director",
+          "linkedin": "https://www.linkedin.com/in/rowland-pettit-9531b8124/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/"
+        },
+        {
+          "name": "Faisal Mahmood, PhD",
+          "role": "Scientific Co-Founder",
+          "org": "Aevius Labs, Inc.",
+          "evidence": "Faisal Mahmood, PhD — Director",
+          "linkedin": "https://www.linkedin.com/in/faisalmmd/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/"
+        },
+        {
+          "name": "Long Phi Le, MD, PhD",
+          "role": "Scientific Co-Founder",
+          "org": "Aevius Labs, Inc.",
+          "evidence": "Long Phi Le, MD, PhD — Director",
+          "linkedin": "https://www.linkedin.com/in/long-phi-le-91190537/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/"
+        },
+        {
+          "name": "Kevin Davis",
+          "role": "Chief Commercial Officer",
+          "org": "Aevius Labs, Inc.",
+          "evidence": "Kevin Davis — Executive Officer",
+          "linkedin": "https://www.linkedin.com/in/kevin-davis-325420a",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Rowland Pettit, MD, PhD, MBA",
+          "rel": "founded",
+          "dst": "Aevius Labs, Inc.",
+          "evidence": "Rowland Pettit, MD, PhD, MBA — Executive Officer, Director"
+        },
+        {
+          "src": "Faisal Mahmood, PhD",
+          "rel": "cofounded",
+          "dst": "Aevius Labs, Inc.",
+          "evidence": "Faisal Mahmood, PhD — Director"
+        },
+        {
+          "src": "Long Phi Le, MD, PhD",
+          "rel": "cofounded",
+          "dst": "Aevius Labs, Inc.",
+          "evidence": "Long Phi Le, MD, PhD — Director"
+        }
+      ]
+    },
+    {
+      "company_name": "Agentcard",
+      "core_product": "opencommerce MCP – an AI‑powered shopping agent that searches millions of stores in seconds and lets users approve purchases with a passkey or Face ID.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling real‑time semantic search across millions of product catalogs while keeping latency low.",
+      "value_prop_pitch": "I can refactor your front‑end with Next.js to give you a fast, incremental static‑generation layer that caches search results and reduces server load. Then I’ll add a vector‑based semantic search layer so you can retrieve relevant products instantly without scanning every store each time.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://agentcard.com",
+      "source_url": "https://www.ycombinator.com/launches/YOw-opencommerce-mcp-faster-smarter-shopping-in-muse-across-millions-of-stores",
+      "discovered_at": "2026-12-02T01:37:32+00:00",
+      "source": "yc",
+      "score": 87,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://agentcard.com",
+        "emails": [
+          {
+            "value": "karen@agentcard.com",
+            "kind": "person",
+            "source_url": "https://agentcard.com/about"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/agentcardhq",
+          "linkedin": "https://www.linkedin.com/company/agentcard"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Get started",
+            "url": "https://agentcard.com/get-started"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://agentcard.com/pricing"
+          },
+          {
+            "label": "Get started",
+            "url": "https://opencommerce.sh"
+          },
+          {
+            "label": "Documentation",
+            "url": "https://docs.agentcard.com"
+          }
+        ],
+        "pages_crawled": [
+          "https://agentcard.com/",
+          "https://agentcard.com/about"
+        ],
+        "enriched_at": "2026-12-02T01:39:29+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/YOw-opencommerce-mcp-faster-smarter-shopping-in-muse-across-millions-of-stores",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Karen Serfaty",
+          "role": "CEO @ Agentcard",
+          "org": "Agentcard",
+          "evidence": "Karen Serfaty: CEO @ Agentcard. Prev. CEO @ Atlas (acq. by Remote).",
+          "linkedin": "https://www.linkedin.com/in/keyserfaty",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Felipe Abello",
+          "role": "CTO @ Agentcard",
+          "org": "Agentcard",
+          "evidence": "Felipe Abello: CTO @ Agentcard. Employee #1 @ Rappi. Prev. CEO @ Helloguru (YC W22).",
+          "linkedin": "https://www.linkedin.com/in/pipeabello",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Paul Graham",
+          "role": "Co-founder YC",
+          "org": "Agentcard",
+          "evidence": "Paul Graham Co-founder YC",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Tobi Lütke",
+          "role": "CEO Shopify",
+          "org": "Agentcard",
+          "evidence": "Tobi Lütke CEO Shopify",
+          "linkedin": "https://www.linkedin.com/in/tobiaslutke",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Dharmesh Shah",
+          "role": "CTO HubSpot",
+          "org": "Agentcard",
+          "evidence": "Dharmesh Shah CTO HubSpot",
+          "linkedin": "https://www.linkedin.com/in/dharmesh",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Michael Grinich",
+          "role": "CEO WorkOS",
+          "org": "Agentcard",
+          "evidence": "Michael Grinich CEO WorkOS",
+          "linkedin": "https://www.linkedin.com/in/grinich",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Guillermo Rauch",
+          "role": "CEO Vercel",
+          "org": "Agentcard",
+          "evidence": "Guillermo Rauch CEO Vercel",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Darragh Buckley",
+          "role": "CEO Increase",
+          "org": "Agentcard",
+          "evidence": "Darragh Buckley CEO Increase",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Alfonso Gómez-Jordana",
+          "role": "CEO Crossmint",
+          "org": "Agentcard",
+          "evidence": "Alfonso Gómez-Jordana CEO Crossmint",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Simón Borrero",
+          "role": "CEO Rappi",
+          "org": "Agentcard",
+          "evidence": "Simón Borrero CEO Rappi",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Felipe Villamarín",
+          "role": "Co-founder Rappi",
+          "org": "Agentcard",
+          "evidence": "Felipe Villamarín Co-founder Rappi",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Joshua Schachter",
+          "role": "Founder Delicious",
+          "org": "Agentcard",
+          "evidence": "Joshua Schachter Founder Delicious",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Boris Jabes",
+          "role": "CEO Census",
+          "org": "Agentcard",
+          "evidence": "Boris Jabes CEO Census",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Valentino Constantinou",
+          "role": "Member of Technical Staff",
+          "org": "Agentcard",
+          "evidence": "Valentino Constantinou Member of Technical Staff",
+          "linkedin": "https://www.linkedin.com/in/vconstantinou/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Pilar Martinez",
+          "role": "Member of Marketing Staff",
+          "org": "Agentcard",
+          "evidence": "Pilar Martinez Member of Marketing Staff",
+          "linkedin": "https://www.linkedin.com/in/pilar-martinez-mon/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Adam D’Angelo",
+          "role": "Board OpenAI",
+          "org": "Agentcard",
+          "evidence": "Adam D’Angelo Board OpenAI",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Ken Kocienda",
+          "role": "Apple",
+          "org": "Agentcard",
+          "evidence": "Ken Kocienda Apple",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Charlie Songhurst",
+          "role": "Board Meta",
+          "org": "Agentcard",
+          "evidence": "Charlie Songhurst Board Meta",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Nicky Montana",
+          "role": "Zero Knowledge Ventures",
+          "org": "Agentcard",
+          "evidence": "Nicky Montana Zero Knowledge Ventures",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Danny Conway",
+          "role": "Symphony Ventures",
+          "org": "Agentcard",
+          "evidence": "Danny Conway Symphony Ventures",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Dan Levine",
+          "role": "Ex-Accel",
+          "org": "Agentcard",
+          "evidence": "Dan Levine Ex-Accel",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Michelle Bu",
+          "role": "Stripe",
+          "org": "Agentcard",
+          "evidence": "Michelle Bu Stripe",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Sebastian Bensusan",
+          "role": "Ex-Stripe",
+          "org": "Agentcard",
+          "evidence": "Sebastian Bensusan Ex-Stripe",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Gabriel Benmergui",
+          "role": "silver.dev",
+          "org": "Agentcard",
+          "evidence": "Gabriel Benmergui silver.dev",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Christopher Stromeyer",
+          "role": "dLocal",
+          "org": "Agentcard",
+          "evidence": "Christopher Stromeyer dLocal",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Karen Serfaty",
+          "rel": "previously_at",
+          "dst": "Atlas",
+          "evidence": "Prev. CEO @ Atlas (acq. by Remote)."
+        },
+        {
+          "src": "Felipe Abello",
+          "rel": "previously_at",
+          "dst": "Rappi",
+          "evidence": "Employee #1 @ Rappi."
+        },
+        {
+          "src": "Felipe Abello",
+          "rel": "previously_at",
+          "dst": "Helloguru",
+          "evidence": "Prev. CEO @ Helloguru (YC W22)."
+        },
+        {
+          "src": "Karen Serfaty",
+          "rel": "cofounded",
+          "dst": "Agentcard",
+          "evidence": "Karen Serfaty CEO & Co-Founder"
+        },
+        {
+          "src": "Felipe Abello",
+          "rel": "cofounded",
+          "dst": "Agentcard",
+          "evidence": "Felipe Abello CTO & Co-Founder"
+        },
+        {
+          "src": "Valentino Constantinou",
+          "rel": "works_at",
+          "dst": "Agentcard",
+          "evidence": "Valentino Constantinou Member of Technical Staff"
+        },
+        {
+          "src": "Pilar Martinez",
+          "rel": "works_at",
+          "dst": "Agentcard",
+          "evidence": "Pilar Martinez Member of Marketing Staff"
+        },
+        {
+          "src": "Paul Graham",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Paul Graham Co-founder YC"
+        },
+        {
+          "src": "Tobi Lütke",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Tobi Lütke CEO Shopify"
+        },
+        {
+          "src": "Dharmesh Shah",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Dharmesh Shah CTO HubSpot"
+        },
+        {
+          "src": "Michael Grinich",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Michael Grinich CEO WorkOS"
+        },
+        {
+          "src": "Guillermo Rauch",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Guillermo Rauch CEO Vercel"
+        },
+        {
+          "src": "Darragh Buckley",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Darragh Buckley CEO Increase"
+        },
+        {
+          "src": "Alfonso Gómez-Jordana",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Alfonso Gómez-Jordana CEO Crossmint"
+        },
+        {
+          "src": "Adam D’Angelo",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Adam D’Angelo Board OpenAI"
+        },
+        {
+          "src": "Simón Borrero",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Simón Borrero CEO Rappi"
+        },
+        {
+          "src": "Ken Kocienda",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Ken Kocienda Apple"
+        },
+        {
+          "src": "Felipe Villamarín",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Felipe Villamarín Co-founder Rappi"
+        },
+        {
+          "src": "Charlie Songhurst",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Charlie Songhurst Board Meta"
+        },
+        {
+          "src": "Joshua Schachter",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Joshua Schachter Founder Delicious"
+        },
+        {
+          "src": "Nicky Montana",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Nicky Montana Zero Knowledge Ventures"
+        },
+        {
+          "src": "Boris Jabes",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Boris Jabes CEO Census"
+        },
+        {
+          "src": "Danny Conway",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Danny Conway Symphony Ventures"
+        },
+        {
+          "src": "Dan Levine",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Dan Levine Ex-Accel"
+        },
+        {
+          "src": "Michelle Bu",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Michelle Bu Stripe"
+        },
+        {
+          "src": "Sebastian Bensusan",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Sebastian Bensusan Ex-Stripe"
+        },
+        {
+          "src": "Gabriel Benmergui",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Gabriel Benmergui silver.dev"
+        },
+        {
+          "src": "Christopher Stromeyer",
+          "rel": "invested_in",
+          "dst": "Agentcard",
+          "evidence": "Christopher Stromeyer dLocal"
+        }
+      ]
+    },
+    {
+      "company_name": "Microcom",
+      "core_product": "MICROCOM Group (Montreal, founded 1992; IT infrastructure, cybersecurity, business applications) is building an AI-driven management system for SMEs. A beta is in production: AI agents write, test and ship much of the code under our team's ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50723810",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [
+          {
+            "value": "careers@microcom.ca",
+            "kind": "other",
+            "source_url": "https://news.ycombinator.com/item?id=50723810"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-02T01:40:01+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50339551",
+          "url": "https://news.ycombinator.com/item?id=50723810",
           "roles": [
-            "AI Engineer (Agentic team)"
+            "Generative AI Engineer – LLM",
+            "RAG",
+            "Python"
+          ],
+          "role_kinds": [
+            "eng",
+            "other"
+          ],
+          "posted_at": "2026-12-02T01:25:53Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "CX2",
+      "core_product": "CX2 builds electronic warfare systems that detect, disrupt and defend the electromagnetic spectrum. Venture-backed, already deployed, founders from Meta, SpaceX, Epirus and the DoD.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50723336",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-02T01:40:05+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50723336",
+          "roles": [
+            "Signal Processing Engineer"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-11-02T16:43:55Z",
-          "seen_at": "2026-11-30T18:43:35+00:00"
+          "posted_at": "2026-12-02T00:35:24Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Leny",
+      "core_product": "Leny is an AI-native commercial real estate lender. We lend $1M to $20M on commercial property, initially focused on Florida, and give borrowers a yes or no within 48 hours. Our own system reads every deal, and more than $50M has funded thr",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://leny.com",
+      "source_url": "https://news.ycombinator.com/item?id=50723260",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 43,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://leny.com",
+        "emails": [
+          {
+            "value": "deals@leny.com",
+            "kind": "person",
+            "source_url": "https://leny.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://leny.com/",
+          "https://leny.com/about"
+        ],
+        "enriched_at": "2026-12-02T01:40:07+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50723260",
+          "roles": [
+            "Founding Engineer",
+            "Senior Full-Stack Engineer (AI)"
+          ],
+          "role_kinds": [
+            "founding",
+            "eng"
+          ],
+          "posted_at": "2026-12-02T00:27:15Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Itai Kathein",
+          "role": "Founder",
+          "org": "Leny LLC",
+          "evidence": "Itai Kathein, Founder",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Itai Kathein",
+          "rel": "founded",
+          "dst": "Leny LLC",
+          "evidence": "Itai Kathein, Founder"
+        }
+      ]
+    },
+    {
+      "company_name": "Hand",
+      "core_product": "We’re building persistent cloud computers for people and AI agents (sorry for the vagueness, we don’t want to show our Hand just yet)",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://handandstone.com",
+      "source_url": "https://news.ycombinator.com/item?id=50723179",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://handandstone.com",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://handandstone.com/",
+          "https://handandstone.com/",
+          "https://handandstone.com/"
+        ],
+        "enriched_at": "2026-12-02T01:40:13+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50723179",
+          "roles": [
+            "Founding Systems Engineers"
+          ],
+          "role_kinds": [
+            "founding"
+          ],
+          "posted_at": "2026-12-02T00:17:23Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Prophet Town LLC",
+      "core_product": "We are a people-first, boutique tech agency creating on-demand teams and software solutions for long-standing clients. These clients trust us to practice engineering excellence as though we were members of their own staff. Our leadership te",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50723126",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-02T01:40:15+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50723126",
+          "roles": [
+            "Various Software Engineering Roles"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-02T00:11:40Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Sluicebox",
+      "core_product": "Sluicebox builds AI systems that help manufacturers measure and cut the carbon footprint of complex products, starting with electronics. Customers use us for product carbon footprints (LCA), supplier data collection and compliance answers, ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://sluicebox.ai",
+      "source_url": "https://news.ycombinator.com/item?id=50722965",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://sluicebox.ai",
+        "emails": [
+          {
+            "value": "media@sluicebox.ai",
+            "kind": "press",
+            "source_url": "https://sluicebox.ai/about"
+          },
+          {
+            "value": "talent@sluicebox.ai",
+            "kind": "person",
+            "source_url": "https://news.ycombinator.com/item?id=50722965"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/sluicebox-ai"
+        },
+        "contact_page": "https://sluicebox.ai/contact-us",
+        "product_access": [],
+        "pages_crawled": [
+          "https://sluicebox.ai/",
+          "https://sluicebox.ai/about",
+          "https://sluicebox.ai/contact-us"
+        ],
+        "enriched_at": "2026-12-02T01:40:18+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50722965",
+          "roles": [
+            "Senior AI Product Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T23:58:19Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Mary & Pip",
+      "core_product": "Mary & Pip is a personal finance and investing platform currently available for download from the U.S. App Store. We're a registered investment advisor, so we have to comply with regulatory systems.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://maryandpip.com",
+      "source_url": "https://news.ycombinator.com/item?id=50722370",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://maryandpip.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/mary-and-pip"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Documentation",
+            "url": "https://maryandpip.com/documentation"
+          }
+        ],
+        "pages_crawled": [
+          "https://maryandpip.com/",
+          "https://maryandpip.com/about"
+        ],
+        "enriched_at": "2026-12-02T01:40:22+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Framer",
+            "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50722370",
+          "roles": [
+            "Full-Stack Software Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T23:09:00Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "ML6",
+      "core_product": "We are an AI engineering company that builds end-to-end AI solutions. By applying the latest AI research, we keep our clients at the forefront of innovation.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.ml6.eu",
+      "source_url": "https://news.ycombinator.com/item?id=50722054",
+      "discovered_at": "2026-12-02T01:39:00+00:00",
+      "source": "hiring",
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email"
+      ],
+      "contact": {
+        "website": "https://www.ml6.eu",
+        "emails": [],
+        "phones": [
+          {
+            "value": "+3293960305",
+            "kind": "main",
+            "source_url": "https://www.ml6.eu/en/contact"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/ml6team",
+          "github": "https://github.com/ml6team"
+        },
+        "contact_page": "https://www.ml6.eu/en/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.ml6.eu/en/",
+          "https://www.ml6.eu/en/ml6-explained/about",
+          "https://www.ml6.eu/en/ml6-explained/about/leadership",
+          "https://www.ml6.eu/en/contact",
+          "https://www.ml6.eu/en/ml6-explained/careers/team"
+        ],
+        "enriched_at": "2026-12-02T01:40:27+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50722054",
+          "roles": [
+            "Senior AI Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T22:36:38Z",
+          "seen_at": "2026-12-02T01:39:00+00:00"
         }
       ],
       "people": [],
@@ -650,37 +1711,74 @@
   "diff": {
     "added": [
       {
-        "company": "Ace Waves",
-        "score": 85,
+        "company": "Scry Bio",
+        "score": 95,
         "source": "rss"
       },
       {
-        "company": "MetAI Technology Inc",
-        "score": 68,
+        "company": "AutoInference",
+        "score": 89,
+        "source": "rss"
+      },
+      {
+        "company": "Aevius Labs, Inc.",
+        "score": 82,
         "source": "edgar"
       },
       {
-        "company": "Rhem Labs",
-        "score": 70,
+        "company": "Agentcard",
+        "score": 87,
         "source": "yc"
       },
       {
-        "company": "Strac",
-        "score": 69,
-        "source": "yc"
-      },
-      {
-        "company": "CNH",
-        "score": 29,
+        "company": "Microcom",
+        "score": 21,
         "source": "hiring"
       },
       {
-        "company": "Juro",
-        "score": 35,
+        "company": "CX2",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Leny",
+        "score": 43,
+        "source": "hiring"
+      },
+      {
+        "company": "Hand",
+        "score": 21,
+        "source": "hiring"
+      },
+      {
+        "company": "Prophet Town LLC",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Sluicebox",
+        "score": 41,
+        "source": "hiring"
+      },
+      {
+        "company": "Mary & Pip",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "ML6",
+        "score": 33,
         "source": "hiring"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "Keenable",
+        "score": 83,
+        "score_before": 91,
+        "source": "web"
+      }
+    ]
   },
   "watchlist_hits": []
 }

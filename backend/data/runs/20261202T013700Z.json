@@ -1,0 +1,675 @@
+{
+  "run_id": "20261202T013700Z",
+  "started_at": "2026-12-02T01:37:00+00:00",
+  "duration_s": 215.4,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 176,
+    "selected": 9,
+    "crawled": 9,
+    "extracted": 6,
+    "relevant": 5,
+    "valid": 5
+  },
+  "tokens": 22756,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 41,
+    "rss": 50,
+    "hn": 36,
+    "web": 30,
+    "edgar": 7
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round November 2026",
+      "Series A round for developer tooling startup building vector search API for Next.js apps",
+      "seed funding announced for retrieval-augmented generation startup targeting web app developers",
+      "founder interview with RAG startup enabling data-heavy SaaS search solutions November 2026",
+      "venture capital invests in early-stage search infrastructure startup building real-time vector indexes"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG tooling",
+      "vector API",
+      "developer search",
+      "next.js search"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "launch_hn": {
+        "crawled": 5,
+        "accepted": 5,
+        "score_sum": 287,
+        "yield": 1.0,
+        "avg_score": 57.4
+      },
+      "rss": {
+        "crawled": 27,
+        "accepted": 17,
+        "score_sum": 1367,
+        "yield": 0.63,
+        "avg_score": 80.4
+      },
+      "yc": {
+        "crawled": 21,
+        "accepted": 21,
+        "score_sum": 1278,
+        "yield": 1.0,
+        "avg_score": 60.9
+      },
+      "hiring": {
+        "crawled": 10,
+        "accepted": 10,
+        "score_sum": 375,
+        "yield": 1.0,
+        "avg_score": 37.5
+      },
+      "edgar": {
+        "crawled": 24,
+        "accepted": 4,
+        "score_sum": 278,
+        "yield": 0.167,
+        "avg_score": 69.5
+      },
+      "web": {
+        "crawled": 11,
+        "accepted": 8,
+        "score_sum": 647,
+        "yield": 0.727,
+        "avg_score": 80.9
+      },
+      "hn": {
+        "crawled": 4,
+        "accepted": 1,
+        "score_sum": 40,
+        "yield": 0.25,
+        "avg_score": 40.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 2,
+      "web": 2,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 112,
+    "fallbacks": 0,
+    "avg_latency_ms": 72.1,
+    "jev_input_tokens": 53690,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-02T01:37:00+00:00",
+      "offset_s": 0.0,
+      "duration_s": 13.67,
+      "status": "ok",
+      "counts": {
+        "candidates": 176,
+        "src_hn": 34,
+        "src_launch_hn": 2,
+        "src_rss": 50,
+        "src_yc": 12,
+        "src_web": 30,
+        "src_edgar": 7,
+        "src_hiring": 41
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-02T01:37:13+00:00",
+      "offset_s": 13.67,
+      "duration_s": 7.5,
+      "status": "ok",
+      "counts": {
+        "in": 176,
+        "selected": 9,
+        "hiring_lane": 8,
+        "hiring_refreshed": 1
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 2, 'web': 2, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-02T01:37:21+00:00",
+      "offset_s": 21.17,
+      "duration_s": 11.49,
+      "status": "ok",
+      "counts": {
+        "requested": 9,
+        "crawled": 9
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-02T01:37:32+00:00",
+      "offset_s": 32.66,
+      "duration_s": 87.67,
+      "status": "ok",
+      "counts": {
+        "extracted": 6,
+        "relevant": 5,
+        "valid": 5
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-02T01:39:00+00:00",
+      "offset_s": 120.33,
+      "duration_s": 88.51,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "websites": 10,
+        "emails": 7,
+        "phones": 1
+      },
+      "notes": [
+        "structured data: 2 people",
+        "team llm: 28 people proposed, 27 grounded",
+        "team page: +25 people, +27 edges",
+        "no website found",
+        "no website found",
+        "team llm: 1 people proposed, 1 grounded",
+        "team page: +1 people, +1 edges",
+        "no website found"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-02T01:40:28+00:00",
+      "offset_s": 208.85,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 50
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-02T01:40:28+00:00",
+      "offset_s": 208.85,
+      "duration_s": 3.3,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "people": 39,
+        "edges": 52
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.42,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 41,
+      "seconds": 0.84,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 50,
+      "seconds": 2.92,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 36,
+      "seconds": 2.93,
+      "error": ""
+    },
+    "web": {
+      "candidates": 30,
+      "seconds": 11.51,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 7,
+      "seconds": 13.67,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 14539,
+    "completion_tokens": 8217,
+    "total_tokens": 22756,
+    "calls": 8,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 11951,
+        "completion_tokens": 5000,
+        "total_tokens": 16951,
+        "calls": 6
+      },
+      "team": {
+        "prompt_tokens": 2588,
+        "completion_tokens": 3217,
+        "total_tokens": 5805,
+        "calls": 2
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 14539,
+        "completion_tokens": 8217,
+        "total_tokens": 22756,
+        "calls": 8
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 14539,
+        "completion_tokens": 8217,
+        "total_tokens": 22756,
+        "calls": 8
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 176,
+    "crawled": 9,
+    "extracted": 6,
+    "relevant": 5,
+    "valid": 5,
+    "sources": {
+      "rss": 2,
+      "web": 1,
+      "edgar": 1,
+      "yc": 1
+    },
+    "people": 39,
+    "edges": 52,
+    "dropped_ungrounded": 10,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 10,
+    "with_website": 10,
+    "with_email": 8,
+    "with_phone": 1,
+    "people_linked": 16,
+    "avg_score": 50.0,
+    "qualified": 5,
+    "avg_qualified_score": 87.2,
+    "issues": {
+      "warn: empty tech_stack": 3,
+      "extraction error": 1,
+      "not a relevant startup page": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "app.tinyfloor.com/lobby",
+      "ventureburn.com/qdrant-raises-50m"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Scry Bio",
+      "url": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
+      "source": "rss",
+      "people": 3,
+      "edges": 5,
+      "score": 95,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://www.scrybio.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "AutoInference",
+      "url": "https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/",
+      "source": "rss",
+      "people": 10,
+      "edges": 10,
+      "score": 89,
+      "gaps": [
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://www.autoinference.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Keenable",
+      "url": "https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/",
+      "source": "web",
+      "people": 3,
+      "edges": 5,
+      "score": 83,
+      "gaps": [
+        "location",
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://keenable.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Aevius Labs, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/",
+      "source": "edgar",
+      "people": 4,
+      "edges": 3,
+      "score": 82,
+      "gaps": [
+        "investors",
+        "phone"
+      ],
+      "website": "https://aevius.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Agentcard",
+      "url": "https://www.ycombinator.com/launches/YOw-opencommerce-mcp-faster-smarter-shopping-in-muse-across-millions-of-stores",
+      "source": "yc",
+      "people": 2,
+      "edges": 3,
+      "score": 87,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://agentcard.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Microcom",
+      "url": "https://news.ycombinator.com/item?id=50723810",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "CX2",
+      "url": "https://jobs.lever.co/cx2/54e50140-ec8b-4e1d-913d-f3e7d4745a0b",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Leny",
+      "url": "https://leny.com/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 43,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://leny.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Hand",
+      "url": "https://news.ycombinator.com/item?id=50723179",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://handandstone.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Prophet Town LLC",
+      "url": "https://forms.gle/uyihGNVmXpFSDB1u7",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Sluicebox",
+      "url": "https://sluicebox.ai",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://sluicebox.ai",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Mary & Pip",
+      "url": "https://maryandpip.com/careers/full-stack-engineer",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://maryandpip.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "ML6",
+      "url": "https://www.ml6.eu/en/customers/cases/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email"
+      ],
+      "website": "https://www.ml6.eu",
+      "emails": 0,
+      "phones": 1
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2167644/000216764426000001/",
+      "source": "edgar",
+      "reasons": [
+        "extraction error"
+      ]
+    },
+    {
+      "url": "https://cloider.com",
+      "source": "hn",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [
+    "extract failed https://www.sec.gov/Archives/edgar/data/2167644/000216764426000001/: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m5bf9z41exwbn31jnvk60sb3` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5724, Requested 2733. Please try again in 3.4275s. Need more tokens? Upgrade to Dev Tier today at https:/"
+  ],
+  "diff": {
+    "added": [
+      {
+        "company": "Scry Bio",
+        "score": 95,
+        "source": "rss"
+      },
+      {
+        "company": "AutoInference",
+        "score": 89,
+        "source": "rss"
+      },
+      {
+        "company": "Aevius Labs, Inc.",
+        "score": 82,
+        "source": "edgar"
+      },
+      {
+        "company": "Agentcard",
+        "score": 87,
+        "source": "yc"
+      },
+      {
+        "company": "Microcom",
+        "score": 21,
+        "source": "hiring"
+      },
+      {
+        "company": "CX2",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Leny",
+        "score": 43,
+        "source": "hiring"
+      },
+      {
+        "company": "Hand",
+        "score": 21,
+        "source": "hiring"
+      },
+      {
+        "company": "Prophet Town LLC",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Sluicebox",
+        "score": 41,
+        "source": "hiring"
+      },
+      {
+        "company": "Mary & Pip",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "ML6",
+        "score": 33,
+        "source": "hiring"
+      }
+    ],
+    "updated": [
+      {
+        "company": "Keenable",
+        "score": 83,
+        "score_before": 91,
+        "source": "web"
+      }
+    ]
+  }
+}
