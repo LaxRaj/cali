@@ -73,6 +73,14 @@
       "score": 61
     },
     {
+      "id": "xenops",
+      "label": "XENOPS",
+      "type": "startup",
+      "degree": 13,
+      "website": "https://xenops.ai",
+      "score": 68
+    },
+    {
       "id": "coprod",
       "label": "coprod",
       "type": "startup",
@@ -520,7 +528,7 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 72
+      "score": 87
     },
     {
       "id": "one silicon chip photonics (oscp)",
@@ -663,14 +671,6 @@
       "score": 72
     },
     {
-      "id": "nextesy",
-      "label": "nextesy",
-      "type": "startup",
-      "degree": 5,
-      "website": "https://nextesy.com",
-      "score": 71
-    },
-    {
       "id": "deeptune",
       "label": "Deeptune",
       "type": "startup",
@@ -685,6 +685,14 @@
       "degree": 5,
       "website": "https://www.scrybio.ai",
       "score": 95
+    },
+    {
+      "id": "nextesy",
+      "label": "nextesy",
+      "type": "startup",
+      "degree": 5,
+      "website": "https://nextesy.com",
+      "score": 71
     },
     {
       "id": "guillaume miara",
@@ -1059,14 +1067,6 @@
       "score": 67
     },
     {
-      "id": "korben",
-      "label": "Korben",
-      "type": "startup",
-      "degree": 3,
-      "website": "https://www.korbenforpeople.com",
-      "score": 72
-    },
-    {
       "id": "consus",
       "label": "Consus",
       "type": "startup",
@@ -1121,6 +1121,14 @@
       "degree": 3,
       "website": "https://aevius.ai",
       "score": 82
+    },
+    {
+      "id": "korben",
+      "label": "Korben",
+      "type": "startup",
+      "degree": 3,
+      "website": "https://www.korbenforpeople.com",
+      "score": 72
     },
     {
       "id": "vishnu",
@@ -2263,6 +2271,12 @@
       "degree": 2
     },
     {
+      "id": "lightbank",
+      "label": "Lightbank",
+      "type": "org",
+      "degree": 2
+    },
+    {
       "id": "citi ventures",
       "label": "Citi Ventures",
       "type": "org",
@@ -2361,6 +2375,12 @@
     {
       "id": "lakestar",
       "label": "Lakestar",
+      "type": "org",
+      "degree": 2
+    },
+    {
+      "id": "feld ventures",
+      "label": "Feld Ventures",
       "type": "org",
       "degree": 2
     },
@@ -6922,16 +6942,6 @@
       }
     },
     {
-      "id": "lucas goumarre",
-      "label": "Lucas Goumarre",
-      "type": "person",
-      "degree": 1,
-      "role": "Cofondateur",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/goumarrelucas"
-      }
-    },
-    {
       "id": "tim lupo",
       "label": "Tim Lupo",
       "type": "person",
@@ -7448,30 +7458,6 @@
       "links": {}
     },
     {
-      "id": "arvid lithander",
-      "label": "Arvid Lithander",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
-      "id": "bjorn bergstrom",
-      "label": "Bjorn Bergstrom",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
-      "id": "shannon cullum",
-      "label": "Shannon Cullum",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
       "id": "itai kathein",
       "label": "Itai Kathein",
       "type": "person",
@@ -7562,14 +7548,6 @@
       }
     },
     {
-      "id": "sajeev magesh",
-      "label": "Sajeev Magesh",
-      "type": "person",
-      "degree": 1,
-      "role": "Founder",
-      "links": {}
-    },
-    {
       "id": "giang legrice",
       "label": "Giang LeGrice",
       "type": "person",
@@ -7592,6 +7570,96 @@
       "degree": 1,
       "role": "Chief Growth Officer",
       "links": {}
+    },
+    {
+      "id": "arvid lithander",
+      "label": "Arvid Lithander",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "bjorn bergstrom",
+      "label": "Bjorn Bergstrom",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "shannon cullum",
+      "label": "Shannon Cullum",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "sajeev magesh",
+      "label": "Sajeev Magesh",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {}
+    },
+    {
+      "id": "will gibbs",
+      "label": "Will Gibbs",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder & CEO",
+      "links": {}
+    },
+    {
+      "id": "tom massey",
+      "label": "Tom Massey",
+      "type": "person",
+      "degree": 1,
+      "role": "Research Principal, Applied Systems",
+      "links": {}
+    },
+    {
+      "id": "charles lyford",
+      "label": "Charles Lyford",
+      "type": "person",
+      "degree": 1,
+      "role": "Data Structures Architect",
+      "links": {}
+    },
+    {
+      "id": "john glauber",
+      "label": "John Glauber",
+      "type": "person",
+      "degree": 1,
+      "role": "Senior Engineer",
+      "links": {}
+    },
+    {
+      "id": "kim mark",
+      "label": "Kim Mark",
+      "type": "person",
+      "degree": 1,
+      "role": "Ecosystem Lead, Partners & Marketplace",
+      "links": {}
+    },
+    {
+      "id": "ato billor",
+      "label": "Ato Billor",
+      "type": "person",
+      "degree": 1,
+      "role": "Engineer",
+      "links": {}
+    },
+    {
+      "id": "lucas goumarre",
+      "label": "Lucas Goumarre",
+      "type": "person",
+      "degree": 1,
+      "role": "Cofondateur",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/goumarrelucas"
+      }
     },
     {
       "id": "endgrate",
@@ -7746,12 +7814,6 @@
     {
       "id": "indicator ventures",
       "label": "Indicator Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "lightbank",
-      "label": "Lightbank",
       "type": "org",
       "degree": 1
     },
@@ -8464,12 +8526,6 @@
       "degree": 1
     },
     {
-      "id": "feld ventures",
-      "label": "Feld Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
       "id": "conconi growth partners",
       "label": "Conconi Growth Partners",
       "type": "org",
@@ -9160,48 +9216,6 @@
       "degree": 1
     },
     {
-      "id": "thierry andrieux",
-      "label": "Thierry Andrieux",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "bpifrance",
-      "label": "BPIFrance",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "swisscom ventures",
-      "label": "Swisscom Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "hiag beteiligung holding ag",
-      "label": "HIAG Beteiligung Holding AG",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "fifth quarter ventures",
-      "label": "Fifth Quarter Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "herbert vc",
-      "label": "Herbert VC",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "look ai ventures",
-      "label": "Look AI Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
       "id": "776",
       "label": "776",
       "type": "org",
@@ -9346,18 +9360,6 @@
       "degree": 1
     },
     {
-      "id": "beenext ventures",
-      "label": "Beenext Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "lotus",
-      "label": "Lotus",
-      "type": "org",
-      "degree": 1
-    },
-    {
       "id": "leny llc",
       "label": "Leny LLC",
       "type": "org",
@@ -9456,6 +9458,90 @@
     {
       "id": "wake up capital",
       "label": "Wake Up Capital",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "beenext ventures",
+      "label": "Beenext Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "lotus",
+      "label": "Lotus",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "amplify.la",
+      "label": "Amplify.LA",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "c2 ventures",
+      "label": "C2 Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "mana ventures",
+      "label": "Mana Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "service provider capital",
+      "label": "Service Provider Capital",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "acequia capital",
+      "label": "Acequia Capital",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "thierry andrieux",
+      "label": "Thierry Andrieux",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "bpifrance",
+      "label": "BPIFrance",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "swisscom ventures",
+      "label": "Swisscom Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "hiag beteiligung holding ag",
+      "label": "HIAG Beteiligung Holding AG",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "fifth quarter ventures",
+      "label": "Fifth Quarter Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "herbert vc",
+      "label": "Herbert VC",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "look ai ventures",
+      "label": "Look AI Ventures",
       "type": "org",
       "degree": 1
     },
@@ -10668,36 +10754,20 @@
       "score": 41
     },
     {
-      "id": "via agentic",
-      "label": "Via Agentic",
+      "id": "cribl",
+      "label": "Cribl",
       "type": "startup",
       "degree": 0,
-      "website": "https://via-agentic.io",
+      "website": "https://cribl.io",
+      "score": 52
+    },
+    {
+      "id": "leny",
+      "label": "Leny",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://leny.com",
       "score": 33
-    },
-    {
-      "id": "artificial analysis",
-      "label": "Artificial Analysis",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://artificialanalysis.ai",
-      "score": 35
-    },
-    {
-      "id": "pump up",
-      "label": "Pump Up",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://pumpup.com",
-      "score": 20
-    },
-    {
-      "id": "xenops",
-      "label": "XENOPS",
-      "type": "startup",
-      "degree": 0,
-      "website": "",
-      "score": 15
     },
     {
       "id": "scripbox",
@@ -10716,20 +10786,28 @@
       "score": 41
     },
     {
-      "id": "cribl",
-      "label": "Cribl",
+      "id": "artificial analysis",
+      "label": "Artificial Analysis",
       "type": "startup",
       "degree": 0,
-      "website": "https://cribl.io",
-      "score": 52
+      "website": "https://artificialanalysis.ai",
+      "score": 35
     },
     {
-      "id": "leny",
-      "label": "Leny",
+      "id": "via agentic",
+      "label": "Via Agentic",
       "type": "startup",
       "degree": 0,
-      "website": "https://leny.com",
+      "website": "https://via-agentic.io",
       "score": 33
+    },
+    {
+      "id": "pump up",
+      "label": "Pump Up",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://pumpup.com",
+      "score": 35
     },
     {
       "id": "kevin hartz",
@@ -13459,6 +13537,46 @@
         "linkedin": "https://www.linkedin.com/in/clintsharp",
         "twitter": "https://x.com/clintsharp"
       }
+    },
+    {
+      "id": "leo anthias",
+      "label": "Leo Anthias",
+      "type": "person",
+      "degree": 0,
+      "role": "Co-Founder & CEO",
+      "links": {}
+    },
+    {
+      "id": "mandeep gill",
+      "label": "Mandeep Gill",
+      "type": "person",
+      "degree": 0,
+      "role": "Co-Founder & CTO",
+      "links": {}
+    },
+    {
+      "id": "barney hussey-yeo",
+      "label": "Barney Hussey-Yeo",
+      "type": "person",
+      "degree": 0,
+      "role": "Investor",
+      "links": {}
+    },
+    {
+      "id": "jordan wan",
+      "label": "Jordan Wan",
+      "type": "person",
+      "degree": 0,
+      "role": "Investor",
+      "links": {}
+    },
+    {
+      "id": "jude gomila",
+      "label": "Jude Gomila",
+      "type": "person",
+      "degree": 0,
+      "role": "Investor",
+      "links": {}
     }
   ],
   "edges": [
@@ -25429,118 +25547,6 @@
       ]
     },
     {
-      "source": "lucas goumarre",
-      "target": "korben",
-      "rel": "cofounded",
-      "evidence": "Co‑founded by Goumarre in 2015, Korben develops control software...",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T15:18:31+00:00"
-        }
-      ]
-    },
-    {
-      "source": "thierry andrieux",
-      "target": "korben",
-      "rel": "invested_in",
-      "evidence": "TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds...",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T15:18:31+00:00"
-        }
-      ]
-    },
-    {
-      "source": "bpifrance",
-      "target": "korben",
-      "rel": "invested_in",
-      "evidence": "BPIFrance contributed €2 million...",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T15:18:31+00:00"
-        }
-      ]
-    },
-    {
-      "source": "swisscom ventures",
-      "target": "nextesy",
-      "rel": "invested_in",
-      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T16:52:53+00:00"
-        }
-      ]
-    },
-    {
-      "source": "hiag beteiligung holding ag",
-      "target": "nextesy",
-      "rel": "invested_in",
-      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T16:52:53+00:00"
-        }
-      ]
-    },
-    {
-      "source": "fifth quarter ventures",
-      "target": "nextesy",
-      "rel": "invested_in",
-      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T16:52:53+00:00"
-        }
-      ]
-    },
-    {
-      "source": "herbert vc",
-      "target": "nextesy",
-      "rel": "invested_in",
-      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T16:52:53+00:00"
-        }
-      ]
-    },
-    {
-      "source": "look ai ventures",
-      "target": "nextesy",
-      "rel": "invested_in",
-      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
-      "sources": [
-        {
-          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-          "run_id": "backfill-2026-11-29",
-          "first_seen": "2026-11-29T15:18:29+00:00",
-          "last_seen": "2026-11-29T16:52:53+00:00"
-        }
-      ]
-    },
-    {
       "source": "tim lupo",
       "target": "deeptune",
       "rel": "founded",
@@ -27115,132 +27121,6 @@
       ]
     },
     {
-      "source": "beenext ventures",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "lotus",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "stefan lindeberg",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "alex bouaziz",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "thomas ekman",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "hedda båverud olsson",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "arvid lithander",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Arvid Lithander\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "bjorn bergstrom",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Bjorn Bergstrom\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
-      "source": "shannon cullum",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Shannon Cullum\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-02",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-02T05:39:21+00:00"
-        }
-      ]
-    },
-    {
       "source": "itai kathein",
       "target": "leny llc",
       "rel": "founded",
@@ -27733,20 +27613,6 @@
       ]
     },
     {
-      "source": "sajeev magesh",
-      "target": "jet",
-      "rel": "founded",
-      "evidence": "Hey everyone! I'm Sajeev, and I'm building **Jet** (tryjet.ai).",
-      "sources": [
-        {
-          "source_url": "https://www.ycombinator.com/launches/Ydp-jet-a-computer-use-agent-that-s-up-to-24-faster-than-standard-ones",
-          "run_id": "20261203T063516Z",
-          "first_seen": "2026-12-03T06:37:02+00:00",
-          "last_seen": "2026-12-03T06:37:02+00:00"
-        }
-      ]
-    },
-    {
       "source": "kaz nejatian",
       "target": "opendoor",
       "rel": "works_at",
@@ -27799,6 +27665,440 @@
           "run_id": "20261203T063516Z",
           "first_seen": "2026-12-03T06:37:02+00:00",
           "last_seen": "2026-12-03T06:37:02+00:00"
+        }
+      ]
+    },
+    {
+      "source": "beenext ventures",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lotus",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stefan lindeberg",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alex bouaziz",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thomas ekman",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hedda båverud olsson",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arvid lithander",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Arvid Lithander\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bjorn bergstrom",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Bjorn Bergstrom\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shannon cullum",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Shannon Cullum\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sajeev magesh",
+      "target": "jet",
+      "rel": "founded",
+      "evidence": "Hey everyone! I'm Sajeev, and I'm building **Jet** (tryjet.ai).",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/Ydp-jet-a-computer-use-agent-that-s-up-to-24-faster-than-standard-ones",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T06:37:02+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "will gibbs",
+      "target": "xenops",
+      "rel": "founded",
+      "evidence": "Will GibbsFounder & CEO",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tom massey",
+      "target": "xenops",
+      "rel": "works_at",
+      "evidence": "Tom MasseyResearch Principal, Applied Systems",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "charles lyford",
+      "target": "xenops",
+      "rel": "works_at",
+      "evidence": "Charles LyfordData Structures Architect",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "john glauber",
+      "target": "xenops",
+      "rel": "works_at",
+      "evidence": "John GlauberSenior Engineer",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kim mark",
+      "target": "xenops",
+      "rel": "works_at",
+      "evidence": "Kim MarkEcosystem Lead, Partners & Marketplace",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ato billor",
+      "target": "xenops",
+      "rel": "works_at",
+      "evidence": "Ato BillorEngineer",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amplify.la",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Amplify.LA](https://amplify.la/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lightbank",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Lightbank](https://www.lightbank.com/team)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "feld ventures",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Feld Ventures](https://feldventures.com/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "c2 ventures",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[C2 Ventures](https://www.c2ventures.co/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mana ventures",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Mana Ventures](https://www.manaventures.vc/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "service provider capital",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Service Provider Capital](https://www.serviceprovidercapital.com/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "acequia capital",
+      "target": "xenops",
+      "rel": "backed_by",
+      "evidence": "[Acequia Capital](https://www.acecap.com/)",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50739384",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-12-03T10:05:38+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lucas goumarre",
+      "target": "korben",
+      "rel": "cofounded",
+      "evidence": "Co‑founded by Goumarre in 2015, Korben develops control software...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thierry andrieux",
+      "target": "korben",
+      "rel": "invested_in",
+      "evidence": "TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "korben",
+      "rel": "invested_in",
+      "evidence": "BPIFrance contributed €2 million...",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "swisscom ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hiag beteiligung holding ag",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fifth quarter ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "herbert vc",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
+        }
+      ]
+    },
+    {
+      "source": "look ai ventures",
+      "target": "nextesy",
+      "rel": "invested_in",
+      "evidence": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors",
+      "sources": [
+        {
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "run_id": "backfill-2026-12-03",
+          "first_seen": "2026-11-29T15:18:29+00:00",
+          "last_seen": "2026-12-03T10:05:38+00:00"
         }
       ]
     }
