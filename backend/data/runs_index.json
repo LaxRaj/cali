@@ -1410,6 +1410,32 @@
         "edgar": 7
       },
       "failures": []
+    },
+    {
+      "run_id": "20261203T063516Z",
+      "started_at": "2026-12-03T06:35:16+00:00",
+      "duration_s": 115.6,
+      "passed": true,
+      "status": "passed",
+      "funnel": {
+        "candidates": 214,
+        "selected": 7,
+        "crawled": 5,
+        "extracted": 5,
+        "relevant": 4,
+        "valid": 4
+      },
+      "tokens": 14572,
+      "token_budget": 400000,
+      "sources": {
+        "yc": 12,
+        "hiring": 81,
+        "rss": 56,
+        "hn": 37,
+        "edgar": 4,
+        "web": 24
+      },
+      "failures": []
     }
   ]
 }
