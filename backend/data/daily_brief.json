@@ -1,46 +1,217 @@
 {
-  "generated_at": "2026-12-03T06:37:02+00:00",
+  "generated_at": "2026-12-04T14:33:25+00:00",
   "findings": [
     {
-      "company_name": "Cenotian",
-      "core_product": "An AI‑powered underwriting and technical verification platform that finances and certifies industrial robot deployments, plus compliance software Yada for machine builders.",
+      "company_name": "RevRag AI",
+      "core_product": "Multilingual AI agents that act as digital relationship managers within banking, lending, fintech and insurtech apps.",
       "tech_stack": [
         "Python",
-        "Machine Learning",
-        "Cloud",
-        "AI",
-        "SaaS"
+        "LLM",
+        "LLMOps",
+        "workflow orchestration",
+        "multilingual NLP"
       ],
-      "likely_bottleneck": "Scaling AI underwriting and integrating with a wide variety of bespoke robot hardware and financing workflows",
-      "value_prop_pitch": "We can refactor your underwriting pipeline with Next.js front‑ends and a vector‑semantic search layer to instantly surface comparable robot deployment cases, cutting model latency and data‑retrieval time. This will let your engineers evaluate risk and compliance in seconds instead of weeks, accelerating financing and deployment cycles.",
+      "likely_bottleneck": "Scaling low‑latency, multilingual LLM inference and context management across many enterprise workflows.",
+      "value_prop_pitch": "You can offload the heavy LLM prompting to a Next.js front‑end that streams results while caching embeddings in a vector store for instant semantic lookup. This reduces latency and cost, letting your agents handle multilingual queries at scale without over‑provisioning compute.",
       "is_relevant": true,
-      "funding_stage": "Pre-Seed",
-      "funding_amount": "$48M",
-      "hq": "Dublin 4, IE",
-      "website": "https://cenotian.com",
-      "source_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
-      "discovered_at": "2026-12-03T06:35:41+00:00",
-      "source": "rss",
-      "score": 83,
+      "funding_stage": "seed",
+      "funding_amount": "$2.5M",
+      "hq": "Bengaluru",
+      "website": "https://www.revrag.ai",
+      "source_url": "https://entrackr.com/snippets/enterprise-ai-startup-revrag-ai-raises-25-mn-in-seed-round-12674070",
+      "discovered_at": "2026-12-04T14:31:10+00:00",
+      "source": "web",
+      "score": 88,
       "gaps": [
-        "people profiles",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://cenotian.com",
-        "emails": [],
+        "website": "https://www.revrag.ai",
+        "emails": [
+          {
+            "value": "hello@revrag.ai",
+            "kind": "general",
+            "source_url": "https://www.revrag.ai/about"
+          }
+        ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/cenotian"
+          "linkedin": "https://www.linkedin.com/company/revragai",
+          "twitter": "https://x.com/revragai"
         },
-        "contact_page": "https://cenotian.com/contact",
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.revrag.ai/book-a-demo"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.revrag.ai/",
+          "https://www.revrag.ai/about"
+        ],
+        "enriched_at": "2026-12-04T14:32:30+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://entrackr.com/snippets/enterprise-ai-startup-revrag-ai-raises-25-mn-in-seed-round-12674070",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Ashutosh Prakash Singh",
+          "role": "Founder",
+          "org": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta",
+          "linkedin": "https://www.linkedin.com/in/ashutoshpsingh",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revrag.ai/about"
+        },
+        {
+          "name": "Neeraj Gupta",
+          "role": "Founder",
+          "org": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta",
+          "linkedin": "https://www.linkedin.com/in/ng-4273",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Pankaj Gupta",
+          "role": "Founder",
+          "org": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta",
+          "linkedin": "https://www.linkedin.com/in/guptapankaj1993",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revrag.ai/about"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Ashutosh Prakash Singh",
+          "rel": "founded",
+          "dst": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta"
+        },
+        {
+          "src": "Neeraj Gupta",
+          "rel": "founded",
+          "dst": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta"
+        },
+        {
+          "src": "Pankaj Gupta",
+          "rel": "founded",
+          "dst": "RevRag AI",
+          "evidence": "Founded in 2022 by Ashutosh Prakash Singh, Neeraj Gupta and Pankaj Gupta"
+        },
+        {
+          "src": "Accion Ventures",
+          "rel": "invested_in",
+          "dst": "RevRag AI",
+          "evidence": "seed funding round led by Accion Ventures with Cedar Hill Capital"
+        },
+        {
+          "src": "Cedar Hill Capital",
+          "rel": "invested_in",
+          "dst": "RevRag AI",
+          "evidence": "seed funding round led by Accion Ventures with Cedar Hill Capital"
+        },
+        {
+          "src": "Wyser",
+          "rel": "invested_in",
+          "dst": "RevRag AI",
+          "evidence": "Wyser and Venture Catalysts also participated in the round"
+        },
+        {
+          "src": "Venture Catalysts",
+          "rel": "invested_in",
+          "dst": "RevRag AI",
+          "evidence": "Wyser and Venture Catalysts also participated in the round"
+        },
+        {
+          "src": "Powerhouse Ventures",
+          "rel": "invested_in",
+          "dst": "RevRag AI",
+          "evidence": "pre‑seed funding round led by Powerhouse Ventures in August 2024"
+        }
+      ]
+    },
+    {
+      "company_name": "Quantized Technologies",
+      "core_product": "A quantum networking platform that connects multiple quantum computers and different quantum computer types across distances.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the hardware and low‑latency entanglement distribution required for a reliable quantum internet.",
+      "value_prop_pitch": "I can help you build a developer portal with Next.js that abstracts away the low‑level quantum networking APIs, letting your engineers focus on protocol innovation. Then, using vector semantic search you’ll instantly retrieve the best‑matched quantum routing configurations, cutting down debugging time dramatically.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$5.5M USD",
+      "hq": "Calgary, Canada",
+      "website": "https://quantizedtech.com",
+      "source_url": "https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/",
+      "discovered_at": "2026-12-04T14:31:10+00:00",
+      "source": "rss",
+      "score": 82,
+      "gaps": [
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://quantizedtech.com",
+        "emails": [
+          {
+            "value": "contact@quantizedtech.com",
+            "kind": "general",
+            "source_url": "https://quantizedtech.com/"
+          },
+          {
+            "value": "ideas@quantizedtech.com",
+            "kind": "person",
+            "source_url": "https://quantizedtech.com/contact"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/quantized-technologies"
+        },
+        "contact_page": "https://quantizedtech.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://cenotian.com/",
-          "https://cenotian.com/contact"
+          "https://quantizedtech.com/",
+          "https://quantizedtech.com/contact",
+          "https://quantizedtech.com/team"
         ],
-        "enriched_at": "2026-12-03T06:36:10+00:00",
+        "enriched_at": "2026-12-04T14:32:35+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -59,64 +230,53 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
+          "url": "https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 01 Dec 2026 14:00:00 +0000",
-          "seen_at": "2026-12-03T06:36:08+00:00"
+          "posted_at": "Tue, 01 Dec 2026 16:33:41 +0000",
+          "seen_at": "2026-12-04T14:32:24+00:00"
         }
       ],
       "people": [
         {
-          "name": "Patric Hellermann",
-          "role": "Co‑founder",
-          "org": "Cenotian",
-          "evidence": "Cenotian was founded in April 2026 by serial founders Patric Hellermann and Shub Bhattacharya",
-          "linkedin": "",
+          "name": "Jordan Smith",
+          "role": "co-founder and Chief executive officer",
+          "org": "Quantized Technologies",
+          "evidence": "co-founder and Chief executive officer",
+          "linkedin": "https://www.linkedin.com/in/jordan-smith-6832aa42/",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": ""
         },
         {
-          "name": "Shub Bhattacharya",
-          "role": "Co‑founder",
-          "org": "Cenotian",
-          "evidence": "Cenotian was founded in April 2026 by serial founders Patric Hellermann and Shub Bhattacharya",
-          "linkedin": "",
+          "name": "Dr. Daniel Oblak",
+          "role": "co-founder and chief scientific officer",
+          "org": "Quantized Technologies",
+          "evidence": "co-founder and chief scientific officer",
+          "linkedin": "https://www.linkedin.com/in/oblak/",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": ""
         },
         {
-          "name": "Ameet Patel",
-          "role": "Investor",
-          "org": "",
-          "evidence": "the funding, a mix of equity and debt, came from US and European investors including Revent, Pareto, 2100, Ameet Patel, Daniel Hatkoff (Pitzi), and Andreas Klinger",
-          "linkedin": "",
+          "name": "Dr. Rainer Iraschko",
+          "role": "Chief Technology Officer",
+          "org": "Quantized Technologies",
+          "evidence": "Chief Technology Officer",
+          "linkedin": "https://www.linkedin.com/in/rainer-iraschko/",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": ""
         },
         {
-          "name": "Daniel Hatkoff",
-          "role": "Investor",
-          "org": "",
-          "evidence": "the funding, a mix of equity and debt, came from US and European investors including Revent, Pareto, 2100, Ameet Patel, Daniel Hatkoff (Pitzi), and Andreas Klinger",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Andreas Klinger",
-          "role": "Investor",
-          "org": "",
-          "evidence": "the funding, a mix of equity and debt, came from US and European investors including Revent, Pareto, 2100, Ameet Patel, Daniel Hatkoff (Pitzi), and Andreas Klinger",
-          "linkedin": "",
+          "name": "Mike Brown",
+          "role": "Chief Security Architect",
+          "org": "Quantized Technologies",
+          "evidence": "Chief Security Architect",
+          "linkedin": "https://www.linkedin.com/in/mk3brown/",
           "twitter": "",
           "github": "",
           "homepage": "",
@@ -125,898 +285,446 @@
       ],
       "edges": [
         {
-          "src": "Patric Hellermann",
+          "src": "Jordan Smith",
           "rel": "founded",
-          "dst": "Cenotian",
-          "evidence": "Cenotian was founded in April 2026 by serial founders Patric Hellermann and Shub Bhattacharya"
+          "dst": "Quantized Technologies",
+          "evidence": "co-founder and Chief executive officer"
         },
         {
-          "src": "Shub Bhattacharya",
-          "rel": "founded",
-          "dst": "Cenotian",
-          "evidence": "Cenotian was founded in April 2026 by serial founders Patric Hellermann and Shub Bhattacharya"
-        },
-        {
-          "src": "Plural",
-          "rel": "invested_in",
-          "dst": "Cenotian",
-          "evidence": "raised $48 million in Pre‑Seed funding, led by Plural"
-        },
-        {
-          "src": "Revent",
-          "rel": "invested_in",
-          "dst": "Cenotian",
-          "evidence": "the funding, a mix of equity and debt, came from US and European investors including Revent"
-        },
-        {
-          "src": "Patric Hellermann",
-          "rel": "previously_at",
-          "dst": "Heidelberg Materials",
-          "evidence": "Hellermann previously held senior executive roles at Heidelberg Materials"
-        },
-        {
-          "src": "Patric Hellermann",
-          "rel": "previously_at",
-          "dst": "thyssenkrupp",
-          "evidence": "Hellermann previously held senior executive roles at ... thyssenkrupp"
-        },
-        {
-          "src": "Shub Bhattacharya",
-          "rel": "previously_at",
-          "dst": "Yaqsh",
-          "evidence": "Bhattacharya founded Yaqsh"
-        }
-      ]
-    },
-    {
-      "company_name": "Gemell",
-      "core_product": "A textile design platform that creates photorealistic digital twins of yarns and fabrics to cut sampling waste and speed product development.",
-      "tech_stack": [
-        "WebGL",
-        "Three.js",
-        "Unity",
-        "GPU rendering"
-      ],
-      "likely_bottleneck": "Scaling compute infrastructure for real‑time photorealistic rendering of digital twins.",
-      "value_prop_pitch": "You should offload your rendering pipeline to Next.js with server‑side rendering and use a vector semantic search layer to instantly retrieve similar material simulations, cutting latency and compute costs. This will let your designers query and preview digital twins in real time without over‑provisioning GPUs.",
-      "is_relevant": true,
-      "funding_stage": "pre-seed",
-      "funding_amount": "€1.3M",
-      "hq": "Ireland",
-      "website": "https://www.gemell.io",
-      "source_url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
-      "discovered_at": "2026-12-03T06:35:41+00:00",
-      "source": "rss",
-      "score": 95,
-      "gaps": [],
-      "contact": {
-        "website": "https://www.gemell.io",
-        "emails": [
-          {
-            "value": "adam@gemell.io",
-            "kind": "person",
-            "source_url": "https://www.gemell.io/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+353874026011",
-            "kind": "main",
-            "source_url": "https://www.gemell.io/"
-          }
-        ],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/gemelltechnology"
-        },
-        "contact_page": "https://www.gemell.io/contact-us",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.gemell.io/",
-          "https://www.gemell.io/contact-us",
-          "https://www.gemell.io/about"
-        ],
-        "enriched_at": "2026-12-03T06:36:17+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Thu, 03 Dec 2026 06:00:00 +0000",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Adam Hankin",
-          "role": "Co‑founder & CEO",
-          "org": "Gemell",
-          "evidence": "Founded in 2023 by Adam Hankin and Rathe Hollingum",
-          "linkedin": "https://www.linkedin.com/in/adamhankingtmspecialist/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
-        },
-        {
-          "name": "Rathe Hollingum",
-          "role": "Co‑founder & CTO",
-          "org": "Gemell",
-          "evidence": "Founded in 2023 by Adam Hankin and Rathe Hollingum",
-          "linkedin": "https://www.linkedin.com/in/rathe-hollingum-970b081/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
-        },
-        {
-          "name": "Enterprise Ireland",
-          "role": "Investor",
-          "org": "",
-          "evidence": "with participation from Enterprise Ireland",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Adam Hankin",
-          "rel": "founded",
-          "dst": "Gemell",
-          "evidence": "Founded in 2023 by Adam Hankin and Rathe Hollingum"
-        },
-        {
-          "src": "Rathe Hollingum",
+          "src": "Dr. Daniel Oblak",
           "rel": "cofounded",
-          "dst": "Gemell",
-          "evidence": "Founded in 2023 by Adam Hankin and Rathe Hollingum"
+          "dst": "Quantized Technologies",
+          "evidence": "co-founder and chief scientific officer"
         },
         {
-          "src": "Wake Up Capital",
-          "rel": "invested_in",
-          "dst": "Gemell",
-          "evidence": "The round was led by Wake Up Capital"
+          "src": "Dr. Rainer Iraschko",
+          "rel": "works_at",
+          "dst": "Quantized Technologies",
+          "evidence": "Chief Technology Officer"
         },
         {
-          "src": "Enterprise Ireland",
-          "rel": "invested_in",
-          "dst": "Gemell",
-          "evidence": "with participation from Enterprise Ireland"
+          "src": "Mike Brown",
+          "rel": "works_at",
+          "dst": "Quantized Technologies",
+          "evidence": "Chief Security Architect"
         }
       ]
     },
     {
-      "company_name": "Energent.ai",
-      "core_product": "HappyCAD is an AI-powered teammate that generates 2D drawing PDFs from uploaded STEP files for any CAD tool.",
+      "company_name": "Linkup",
+      "core_product": "AI-native web search API that indexes discrete facts (“atoms of information”) for real‑time use by AI agents",
       "tech_stack": [],
-      "likely_bottleneck": "scaling the AI inference and PDF generation pipeline to handle large assemblies quickly",
-      "value_prop_pitch": "You could wrap your AI service in a Next.js front‑end that streams results to the client, eliminating latency spikes as you scale. Adding a vector‑based semantic search layer would let engineers instantly retrieve the exact drawing specs they need without re‑running the model each time.",
+      "likely_bottleneck": "scaling low‑latency vector indexing and retrieval for billions of atomic facts",
+      "value_prop_pitch": "Hey Linkup, you could eliminate the latency bottleneck by moving your front‑end to Next.js with incremental static regeneration, giving you instant edge caching for query results. Pair that with a vector‑based semantic search layer so your “atoms” are retrieved in sub‑second time even at massive scale.",
       "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "Palo Alto, US",
-      "website": "https://www.energent.ai",
-      "source_url": "https://www.ycombinator.com/launches/Ybh-happycad-ai-hardware-teammate-for-3d-to-2d-drawings-for-every-part-from-your-existing-cad-files",
-      "discovered_at": "2026-12-03T06:35:41+00:00",
-      "source": "yc",
-      "score": 70,
-      "gaps": [
-        "funding amount",
-        "tech stack",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.energent.ai",
-        "emails": [
-          {
-            "value": "admin@energent.ai",
-            "kind": "person",
-            "source_url": "https://www.energent.ai/en"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/energent-ai",
-          "twitter": "https://x.com/energentai"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Try it for Free",
-            "url": "https://app.energent.ai/"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.energent.ai/en",
-          "https://www.energent.ai/en/company"
-        ],
-        "enriched_at": "2026-12-03T06:36:20+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Ybh-happycad-ai-hardware-teammate-for-3d-to-2d-drawings-for-every-part-from-your-existing-cad-files",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Rachel Hu",
-          "role": "Founder",
-          "org": "Energent.ai",
-          "evidence": "Hey everyone! We're Rachel and Kimi, founders of Energent.ai (S23).",
-          "linkedin": "https://www.linkedin.com/in/rachelsonghu/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.ycombinator.com/launches/Ybh-happycad-ai-hardware-teammate-for-3d-to-2d-drawings-for-every-part-from-your-existing-cad-files"
-        },
-        {
-          "name": "Kimi Kong",
-          "role": "Co-founder & CTO",
-          "org": "Energent.ai",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/0xlingjiekong",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.energent.ai/en/company"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Rachel Hu",
-          "rel": "founded",
-          "dst": "Energent.ai",
-          "evidence": "Hey everyone! We're Rachel and Kimi, founders of Energent.ai (S23)."
-        },
-        {
-          "src": "Kimi Kong",
-          "rel": "founded",
-          "dst": "Energent.ai",
-          "evidence": "Hey everyone! We're Rachel and Kimi, founders of Energent.ai (S23)."
-        }
-      ]
-    },
-    {
-      "company_name": "Jet",
-      "core_product": "A computer use agent that automates tasks on your computer up to 24× faster than standard agents.",
-      "tech_stack": [],
-      "likely_bottleneck": "Ensuring low‑latency, reliable execution of arbitrary user commands across diverse desktop environments.",
-      "value_prop_pitch": "I can help you build a Next.js front‑end that streams real‑time command results with minimal overhead, and integrate a vector‑based semantic search layer to instantly match user intents to actions. This will cut latency dramatically and let Jet scale to handle many concurrent users without slowing down.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
+      "funding_stage": "seed",
+      "funding_amount": "$10M",
       "hq": "",
-      "website": "https://tryjet.ai",
-      "source_url": "https://www.ycombinator.com/launches/Ydp-jet-a-computer-use-agent-that-s-up-to-24-faster-than-standard-ones",
-      "discovered_at": "2026-12-03T06:35:41+00:00",
-      "source": "yc",
-      "score": 41,
+      "website": "https://www.linkup.so",
+      "source_url": "https://www.axeleo.com/blog/linkup-raises-10m-seed-round-building-the-search-engine-for-the-ai-era/",
+      "discovered_at": "2026-12-04T14:31:10+00:00",
+      "source": "web",
+      "score": 71,
       "gaps": [
         "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://tryjet.ai",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Start free",
-            "url": "https://github.com/ReasonBlocks/jet-releases/releases/latest/download/Jet-Downloader.dmg"
-          }
-        ],
-        "pages_crawled": [
-          "https://tryjet.ai/",
-          "https://tryjet.ai/",
-          "https://tryjet.ai/",
-          "https://tryjet.ai/"
-        ],
-        "enriched_at": "2026-12-03T06:36:23+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Ydp-jet-a-computer-use-agent-that-s-up-to-24-faster-than-standard-ones",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Sajeev Magesh",
-          "role": "Founder",
-          "org": "Jet",
-          "evidence": "Hey everyone! I'm Sajeev, and I'm building **Jet** (tryjet.ai).",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Sajeev Magesh",
-          "rel": "founded",
-          "dst": "Jet",
-          "evidence": "Hey everyone! I'm Sajeev, and I'm building **Jet** (tryjet.ai)."
-        }
-      ]
-    },
-    {
-      "company_name": "Cribl",
-      "core_product": "I'm the engineering manager for AI Systems at Cribl, and we're growing our team!",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "San Francisco, California, US",
-      "website": "https://cribl.io",
-      "source_url": "https://news.ycombinator.com/item?id=50740610",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 52,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://cribl.io",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/criblio",
-          "linkedin": "https://www.linkedin.com/company/cribl",
-          "twitter": "https://x.com/cribl_io"
-        },
-        "contact_page": "https://cribl.io/contact/",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://cribl.io/pricing/plan/"
-          },
-          {
-            "label": "Try a Sandbox",
-            "url": "https://cribl.io/try-cribl/"
-          },
-          {
-            "label": "Documentation",
-            "url": "https://docs.cribl.io/"
-          },
-          {
-            "label": "Demo Request",
-            "url": "https://cribl.io/demo/"
-          }
-        ],
-        "pages_crawled": [
-          "https://cribl.io/",
-          "https://cribl.io/about-us/",
-          "https://cribl.io/leadership/",
-          "https://cribl.io/contact/"
-        ],
-        "enriched_at": "2026-12-03T06:36:28+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50740610",
-          "roles": [
-            "Staff",
-            "Senior Staff Software Engineer",
-            "AI Systems"
-          ],
-          "role_kinds": [
-            "other",
-            "eng"
-          ],
-          "posted_at": "2026-12-03T04:05:24Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Dritan Bitincka",
-          "role": "Co-Founder & CPO",
-          "org": "Cribl",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/dritanb",
-          "twitter": "https://x.com/DritanBitincka",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://cribl.io/"
-        },
-        {
-          "name": "Ledion Bitincka",
-          "role": "Co-Founder & CTO",
-          "org": "Cribl",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/ledion",
-          "twitter": "https://x.com/ledbit",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://cribl.io/"
-        },
-        {
-          "name": "Clint Sharp",
-          "role": "Co-Founder & CEO",
-          "org": "Cribl",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/clintsharp",
-          "twitter": "https://x.com/clintsharp",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://cribl.io/"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Via Agentic",
-      "core_product": "We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in ",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://via-agentic.io",
-      "source_url": "https://news.ycombinator.com/item?id=50740373",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 33,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
         "tech stack",
         "founder",
         "people profiles",
-        "investors",
         "phone"
       ],
       "contact": {
-        "website": "https://via-agentic.io",
+        "website": "https://www.linkup.so",
         "emails": [
           {
-            "value": "customer-rfq@via-agentic.io",
-            "kind": "person",
-            "source_url": "https://via-agentic.io/"
-          },
-          {
-            "value": "meyuhas@via-agentic.com",
-            "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50740373"
-          }
-        ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://via-agentic.io/",
-          "https://via-agentic.io/about"
-        ],
-        "enriched_at": "2026-12-03T06:36:31+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50740373",
-          "roles": [
-            "AI Engineer (Forward Deployed)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-03T03:31:04Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Artificial Analysis",
-      "core_product": "Artificial Analysis is an independent AI benchmarking company. Our benchmarks help engineers, AI labs and enterprises understand AI capabilities and decide what to build with. We're a team of 60+ and growing fast!",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://artificialanalysis.ai",
-      "source_url": "https://news.ycombinator.com/item?id=50740289",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 35,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://artificialanalysis.ai",
-        "emails": [
-          {
-            "value": "media@artificialanalysis.ai",
-            "kind": "press",
-            "source_url": "https://artificialanalysis.ai/contact"
+            "value": "contact@linkup.so",
+            "kind": "general",
+            "source_url": "https://www.linkup.so/contact"
           }
         ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/ArtificialAnlys",
-          "linkedin": "https://www.linkedin.com/company/artificial-analysis"
+          "linkedin": "https://www.linkedin.com/company/linkup-platform",
+          "twitter": "https://x.com/Linkup_platform"
         },
-        "contact_page": "https://artificialanalysis.ai/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://artificialanalysis.ai/",
-          "https://artificialanalysis.ai/about",
-          "https://artificialanalysis.ai/contact"
-        ],
-        "enriched_at": "2026-12-03T06:36:34+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50740289",
-          "roles": [
-            "Full Stack",
-            "Member of Technical Staff",
-            "Forward Deployed Engineer",
-            "Robotics"
-          ],
-          "role_kinds": [
-            "eng",
-            "other"
-          ],
-          "posted_at": "2026-12-03T03:18:55Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Opendoor",
-      "core_product": "We hire into a single R&D org. You interview for Opendoor, not a specific team and then we help match you to where you'll have the most impact (Title & Escrow, Developer Experience, Buyer, Seller, Resale, Pricing).",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.opendoor.com",
-      "source_url": "https://news.ycombinator.com/item?id=50740032",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 61,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://www.opendoor.com",
-        "emails": [
-          {
-            "value": "press@opendoor.com",
-            "kind": "press",
-            "source_url": "https://www.opendoor.com/contact-us"
-          },
-          {
-            "value": "support@opendoor.com",
-            "kind": "support",
-            "source_url": "https://www.opendoor.com/"
-          },
-          {
-            "value": "brokerageops@opendoor.com",
-            "kind": "person",
-            "source_url": "https://www.opendoor.com/contact-us"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+14806186760",
-            "kind": "main",
-            "source_url": "https://www.opendoor.com/"
-          }
-        ],
-        "socials": {
-          "twitter": "https://x.com/opendoor",
-          "linkedin": "https://www.linkedin.com/company/opendoor-com"
-        },
-        "contact_page": "https://www.opendoor.com/contact-us",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.opendoor.com/",
-          "https://www.opendoor.com/about",
-          "https://www.opendoor.com/contact-us"
-        ],
-        "enriched_at": "2026-12-03T06:36:39+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50740032",
-          "roles": [
-            "Software Engineer (all levels)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-03T02:46:01Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Kaz Nejatian",
-          "role": "CEO & President",
-          "org": "Opendoor",
-          "evidence": "Kaz Nejatian is Opendoor’s Chief Executive Officer and President and a member of the board of directors",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Giang LeGrice",
-          "role": "Chief Operating Officer",
-          "org": "Opendoor",
-          "evidence": "Giang LeGrice leads Opendoor’s operations, responsible for leading Market Operations",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Christy Schwartz",
-          "role": "Chief Financial Officer",
-          "org": "Opendoor",
-          "evidence": "Christy Schwartz serves as Opendoor’s Chief Financial Officer",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Morgan Brown",
-          "role": "Chief Growth Officer",
-          "org": "Opendoor",
-          "evidence": "Morgan Brown is Opendoor’s Chief Growth Officer",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Kaz Nejatian",
-          "rel": "works_at",
-          "dst": "Opendoor",
-          "evidence": "Kaz Nejatian is Opendoor’s Chief Executive Officer and President"
-        },
-        {
-          "src": "Giang LeGrice",
-          "rel": "works_at",
-          "dst": "Opendoor",
-          "evidence": "Giang LeGrice leads Opendoor’s operations"
-        },
-        {
-          "src": "Christy Schwartz",
-          "rel": "works_at",
-          "dst": "Opendoor",
-          "evidence": "Christy Schwartz serves as Opendoor’s Chief Financial Officer"
-        },
-        {
-          "src": "Morgan Brown",
-          "rel": "works_at",
-          "dst": "Opendoor",
-          "evidence": "Morgan Brown is Opendoor’s Chief Growth Officer"
-        }
-      ]
-    },
-    {
-      "company_name": "Pump Up",
-      "core_product": "Pump Up lets you agentic workflows that grow your company. If you describe an idea you want to automate, Pump Up turns it into a workflow which agents run and improve them over time. We help companies like Granola and Cleo build agentic wor",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://pumpup.com",
-      "source_url": "https://news.ycombinator.com/item?id=50739801",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 20,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://pumpup.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/pumpupai",
-          "twitter": "https://x.com/pumpup_com"
-        },
-        "contact_page": "",
+        "contact_page": "https://www.linkup.so/contact",
         "product_access": [
           {
-            "label": "Pricing",
-            "url": "https://pumpup.com/"
+            "label": "Try it →",
+            "url": "https://huggingface.co/Linkup-Platform/linkup-sparseup-embed-v2"
           },
           {
             "label": "Docs",
-            "url": "https://help.pumpup.com"
+            "url": "https://docs.linkup.so"
           },
           {
-            "label": "Start building",
-            "url": "https://app.pumpup.com"
+            "label": "Pricing",
+            "url": "https://www.linkup.so/pricing"
+          },
+          {
+            "label": "Get Started",
+            "url": "https://app.linkup.so"
           }
         ],
         "pages_crawled": [
-          "https://pumpup.com/",
-          "https://pumpup.com/about"
+          "https://www.linkup.so/",
+          "https://www.linkup.so/about",
+          "https://www.linkup.so/contact"
         ],
-        "enriched_at": "2026-12-03T06:36:53+00:00",
+        "enriched_at": "2026-12-04T14:32:40+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Vercel",
+            "category": "hosting"
+          },
+          {
+            "name": "Cal.com",
+            "category": "scheduling"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://www.axeleo.com/blog/linkup-raises-10m-seed-round-building-the-search-engine-for-the-ai-era/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Philippe Mizrahi",
+          "role": "partner at Axeleo Capital",
+          "org": "Axeleo Capital",
+          "evidence": "From the start, Philippe Mizrahi, Boris Toledano, and Denis Charrier shared a conviction that we deeply aligned with",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Boris Toledano",
+          "role": "partner at Axeleo Capital",
+          "org": "Axeleo Capital",
+          "evidence": "From the start, Philippe Mizrahi, Boris Toledano, and Denis Charrier shared a conviction that we deeply aligned with",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Denis Charrier",
+          "role": "partner at Axeleo Capital",
+          "org": "Axeleo Capital",
+          "evidence": "From the start, Philippe Mizrahi, Boris Toledano, and Denis Charrier shared a conviction that we deeply aligned with",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Gradient",
+          "rel": "invested_in",
+          "dst": "Linkup",
+          "evidence": "Led by Gradient, this round also includes participation from Elaia, Leblon Capital, Weekend Fund, and founders from Mistral, Datadog, Deel, and Dataiku."
+        },
+        {
+          "src": "Elaia",
+          "rel": "invested_in",
+          "dst": "Linkup",
+          "evidence": "Led by Gradient, this round also includes participation from Elaia, Leblon Capital, Weekend Fund, and founders from Mistral, Datadog, Deel, and Dataiku."
+        },
+        {
+          "src": "Leblon Capital",
+          "rel": "invested_in",
+          "dst": "Linkup",
+          "evidence": "Led by Gradient, this round also includes participation from Elaia, Leblon Capital, Weekend Fund, and founders from Mistral, Datadog, Deel, and Dataiku."
+        },
+        {
+          "src": "Weekend Fund",
+          "rel": "invested_in",
+          "dst": "Linkup",
+          "evidence": "Led by Gradient, this round also includes participation from Elaia, Leblon Capital, Weekend Fund, and founders from Mistral, Datadog, Deel, and Dataiku."
+        },
+        {
+          "src": "Axeleo Capital",
+          "rel": "backed_by",
+          "dst": "Linkup",
+          "evidence": "we have been backing Linkup since their very early days"
+        }
+      ]
+    },
+    {
+      "company_name": "OneCLI",
+      "core_product": "OneCLI is a vault for agents that keeps API keys and app logins out of sandboxes and injects them securely at request time.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling secret management and policy enforcement across many sandboxed agents without introducing latency.",
+      "value_prop_pitch": "You could surface all your agents' secret‑access patterns in a unified Next.js dashboard backed by a vector semantic search index, letting you instantly find risky key usages. Then you can auto‑generate fine‑grained policies that keep the vault fast while preventing over‑privileged access.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://onecli.sh",
+      "source_url": "https://www.ycombinator.com/launches/Ynx-onecli-the-vault-for-agents",
+      "discovered_at": "2026-12-04T14:31:10+00:00",
+      "source": "yc",
+      "score": 58,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://onecli.sh",
+        "emails": [
+          {
+            "value": "sales@onecli.sh",
+            "kind": "sales",
+            "source_url": "https://onecli.sh/contact"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/jonathanfishner"
+        },
+        "contact_page": "https://onecli.sh/contact",
+        "product_access": [
+          {
+            "label": "Docs",
+            "url": "https://onecli.sh/docs"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://onecli.sh/pricing"
+          }
+        ],
+        "pages_crawled": [
+          "https://onecli.sh/",
+          "https://onecli.sh/contact"
+        ],
+        "enriched_at": "2026-12-04T14:32:43+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Cal.com",
+            "category": "scheduling"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/Ynx-onecli-the-vault-for-agents",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jonathan Fishner",
+          "role": "Founder",
+          "org": "OneCLI",
+          "evidence": "Hey everyone, we're Jonathan and Guy, founders of OneCLI (YC S26).",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Jonathan Fishner",
+          "rel": "founded",
+          "dst": "OneCLI",
+          "evidence": "Hey everyone, we're Jonathan and Guy, founders of OneCLI (YC S26)."
+        }
+      ]
+    },
+    {
+      "company_name": "Intrinio",
+      "core_product": "Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infras",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://intrinio.com",
+      "source_url": "https://news.ycombinator.com/item?id=50761026",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://intrinio.com",
+        "emails": [
+          {
+            "value": "rcarpenter@intrinio.com",
+            "kind": "person",
+            "source_url": "https://news.ycombinator.com/item?id=50761026"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "github": "https://github.com/intrinio",
+          "twitter": "https://x.com/intrinio",
+          "linkedin": "https://www.linkedin.com/company/intrinio"
+        },
+        "contact_page": "https://intrinio.com/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://intrinio.com/pricing"
+          },
+          {
+            "label": "Documentation",
+            "url": "https://intrinio.com/docs"
+          }
+        ],
+        "pages_crawled": [
+          "https://intrinio.com/",
+          "https://intrinio.com/contact",
+          "https://intrinio.com/our-company",
+          "https://about.intrinio.com/about"
+        ],
+        "enriched_at": "2026-12-04T14:32:54+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Hotjar",
+            "category": "analytics"
+          },
+          {
+            "name": "Auth0",
+            "category": "auth"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50761026",
+          "roles": [
+            "Senior Full Stack Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-04T14:11:56Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Enveritas",
+      "core_product": "Enveritas is a 501(c)(3) nonprofit working on sustainability issues facing smallholder coffee farmers. We collect field data in 30+ countries and build systems for analyzing risks in coffee, cocoa, and tea supply chains (including EUDR-rela",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://enveritas.org",
+      "source_url": "https://news.ycombinator.com/item?id=50759755",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://enveritas.org",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://www.enveritas.org/contact/",
+        "product_access": [
+          {
+            "label": "Documentation",
+            "url": "https://www.enveritas.org/policies-documentation/documentation"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.enveritas.org/about/what-sets-us-apart/",
+          "https://www.enveritas.org/contact/",
+          "https://www.enveritas.org/about/team/"
+        ],
+        "enriched_at": "2026-12-04T14:32:57+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -1024,6 +732,10 @@
           {
             "name": "Astro",
             "category": "framework"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
           }
         ]
       },
@@ -1031,19 +743,205 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50739801",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-03T02:12:14Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
+          "url": "https://news.ycombinator.com/item?id=50759755",
+          "roles": [
+            "Backend Software Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-04T12:14:57Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "XENOPS",
-      "core_product": "XENOPS Manufacturing Technologies, Inc. is helping raise manufacturing's share of GDP regionally, globally, and galactically (yes, really) by helping manufacturers build better factories FASTER. Our flagship product, XENØ, is a full-stack I",
+      "company_name": "CORTEX",
+      "core_product": "We're building an open, sovereign AI platform that enables organisations to own and control their AI, data, models and agents, running on infrastructure of their choosing. Our first customers are in UK defence and national security.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "London, GB",
+      "website": "https://www.cortex-labs.ai",
+      "source_url": "https://news.ycombinator.com/item?id=50759507",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.cortex-labs.ai",
+        "emails": [
+          {
+            "value": "hello@cortex-labs.ai",
+            "kind": "general",
+            "source_url": "https://www.cortex-labs.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.cortex-labs.ai/",
+          "https://www.cortex-labs.ai/about"
+        ],
+        "enriched_at": "2026-12-04T14:33:00+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Vercel",
+            "category": "hosting"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50759507",
+          "roles": [
+            "REMOTE (UK)"
+          ],
+          "role_kinds": [
+            "other"
+          ],
+          "posted_at": "2026-12-04T11:44:21Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Eureka DevSecOps",
+      "core_product": "Eureka is the AI AppSec engineer for dev teams. Finds the handful of vulnerabilities an attacker could actually chain together, writes the fix, opens the pull request. Built on OWASP ASVS and OWASP SPVS by a team that helped write parts of ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.eurekadevsecops.com",
+      "source_url": "https://news.ycombinator.com/item?id=50758564",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.eurekadevsecops.com",
+        "emails": [
+          {
+            "value": "hello@eurekadevsecops.com",
+            "kind": "general",
+            "source_url": "https://www.eurekadevsecops.com/"
+          },
+          {
+            "value": "marketing@eurekadevsecops.com",
+            "kind": "person",
+            "source_url": "https://news.ycombinator.com/item?id=50758564"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/eureka-devsecops"
+        },
+        "contact_page": "https://www.eurekadevsecops.com/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.eurekadevsecops.com/pricing"
+          },
+          {
+            "label": "Get started for free",
+            "url": "https://app.eurekadevsecops.com/?tab=signup&from=home_header"
+          },
+          {
+            "label": "Get started for free",
+            "url": "https://app.eurekadevsecops.com/?tab=signup&from=home_hero"
+          },
+          {
+            "label": "Get started for free",
+            "url": "https://app.eurekadevsecops.com/?tab=signup&from=home_calculator"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.eurekadevsecops.com/",
+          "https://www.eurekadevsecops.com/contact",
+          "https://www.eurekadevsecops.com/about"
+        ],
+        "enriched_at": "2026-12-04T14:33:05+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50758564",
+          "roles": [
+            "Founding Head of Growth Marketing"
+          ],
+          "role_kinds": [
+            "founding"
+          ],
+          "posted_at": "2026-12-04T09:37:14Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Axion Lab",
+      "core_product": "Axion Lab is an early-stage firm building AI-native sustainability services for private markets.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1052,8 +950,8 @@
       "funding_amount": "",
       "hq": "",
       "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50739384",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
+      "source_url": "https://news.ycombinator.com/item?id=50757835",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
       "source": "hiring",
       "score": 15,
       "gaps": [
@@ -1076,7 +974,7 @@
         "contact_page": "",
         "product_access": [],
         "pages_crawled": [],
-        "enriched_at": "2026-12-03T06:36:55+00:00",
+        "enriched_at": "2026-12-04T14:33:09+00:00",
         "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
@@ -1086,149 +984,23 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50739384",
+          "url": "https://news.ycombinator.com/item?id=50757835",
           "roles": [
-            "Senior",
-            "Junior Developer (AI + Physical Manufacturing)"
+            "Founding Product Engineer"
           ],
           "role_kinds": [
-            "other",
-            "eng"
+            "founding"
           ],
-          "posted_at": "2026-12-03T01:29:31Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
+          "posted_at": "2026-12-04T08:07:01Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Scripbox",
-      "core_product": "Scripbox (https://scripbox.com) is a digital wealth management company based in India.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Bengaluru, IN",
-      "website": "https://scripbox.com",
-      "source_url": "https://news.ycombinator.com/item?id=50739101",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
-      "source": "hiring",
-      "score": 44,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://scripbox.com",
-        "emails": [
-          {
-            "value": "help@scripbox.com",
-            "kind": "support",
-            "source_url": "https://scripbox.com/"
-          },
-          {
-            "value": "businessproposals@scripbox.com",
-            "kind": "person",
-            "source_url": "https://scripbox.com/contact-us"
-          },
-          {
-            "value": "ceo@scripbox.com",
-            "kind": "person",
-            "source_url": "https://scripbox.com/contact-us"
-          },
-          {
-            "value": "mediarelations@scripbox.com",
-            "kind": "person",
-            "source_url": "https://scripbox.com/contact-us"
-          },
-          {
-            "value": "security@scripbox.com",
-            "kind": "other",
-            "source_url": "https://scripbox.com/contact-us"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+919243200042",
-            "kind": "main",
-            "source_url": "https://scripbox.com/contact-us"
-          },
-          {
-            "value": "+918884448026",
-            "kind": "main",
-            "source_url": "https://scripbox.com/contact-us"
-          }
-        ],
-        "socials": {
-          "twitter": "https://x.com/scripbox",
-          "linkedin": "https://www.linkedin.com/company/scripbox"
-        },
-        "contact_page": "https://scripbox.com/contact-us",
-        "product_access": [
-          {
-            "label": "Sign up",
-            "url": "https://scripbox.com/user/signin?ref=product"
-          }
-        ],
-        "pages_crawled": [
-          "https://scripbox.com/",
-          "https://scripbox.com/contact-us"
-        ],
-        "enriched_at": "2026-12-03T06:36:58+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Amplitude",
-            "category": "analytics"
-          },
-          {
-            "name": "Calendly",
-            "category": "scheduling"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50739101",
-          "roles": [
-            "Software Engineer (Backend)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-03T00:57:12Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Relativity Space",
-      "core_product": "Company: Relativity Space builds Terran R, a reusable rocket meant to reduce the cost to launch and increase access to space.",
+      "company_name": "Fortech Engineering",
+      "core_product": "Fortech is an engineering firm in Waterloo, Ontario. We design the systems that make buildings work: HVAC, plumbing, electrical, lighting and more. The result still depends too much on the experience of the engineer leading the project.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1236,13 +1008,155 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://www.relativityspace.com",
-      "source_url": "https://news.ycombinator.com/item?id=50737828",
-      "discovered_at": "2026-12-03T06:36:08+00:00",
+      "website": "https://fortecheng.com",
+      "source_url": "https://news.ycombinator.com/item?id=50756603",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
       "source": "hiring",
-      "score": 41,
+      "score": 29,
       "gaps": [
         "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email"
+      ],
+      "contact": {
+        "website": "https://fortecheng.com",
+        "emails": [],
+        "phones": [
+          {
+            "value": "+15197452900",
+            "kind": "main",
+            "source_url": "https://fortecheng.com/"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/fortech-engineering"
+        },
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://fortecheng.com/",
+          "https://fortecheng.com/about-us"
+        ],
+        "enriched_at": "2026-12-04T14:33:14+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50756603",
+          "roles": [
+            "Full-Stack Software Developer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-04T04:53:00Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Agoda",
+      "core_product": "Agoda is one of the bigger online travel platforms (part of Booking Holdings). We're looking for someone to lead our Security Engineering & Ops team: about 15 engineers and analysts covering identity/IAM, security tooling and day-to-day Sec",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.agoda.com",
+      "source_url": "https://news.ycombinator.com/item?id=50756161",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.agoda.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/agoda",
+          "linkedin": "https://www.linkedin.com/company/agoda"
+        },
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.agoda.com/?ds=w%2F%2BcTZzes9UcW9zY",
+          "https://www.agoda.com/pagenotfound.html?ds=WV%2F9M3guUu3vv3sv",
+          "https://www.agoda.com/pagenotfound.html",
+          "https://www.agoda.com/pagenotfound.html"
+        ],
+        "enriched_at": "2026-12-04T14:33:21+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50756161",
+          "roles": [
+            "Head of Security Engineering",
+            "Operations"
+          ],
+          "role_kinds": [
+            "eng",
+            "other"
+          ],
+          "posted_at": "2026-12-04T03:43:32Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Mokarran Industries",
+      "core_product": "Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50753951",
+      "discovered_at": "2026-12-04T14:32:24+00:00",
+      "source": "hiring",
+      "score": 27,
+      "gaps": [
+        "funding stage",
+        "website",
         "location",
         "funding amount",
         "tech stack",
@@ -1252,57 +1166,40 @@
         "phone"
       ],
       "contact": {
-        "website": "https://www.relativityspace.com",
+        "website": "",
         "emails": [
           {
-            "value": "science@relativityspace.com",
+            "value": "mason@mokarranindustries.com",
             "kind": "person",
-            "source_url": "https://www.relativityspace.com/contact"
+            "source_url": "https://news.ycombinator.com/item?id=50753951"
           }
         ],
         "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/relativity",
-          "twitter": "https://x.com/relativityspace"
-        },
-        "contact_page": "https://www.relativityspace.com/contact",
+        "socials": {},
+        "contact_page": "",
         "product_access": [],
-        "pages_crawled": [
-          "https://www.relativityspace.com/",
-          "https://www.relativityspace.com/about",
-          "https://www.relativityspace.com/contact",
-          "https://www.relativityspace.com/leadership"
-        ],
-        "enriched_at": "2026-12-03T06:37:01+00:00",
-        "status": "ok",
+        "pages_crawled": [],
+        "enriched_at": "2026-12-04T14:33:25+00:00",
+        "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Squarespace",
-            "category": "cms"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50737828",
+          "url": "https://news.ycombinator.com/item?id=50753951",
           "roles": [
-            "Software Engineers",
-            "Factory Platform (I, II, Senior, Staff)"
+            "Part-time Python developer (numerical",
+            "reinforcement-learning code)"
           ],
           "role_kinds": [
             "eng",
             "other"
           ],
-          "posted_at": "2026-12-02T23:01:38Z",
-          "seen_at": "2026-12-03T06:36:08+00:00"
+          "posted_at": "2026-12-03T23:23:30Z",
+          "seen_at": "2026-12-04T14:32:24+00:00"
         }
       ],
       "people": [],
@@ -1312,67 +1209,69 @@
   "diff": {
     "added": [
       {
-        "company": "Cenotian",
-        "score": 83,
+        "company": "RevRag AI",
+        "score": 88,
+        "source": "web"
+      },
+      {
+        "company": "Quantized Technologies",
+        "score": 82,
         "source": "rss"
       },
       {
-        "company": "Gemell",
-        "score": 95,
-        "source": "rss"
-      },
-      {
-        "company": "Energent.ai",
-        "score": 70,
+        "company": "OneCLI",
+        "score": 58,
         "source": "yc"
       },
       {
-        "company": "Jet",
+        "company": "Intrinio",
         "score": 41,
-        "source": "yc"
-      },
-      {
-        "company": "Cribl",
-        "score": 52,
         "source": "hiring"
       },
       {
-        "company": "Via Agentic",
+        "company": "Enveritas",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "CORTEX",
         "score": 33,
         "source": "hiring"
       },
       {
-        "company": "Artificial Analysis",
-        "score": 35,
+        "company": "Eureka DevSecOps",
+        "score": 41,
         "source": "hiring"
       },
       {
-        "company": "Opendoor",
-        "score": 61,
-        "source": "hiring"
-      },
-      {
-        "company": "Pump Up",
-        "score": 20,
-        "source": "hiring"
-      },
-      {
-        "company": "XENOPS",
+        "company": "Axion Lab",
         "score": 15,
         "source": "hiring"
       },
       {
-        "company": "Scripbox",
-        "score": 44,
+        "company": "Fortech Engineering",
+        "score": 29,
         "source": "hiring"
       },
       {
-        "company": "Relativity Space",
-        "score": 41,
+        "company": "Agoda",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Mokarran Industries",
+        "score": 27,
         "source": "hiring"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "Linkup",
+        "score": 71,
+        "score_before": 92,
+        "source": "web"
+      }
+    ]
   },
   "watchlist_hits": []
 }

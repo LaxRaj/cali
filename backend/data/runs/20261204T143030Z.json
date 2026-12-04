@@ -1,0 +1,662 @@
+{
+  "run_id": "20261204T143030Z",
+  "started_at": "2026-12-04T14:30:30+00:00",
+  "duration_s": 183.4,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 229,
+    "selected": 8,
+    "crawled": 8,
+    "extracted": 7,
+    "relevant": 4,
+    "valid": 4
+  },
+  "tokens": 19967,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "rss": 44,
+    "web": 30,
+    "hiring": 106,
+    "edgar": 1,
+    "hn": 36
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round July 2024",
+      "Series A round for developer tooling startup building Next.js vector search API",
+      "seed funding announced for retrieval-augmented generation web app startup founders interview",
+      "early-stage company raises capital for data-heavy web app search engine tool investors",
+      "founder interview startup enabling RAG for SaaS products recent funding announcement"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG tooling",
+      "vector search",
+      "developer search platform",
+      "next.js AI"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 27,
+        "accepted": 18,
+        "score_sum": 1486,
+        "yield": 0.667,
+        "avg_score": 82.6
+      },
+      "launch_hn": {
+        "crawled": 3,
+        "accepted": 3,
+        "score_sum": 160,
+        "yield": 1.0,
+        "avg_score": 53.3
+      },
+      "web": {
+        "crawled": 12,
+        "accepted": 9,
+        "score_sum": 730,
+        "yield": 0.75,
+        "avg_score": 81.1
+      },
+      "yc": {
+        "crawled": 20,
+        "accepted": 20,
+        "score_sum": 1239,
+        "yield": 1.0,
+        "avg_score": 62.0
+      },
+      "edgar": {
+        "crawled": 26,
+        "accepted": 4,
+        "score_sum": 283,
+        "yield": 0.154,
+        "avg_score": 70.8
+      },
+      "hiring": {
+        "crawled": 24,
+        "accepted": 24,
+        "score_sum": 807,
+        "yield": 1.0,
+        "avg_score": 33.6
+      },
+      "hn": {
+        "crawled": 6,
+        "accepted": 1,
+        "score_sum": 40,
+        "yield": 0.167,
+        "avg_score": 40.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 2,
+      "web": 2,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 90,
+    "fallbacks": 0,
+    "avg_latency_ms": 73.3,
+    "jev_input_tokens": 43325,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-04T14:30:30+00:00",
+      "offset_s": 0.0,
+      "duration_s": 23.45,
+      "status": "ok",
+      "counts": {
+        "candidates": 229,
+        "src_hn": 35,
+        "src_launch_hn": 1,
+        "src_rss": 44,
+        "src_yc": 12,
+        "src_web": 30,
+        "src_edgar": 1,
+        "src_hiring": 106
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-04T14:30:53+00:00",
+      "offset_s": 23.45,
+      "duration_s": 6.12,
+      "status": "ok",
+      "counts": {
+        "in": 229,
+        "selected": 8,
+        "hiring_lane": 8,
+        "hiring_refreshed": 1
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 2, 'web': 2, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-04T14:30:59+00:00",
+      "offset_s": 29.57,
+      "duration_s": 11.17,
+      "status": "ok",
+      "counts": {
+        "requested": 8,
+        "crawled": 8
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-04T14:31:10+00:00",
+      "offset_s": 40.74,
+      "duration_s": 73.73,
+      "status": "ok",
+      "counts": {
+        "extracted": 7,
+        "relevant": 4,
+        "valid": 4
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-04T14:32:24+00:00",
+      "offset_s": 114.47,
+      "duration_s": 60.69,
+      "status": "ok",
+      "counts": {
+        "startups": 12,
+        "websites": 10,
+        "emails": 7,
+        "phones": 1
+      },
+      "notes": [
+        "team llm: 4 people proposed, 4 grounded",
+        "team page: +4 people, +4 edges",
+        "no website found",
+        "no website found"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-04T14:33:25+00:00",
+      "offset_s": 175.16,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 44
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-04T14:33:25+00:00",
+      "offset_s": 175.16,
+      "duration_s": 4.05,
+      "status": "ok",
+      "counts": {
+        "startups": 12,
+        "people": 11,
+        "edges": 18
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.37,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 44,
+      "seconds": 1.96,
+      "error": ""
+    },
+    "web": {
+      "candidates": 30,
+      "seconds": 8.0,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 106,
+      "seconds": 8.2,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 1,
+      "seconds": 13.81,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 36,
+      "seconds": 22.43,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 15219,
+    "completion_tokens": 4748,
+    "total_tokens": 19967,
+    "calls": 9,
+    "by_purpose": {
+      "plan": {
+        "prompt_tokens": 340,
+        "completion_tokens": 166,
+        "total_tokens": 506,
+        "calls": 1
+      },
+      "extract": {
+        "prompt_tokens": 13620,
+        "completion_tokens": 3786,
+        "total_tokens": 17406,
+        "calls": 7
+      },
+      "team": {
+        "prompt_tokens": 1259,
+        "completion_tokens": 796,
+        "total_tokens": 2055,
+        "calls": 1
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 15219,
+        "completion_tokens": 4748,
+        "total_tokens": 19967,
+        "calls": 9
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 15219,
+        "completion_tokens": 4748,
+        "total_tokens": 19967,
+        "calls": 9
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 229,
+    "crawled": 8,
+    "extracted": 7,
+    "relevant": 4,
+    "valid": 4,
+    "sources": {
+      "web": 2,
+      "rss": 1,
+      "yc": 1
+    },
+    "people": 11,
+    "edges": 18,
+    "dropped_ungrounded": 7,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 10,
+    "with_website": 10,
+    "with_email": 8,
+    "with_phone": 1,
+    "people_linked": 7,
+    "avg_score": 44.6,
+    "qualified": 3,
+    "avg_qualified_score": 76.0,
+    "issues": {
+      "not a relevant startup page": 3,
+      "warn: empty tech_stack": 3
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "ycombinator.com/launches/Ya6-cruise-the-open-source-software-factory-synder-s-engineers-ship-with-every-day"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "RevRag AI",
+      "url": "https://entrackr.com/snippets/enterprise-ai-startup-revrag-ai-raises-25-mn-in-seed-round-12674070",
+      "source": "web",
+      "people": 8,
+      "edges": 8,
+      "score": 88,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://www.revrag.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Quantized Technologies",
+      "url": "https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/",
+      "source": "rss",
+      "people": 0,
+      "edges": 0,
+      "score": 82,
+      "gaps": [
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "website": "https://quantizedtech.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Linkup",
+      "url": "https://www.axeleo.com/blog/linkup-raises-10m-seed-round-building-the-search-engine-for-the-ai-era/",
+      "source": "web",
+      "people": 3,
+      "edges": 5,
+      "score": 71,
+      "gaps": [
+        "location",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://www.linkup.so",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "OneCLI",
+      "url": "https://www.ycombinator.com/launches/Ynx-onecli-the-vault-for-agents",
+      "source": "yc",
+      "people": 2,
+      "edges": 2,
+      "score": 58,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://onecli.sh",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Intrinio",
+      "url": "https://intrinio.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://intrinio.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Enveritas",
+      "url": "https://enveritas.org/jobs/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://enveritas.org",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "CORTEX",
+      "url": "https://www.cortex-labs.ai",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.cortex-labs.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Eureka DevSecOps",
+      "url": "https://www.eurekadevsecops.com/about/founding-head-of-growth-marketing?utm_source=hackernews&utm_medium=community&utm_campaign=hiring_growth",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.eurekadevsecops.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Axion Lab",
+      "url": "https://axionlab.notion.site/founding-product-engineer",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Fortech Engineering",
+      "url": "https://news.ycombinator.com/item?id=50756603",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 29,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email"
+      ],
+      "website": "https://fortecheng.com",
+      "emails": 0,
+      "phones": 1
+    },
+    {
+      "company": "Agoda",
+      "url": "https://careersatagoda.com/job/8405378-head-of-security-engineering-operations/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.agoda.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Mokarran Industries",
+      "url": "https://news.ycombinator.com/item?id=50753951",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 27,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "",
+      "emails": 1,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
+      "source": "rss",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2138393/000206740526000005/",
+      "source": "edgar",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    },
+    {
+      "url": "https://www.padar.ai/",
+      "source": "hn",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "RevRag AI",
+        "score": 88,
+        "source": "web"
+      },
+      {
+        "company": "Quantized Technologies",
+        "score": 82,
+        "source": "rss"
+      },
+      {
+        "company": "OneCLI",
+        "score": 58,
+        "source": "yc"
+      },
+      {
+        "company": "Intrinio",
+        "score": 41,
+        "source": "hiring"
+      },
+      {
+        "company": "Enveritas",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "CORTEX",
+        "score": 33,
+        "source": "hiring"
+      },
+      {
+        "company": "Eureka DevSecOps",
+        "score": 41,
+        "source": "hiring"
+      },
+      {
+        "company": "Axion Lab",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Fortech Engineering",
+        "score": 29,
+        "source": "hiring"
+      },
+      {
+        "company": "Agoda",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Mokarran Industries",
+        "score": 27,
+        "source": "hiring"
+      }
+    ],
+    "updated": [
+      {
+        "company": "Linkup",
+        "score": 71,
+        "score_before": 92,
+        "source": "web"
+      }
+    ]
+  }
+}
