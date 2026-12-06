@@ -1,12 +1,11 @@
 {
-  "started_at": "2026-12-05T17:01:49+00:00",
+  "started_at": "2026-12-06T16:57:30+00:00",
   "skipped": "",
   "startups": [
     {
       "company": "Miracly.ai",
-      "score": 87,
+      "score": 92,
       "gaps": [
-        "people profiles",
         "phone"
       ],
       "website": "https://www.miracly.ai",
@@ -21,25 +20,46 @@
       ]
     },
     {
-      "company": "GovAI",
-      "score": 85,
+      "company": "Ora",
+      "score": 74,
       "gaps": [
-        "tech stack",
+        "location",
+        "founder",
+        "people profiles",
         "phone"
       ],
-      "website": "https://www.governance.ai",
+      "website": "https://ora.ai",
       "status": "ok",
       "emails": 1,
       "phones": 0,
-      "people": 3,
-      "edges": 5,
+      "people": 8,
+      "edges": 23,
       "notes": [
-        "team llm: 2 people proposed, 2 grounded",
-        "team page: +2 people, +2 edges"
+        "team llm: 10 people proposed, 10 grounded",
+        "team page: +10 people, +8 edges"
       ]
     },
     {
-      "company": "LettrLabs",
+      "company": "Synder",
+      "score": 60,
+      "gaps": [
+        "funding amount",
+        "founder",
+        "investors"
+      ],
+      "website": "https://synder.com",
+      "status": "ok",
+      "emails": 1,
+      "phones": 1,
+      "people": 1,
+      "edges": 0,
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "Taskade",
       "score": 41,
       "gaps": [
         "funding stage",
@@ -50,89 +70,88 @@
         "people profiles",
         "investors"
       ],
-      "website": "https://www.lettrlabs.com",
+      "website": "https://www.taskade.com",
       "status": "ok",
-      "emails": 1,
+      "emails": 3,
       "phones": 1,
       "people": 0,
       "edges": 0,
       "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
+        "team extraction failed: 4 validation errors for Extraction\nedges.4\n  Input should be a valid dictionary or instance of Edge [type=model_type, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type\nedges.6\n  Input should be a valid dictionary or instance of Edge [type=model_type, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type\nedges.8\n  Input should be a valid dictionary or instance of Edge [type=model_type, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type\nedges.10\n  Input should be a valid dictionary or instance of Edge [type=model_type, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type"
       ]
     },
     {
-      "company": "ARiA",
-      "score": 56,
+      "company": "Literal Labs",
+      "score": 43,
       "gaps": [
         "funding stage",
-        "location",
         "funding amount",
         "tech stack",
-        "investors"
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
       ],
-      "website": "https://www.ariacoustics.com",
+      "website": "https://www.literal-labs.ai",
       "status": "ok",
-      "emails": 2,
-      "phones": 3,
-      "people": 1,
+      "emails": 0,
+      "phones": 0,
+      "people": 3,
+      "edges": 0,
+      "notes": [
+        "team llm: 3 people proposed, 3 grounded",
+        "team page: +3 people, +0 edges"
+      ]
+    },
+    {
+      "company": "Tandem Health",
+      "score": 39,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://tandemhealth.ai",
+      "status": "ok",
+      "emails": 1,
+      "phones": 0,
+      "people": 3,
       "edges": 1,
       "notes": [
-        "team llm: 1 people proposed, 1 grounded",
-        "team page: +1 people, +1 edges"
-      ]
-    },
-    {
-      "company": "Topcalls",
-      "score": 38,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "website": "https://www.topcalls.ai",
-      "status": "ok",
-      "emails": 2,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
+        "structured data: 3 people",
         "team llm: 0 people proposed, 0 grounded",
         "team page: +0 people, +0 edges"
       ]
     },
     {
-      "company": "DocsDocs Technologies",
-      "score": 34,
+      "company": "Kadoa",
+      "score": 60,
       "gaps": [
         "funding stage",
         "location",
         "funding amount",
         "tech stack",
-        "founder",
-        "people profiles",
         "investors",
         "phone"
       ],
-      "website": "https://www.docs-docs.com",
+      "website": "https://www.kadoa.com",
       "status": "ok",
-      "emails": 2,
+      "emails": 1,
       "phones": 0,
-      "people": 0,
-      "edges": 0,
+      "people": 3,
+      "edges": 3,
       "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
+        "team llm: 3 people proposed, 3 grounded",
+        "team page: +3 people, +3 edges"
       ]
     },
     {
-      "company": "Root Managed Services",
-      "score": 31,
+      "company": "Evenstamp",
+      "score": 32,
       "gaps": [
         "funding stage",
         "location",
@@ -143,7 +162,7 @@
         "investors",
         "phone"
       ],
-      "website": "https://rootmanagedservices.com",
+      "website": "https://evenstamp.com",
       "status": "ok",
       "emails": 1,
       "phones": 0,
@@ -155,8 +174,8 @@
       ]
     },
     {
-      "company": "Braid Technologies",
-      "score": 29,
+      "company": "Akademeia Technologies",
+      "score": 25,
       "gaps": [
         "funding stage",
         "location",
@@ -168,7 +187,7 @@
         "email",
         "phone"
       ],
-      "website": "https://braidfi.com",
+      "website": "https://akademeiatech.com",
       "status": "ok",
       "emails": 0,
       "phones": 0,
@@ -177,87 +196,61 @@
       "notes": []
     },
     {
-      "company": "FAVSTAR TECH",
-      "score": 15,
+      "company": "Watershed",
+      "score": 50,
       "gaps": [
         "funding stage",
-        "website",
         "location",
         "funding amount",
         "tech stack",
-        "founder",
         "people profiles",
         "investors",
         "email",
         "phone"
       ],
-      "website": "",
-      "status": "no_website",
+      "website": "https://watershed.com",
+      "status": "ok",
       "emails": 0,
       "phones": 0,
-      "people": 0,
-      "edges": 0,
+      "people": 3,
+      "edges": 3,
       "notes": [
-        "no website found"
-      ]
-    },
-    {
-      "company": "UW Medicine IT Services",
-      "score": 15,
-      "gaps": [
-        "funding stage",
-        "website",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "website": "",
-      "status": "no_website",
-      "emails": 0,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
-        "no website found"
+        "team llm: 3 people proposed, 3 grounded",
+        "team page: +3 people, +3 edges"
       ]
     }
   ],
-  "tokens": 9699,
+  "tokens": 15149,
   "usage": {
-    "prompt_tokens": 8757,
-    "completion_tokens": 942,
-    "total_tokens": 9699,
-    "calls": 7,
+    "prompt_tokens": 11676,
+    "completion_tokens": 3473,
+    "total_tokens": 15149,
+    "calls": 9,
     "by_purpose": {
       "team": {
-        "prompt_tokens": 8757,
-        "completion_tokens": 942,
-        "total_tokens": 9699,
-        "calls": 7
+        "prompt_tokens": 11676,
+        "completion_tokens": 3473,
+        "total_tokens": 15149,
+        "calls": 9
       }
     },
     "by_model": {
       "openai/gpt-oss-120b": {
-        "prompt_tokens": 8757,
-        "completion_tokens": 942,
-        "total_tokens": 9699,
-        "calls": 7
+        "prompt_tokens": 11676,
+        "completion_tokens": 3473,
+        "total_tokens": 15149,
+        "calls": 9
       }
     },
     "by_key": {
       "key1": {
-        "prompt_tokens": 8757,
-        "completion_tokens": 942,
-        "total_tokens": 9699,
-        "calls": 7
+        "prompt_tokens": 11676,
+        "completion_tokens": 3473,
+        "total_tokens": 15149,
+        "calls": 9
       }
     },
     "quota_hits": []
   },
-  "finished_at": "2026-12-05T17:02:57+00:00"
+  "finished_at": "2026-12-06T16:58:57+00:00"
 }
