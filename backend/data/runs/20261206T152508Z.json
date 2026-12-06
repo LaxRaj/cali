@@ -1,0 +1,677 @@
+{
+  "run_id": "20261206T152508Z",
+  "started_at": "2026-12-06T15:25:08+00:00",
+  "duration_s": 196.2,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 237,
+    "selected": 8,
+    "crawled": 6,
+    "extracted": 5,
+    "relevant": 5,
+    "valid": 5
+  },
+  "tokens": 19951,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 110,
+    "rss": 47,
+    "hn": 33,
+    "edgar": 5,
+    "web": 30
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round July 2024",
+      "Series A round for developer tooling startup building Next.js vector search API",
+      "seed funding announced for retrieval-augmented generation web app startup founders interview",
+      "early-stage company raises capital for data-heavy web app search engine tool investors",
+      "founder interview startup enabling RAG for SaaS products recent funding announcement"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG tooling",
+      "vector search",
+      "developer search platform",
+      "next.js AI"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 27,
+        "accepted": 18,
+        "score_sum": 1460,
+        "yield": 0.667,
+        "avg_score": 81.1
+      },
+      "yc": {
+        "crawled": 17,
+        "accepted": 17,
+        "score_sum": 1037,
+        "yield": 1.0,
+        "avg_score": 61.0
+      },
+      "hiring": {
+        "crawled": 40,
+        "accepted": 40,
+        "score_sum": 1290,
+        "yield": 1.0,
+        "avg_score": 32.2
+      },
+      "edgar": {
+        "crawled": 25,
+        "accepted": 5,
+        "score_sum": 346,
+        "yield": 0.2,
+        "avg_score": 69.2
+      },
+      "web": {
+        "crawled": 13,
+        "accepted": 11,
+        "score_sum": 874,
+        "yield": 0.846,
+        "avg_score": 79.5
+      },
+      "hn": {
+        "crawled": 7,
+        "accepted": 1,
+        "score_sum": 40,
+        "yield": 0.143,
+        "avg_score": 40.0
+      },
+      "launch_hn": {
+        "crawled": 1,
+        "accepted": 1,
+        "score_sum": 47,
+        "yield": 1.0,
+        "avg_score": 47.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 2,
+      "web": 3,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 91,
+    "fallbacks": 0,
+    "avg_latency_ms": 55.7,
+    "jev_input_tokens": 43315,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-06T15:25:08+00:00",
+      "offset_s": 0.0,
+      "duration_s": 12.65,
+      "status": "ok",
+      "counts": {
+        "candidates": 237,
+        "src_hn": 32,
+        "src_launch_hn": 1,
+        "src_rss": 47,
+        "src_yc": 12,
+        "src_web": 30,
+        "src_edgar": 5,
+        "src_hiring": 110
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-06T15:25:21+00:00",
+      "offset_s": 12.65,
+      "duration_s": 4.79,
+      "status": "ok",
+      "counts": {
+        "in": 237,
+        "selected": 8,
+        "hiring_lane": 8,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 2, 'web': 3, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-06T15:25:26+00:00",
+      "offset_s": 17.44,
+      "duration_s": 11.1,
+      "status": "ok",
+      "counts": {
+        "requested": 8,
+        "crawled": 6
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-06T15:25:37+00:00",
+      "offset_s": 28.54,
+      "duration_s": 55.71,
+      "status": "ok",
+      "counts": {
+        "extracted": 5,
+        "relevant": 5,
+        "valid": 5
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-06T15:26:33+00:00",
+      "offset_s": 84.25,
+      "duration_s": 103.69,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "websites": 12,
+        "emails": 10,
+        "phones": 2
+      },
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "team llm: 10 people proposed, 10 grounded",
+        "team page: +7 people, +10 edges",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "no website found",
+        "structured data: 3 people"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-06T15:28:16+00:00",
+      "offset_s": 187.93,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 47
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-06T15:28:16+00:00",
+      "offset_s": 187.94,
+      "duration_s": 4.38,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "people": 19,
+        "edges": 35
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.3,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 110,
+      "seconds": 0.98,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 47,
+      "seconds": 1.61,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 33,
+      "seconds": 1.86,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 5,
+      "seconds": 7.29,
+      "error": ""
+    },
+    "web": {
+      "candidates": 30,
+      "seconds": 12.65,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 13974,
+    "completion_tokens": 5977,
+    "total_tokens": 19951,
+    "calls": 8,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 9672,
+        "completion_tokens": 4553,
+        "total_tokens": 14225,
+        "calls": 5
+      },
+      "team": {
+        "prompt_tokens": 4302,
+        "completion_tokens": 1424,
+        "total_tokens": 5726,
+        "calls": 3
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 13974,
+        "completion_tokens": 5977,
+        "total_tokens": 19951,
+        "calls": 8
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 13974,
+        "completion_tokens": 5977,
+        "total_tokens": 19951,
+        "calls": 8
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 237,
+    "crawled": 6,
+    "extracted": 5,
+    "relevant": 5,
+    "valid": 5,
+    "sources": {
+      "rss": 2,
+      "web": 2,
+      "yc": 1
+    },
+    "people": 19,
+    "edges": 35,
+    "dropped_ungrounded": 14,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 12,
+    "with_website": 12,
+    "with_email": 9,
+    "with_phone": 2,
+    "people_linked": 4,
+    "avg_score": 47.2,
+    "qualified": 3,
+    "avg_qualified_score": 75.7,
+    "issues": {
+      "warn: empty tech_stack": 2,
+      "extraction error": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Pure",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "source": "rss",
+      "people": 1,
+      "edges": 4,
+      "score": 74,
+      "gaps": [
+        "location",
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://www.collectpure.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Apiary Therapeutics",
+      "url": "https://betakit.com/apiary-therapeutics-raises-7-3-million-for-engineered-stem-cell-therapies/",
+      "source": "rss",
+      "people": 6,
+      "edges": 6,
+      "score": 77,
+      "gaps": [
+        "location",
+        "tech stack",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://www.apiarytx.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Ora",
+      "url": "https://www.unite.ai/ora-raises-75m-across-seed-and-series-a-to-build-an-agent-ready-web/",
+      "source": "web",
+      "people": 3,
+      "edges": 9,
+      "score": 74,
+      "gaps": [
+        "location",
+        "founder",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://ora.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "RevRag AI",
+      "url": "https://indianstartupnews.com/funding/ai-powered-virtual-relationship-manager-startup-revrag-ai-raises-25-million-to-expand-into-us-market-12674980",
+      "source": "web",
+      "people": 3,
+      "edges": 10,
+      "score": 76,
+      "gaps": [
+        "location",
+        "email",
+        "phone"
+      ],
+      "website": "https://app.revrag.ai",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Synder",
+      "url": "https://www.ycombinator.com/launches/Ya6-cruise-the-open-source-software-factory-synder-s-engineers-ship-with-every-day",
+      "source": "yc",
+      "people": 1,
+      "edges": 0,
+      "score": 60,
+      "gaps": [
+        "funding amount",
+        "founder",
+        "investors"
+      ],
+      "website": "https://synder.com",
+      "emails": 1,
+      "phones": 1
+    },
+    {
+      "company": "Akademeia Technologies",
+      "url": "https://akademeiatech.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://akademeiatech.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Taskade",
+      "url": "https://www.taskade.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors"
+      ],
+      "website": "https://www.taskade.com",
+      "emails": 4,
+      "phones": 1
+    },
+    {
+      "company": "WorldReplica",
+      "url": "https://www.linkedin.com/jobs/view/4491049806/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Tandem Health",
+      "url": "https://tandemhealth.ai/about/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 39,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://tandemhealth.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Watershed",
+      "url": "https://watershed.com/en-GB/careers/04da72b7-staff-software-engineer-ai-product",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://watershed.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Kadoa",
+      "url": "https://kadoa.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 35,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.kadoa.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Evenstamp",
+      "url": "https://evenstamp.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 32,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://evenstamp.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Literal Labs",
+      "url": "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 40,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.literal-labs.ai",
+      "emails": 1,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2148440/000214844026000002/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2167384/000216738426000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "web",
+      "reasons": [
+        "extraction error"
+      ]
+    }
+  ],
+  "errors": [
+    "extract failed https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m5bf9z41exwbn31jnvk60sb3` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4342, Requested 3906. Please try again in 1.859999999s. N"
+  ],
+  "diff": {
+    "added": [
+      {
+        "company": "Pure",
+        "score": 74,
+        "source": "rss"
+      },
+      {
+        "company": "Apiary Therapeutics",
+        "score": 77,
+        "source": "rss"
+      },
+      {
+        "company": "Ora",
+        "score": 74,
+        "source": "web"
+      },
+      {
+        "company": "Synder",
+        "score": 60,
+        "source": "yc"
+      },
+      {
+        "company": "Akademeia Technologies",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Taskade",
+        "score": 41,
+        "source": "hiring"
+      },
+      {
+        "company": "WorldReplica",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Tandem Health",
+        "score": 39,
+        "source": "hiring"
+      },
+      {
+        "company": "Watershed",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Kadoa",
+        "score": 35,
+        "source": "hiring"
+      },
+      {
+        "company": "Evenstamp",
+        "score": 32,
+        "source": "hiring"
+      },
+      {
+        "company": "Literal Labs",
+        "score": 40,
+        "source": "hiring"
+      }
+    ],
+    "updated": [
+      {
+        "company": "RevRag AI",
+        "score": 76,
+        "score_before": 88,
+        "source": "web"
+      }
+    ]
+  }
+}
