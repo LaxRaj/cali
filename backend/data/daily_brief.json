@@ -1,735 +1,202 @@
 {
-  "generated_at": "2026-12-07T18:49:18+00:00",
+  "generated_at": "2026-12-08T17:55:48+00:00",
   "findings": [
     {
-      "company_name": "Gaiia",
-      "core_product": "An AI‑native operating system that lets telecom providers manage customer acquisition, activation, installation, service, and billing in a single platform.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the real‑time data processing pipeline to handle millions of customer events across many providers.",
-      "value_prop_pitch": "You could replace the monolithic data layer with a Next.js front‑end backed by a vector‑semantic search index to instantly surface relevant customer records, cutting latency dramatically. This would let Gaiia scale its platform while keeping the developer experience fast and flexible.",
+      "company_name": "Bites",
+      "core_product": "An AI‑native food ordering platform that lets diners order directly from restaurants via an app and AI assistants like ChatGPT.",
+      "tech_stack": [
+        "ChatGPT API",
+        "POS system integrations",
+        "Web app"
+      ],
+      "likely_bottleneck": "Scaling real‑time AI‑driven menu matching and POS integration across hundreds of thousands of restaurants.",
+      "value_prop_pitch": "You can eliminate latency and scaling pain by moving your front‑end to Next.js with incremental static regeneration, while using vector semantic search to instantly match restaurant menus to user intents. This will let your AI assistants retrieve the right items in milliseconds and keep your infrastructure lean.",
       "is_relevant": true,
-      "funding_stage": "Series B",
-      "funding_amount": "$22.5 million USD",
-      "hq": "Québec City, Canada",
-      "website": "",
-      "source_url": "https://betakit.com/gaiia-adds-22-5-million-usd-in-series-b-funding-as-it-aims-to-build-one-stop-shop-for-telecom-providers/",
-      "discovered_at": "2026-12-07T18:47:14+00:00",
+      "funding_stage": "seed",
+      "funding_amount": "$6 million",
+      "hq": "San Francisco",
+      "website": "https://withbites.com",
+      "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
       "source": "rss",
-      "score": 57,
+      "score": 88,
       "gaps": [
-        "website",
-        "tech stack",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "",
+        "website": "https://withbites.com",
         "emails": [],
         "phones": [],
-        "socials": {},
-        "contact_page": "",
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/bitesai"
+        },
+        "contact_page": "https://withbites.com/contact",
         "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-07T18:48:11+00:00",
-        "status": "no_website",
+        "pages_crawled": [
+          "https://withbites.com/",
+          "https://withbites.com/about",
+          "https://withbites.com/contact"
+        ],
+        "enriched_at": "2026-12-08T17:54:28+00:00",
+        "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": []
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "WordPress",
+            "category": "cms"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
       },
       "signals": [
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://betakit.com/gaiia-adds-22-5-million-usd-in-series-b-funding-as-it-aims-to-build-one-stop-shop-for-telecom-providers/",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 01 Dec 2026 14:00:00 +0000",
-          "seen_at": "2026-12-07T18:48:04+00:00"
+          "posted_at": "Tue, 08 Dec 2026 14:00:00 +0000",
+          "seen_at": "2026-12-08T17:54:25+00:00"
         }
       ],
       "people": [
         {
-          "name": "Marc Campagna",
-          "role": "Co‑founder and CEO",
-          "org": "Gaiia",
-          "evidence": "Gaiia co‑founder and CEO Marc Campagna.",
-          "linkedin": "https://www.linkedin.com/in/marcandrecampagna",
+          "name": "Bala Subramaniam",
+          "role": "Co‑founder",
+          "org": "Bites",
+          "evidence": "The company was founded in 2024 by Bala Subramaniam ... former product and engineering leads at Instacart",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Deepak Tirumalasett",
+          "role": "Co‑founder",
+          "org": "Bites",
+          "evidence": "The company was founded in 2024 by ... Deepak Tirumalasett, former product and engineering leads at Instacart",
+          "linkedin": "https://www.linkedin.com/in/deepaktn",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": "search"
+        },
+        {
+          "name": "Matt Maloney",
+          "role": "Co‑founder",
+          "org": "Bites",
+          "evidence": "... former Grubhub CEO and co‑founder Matt Maloney",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         }
       ],
       "edges": [
         {
-          "src": "Marc Campagna",
+          "src": "Bala Subramaniam",
           "rel": "founded",
-          "dst": "Gaiia",
-          "evidence": "Gaiia co‑founder and CEO Marc Campagna."
+          "dst": "Bites",
+          "evidence": "The company was founded in 2024 by Bala Subramaniam"
         },
         {
-          "src": "JMI Equity",
-          "rel": "invested_in",
-          "dst": "Gaiia",
-          "evidence": "Series B round in May, led by Baltimore‑based JMI Equity"
+          "src": "Deepak Tirumalasett",
+          "rel": "founded",
+          "dst": "Bites",
+          "evidence": "The company was founded in 2024 by ... Deepak Tirumalasett"
         },
         {
-          "src": "Inovia Capital",
+          "src": "Matt Maloney",
+          "rel": "founded",
+          "dst": "Bites",
+          "evidence": "former Grubhub CEO and co‑founder Matt Maloney"
+        },
+        {
+          "src": "Bala Subramaniam",
+          "rel": "previously_at",
+          "dst": "Instacart",
+          "evidence": "former product and engineering leads at Instacart"
+        },
+        {
+          "src": "Deepak Tirumalasett",
+          "rel": "previously_at",
+          "dst": "Instacart",
+          "evidence": "former product and engineering leads at Instacart"
+        },
+        {
+          "src": "Matt Maloney",
+          "rel": "previously_at",
+          "dst": "Grubhub",
+          "evidence": "former Grubhub CEO"
+        },
+        {
+          "src": "Google Ventures",
           "rel": "invested_in",
-          "dst": "Gaiia",
-          "evidence": "support from Montréal’s Inovia Capital"
+          "dst": "Bites",
+          "evidence": "seed funding round led by Google Ventures"
         }
       ]
     },
     {
-      "company_name": "Discovery Loop",
-      "core_product": "AI-powered research platform that builds its own scalable infrastructure and tools to accelerate scientific experiments",
-      "tech_stack": [
-        "custom version control system",
-        "distributed file system",
-        "cluster scheduling system",
-        "AI agents",
-        "Python",
-        "TensorFlow",
-        "Kubernetes"
-      ],
-      "likely_bottleneck": "scaling and maintaining custom-built infrastructure for AI research workloads",
-      "value_prop_pitch": "We can replace your custom version‑control and scheduling layers with a Next.js front‑end backed by a vector‑semantic search index, letting engineers find and reuse code snippets instantly. This cuts the time spent on internal tooling by orders of magnitude, freeing your team to focus on experiments.",
+      "company_name": "ContextPath",
+      "core_product": "ContextPath provides AI‑driven software that analyzes how employees use existing tools to surface inefficient processes and recommend tasks that can be automated.",
+      "tech_stack": [],
+      "likely_bottleneck": "scaling the AI inference and data‑pipeline infrastructure to handle diverse enterprise workloads in real‑time",
+      "value_prop_pitch": "You could offload the heavy inference workload to a serverless Next.js API layer that caches vector embeddings for fast semantic lookup, dramatically reducing latency. Adding a vector‑based semantic search store lets you surface relevant automation suggestions instantly without re‑processing raw logs each time.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$1.2B",
-      "hq": "San Francisco",
-      "website": "https://www.discoveryloop.com",
-      "source_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "discovered_at": "2026-12-07T18:47:14+00:00",
-      "source": "web",
-      "score": 92,
+      "funding_amount": "$6.5M",
+      "hq": "London",
+      "website": "https://www.contextpath.com",
+      "source_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
+      "source": "rss",
+      "score": 80,
       "gaps": [
+        "tech stack",
+        "people profiles",
         "phone"
       ],
       "contact": {
-        "website": "https://www.discoveryloop.com",
+        "website": "https://www.contextpath.com",
         "emails": [
           {
-            "value": "info@discoveryloop.com",
+            "value": "info@contextpath.com",
             "kind": "general",
-            "source_url": "https://www.discoveryloop.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/discoveryloop"
-        },
-        "contact_page": "https://www.discoveryloop.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.discoveryloop.com/",
-          "https://www.discoveryloop.com/about",
-          "https://www.discoveryloop.com/contact",
-          "https://www.discoveryloop.com/team"
-        ],
-        "enriched_at": "2026-12-07T18:48:13+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "source_url": "https://www.contextpath.com/"
           },
           {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
-          "roles": [
-            "Member of Technical Staff"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-08-04T16:50:46.457+00:00",
-          "seen_at": "2026-12-07T18:48:24+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Jeff Dean",
-          "role": "Founder & CEO",
-          "org": "Discovery Loop",
-          "evidence": "his startup, Discovery Loop, has now raised a jaw‑dropping $1.2 billion seed round for his company",
-          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555",
-          "twitter": "https://x.com/JeffDean",
-          "github": "",
-          "homepage": "https://www.discoveryloop.com",
-          "link_source": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-        },
-        {
-          "name": "Sanjay Ghemawat",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean was joined by co‑founders Sanjay Ghemawat, a top engineer and senior fellow from Google",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Quoc Le",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Quoc Le, a key AI researcher and founding member of Google Brain",
-          "linkedin": "https://www.linkedin.com/in/quoc-v-le-319b5a8",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Oriol Vinyals",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Oriol Vinyals, a senior research scientist at Google DeepMind",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Jeff Dean",
-          "rel": "founded",
-          "dst": "Discovery Loop",
-          "evidence": "his startup, Discovery Loop, has now raised a jaw‑dropping $1.2 billion seed round for his company"
-        },
-        {
-          "src": "Sanjay Ghemawat",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Dean was joined by co‑founders Sanjay Ghemawat"
-        },
-        {
-          "src": "Quoc Le",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Quoc Le, a key AI researcher and founding member of Google Brain"
-        },
-        {
-          "src": "Oriol Vinyals",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Oriol Vinyals, a senior research scientist at Google DeepMind"
-        },
-        {
-          "src": "Radical Ventures",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "The round was led by Radical Ventures"
-        },
-        {
-          "src": "Lightspeed Venture Partners",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Others in the round include Lightspeed"
-        },
-        {
-          "src": "Alphabet",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "and Google’s parent Alphabet"
-        }
-      ]
-    },
-    {
-      "company_name": "Discovery Loop Inc.",
-      "core_product": "An AI-powered software engine that automatically develops and runs AI models to accelerate scientific research.",
-      "tech_stack": [
-        "Python",
-        "TensorFlow",
-        "Kubernetes",
-        "Docker",
-        "gRPC"
-      ],
-      "likely_bottleneck": "Scaling and orchestrating massive numbers of AI experiment workloads efficiently across heterogeneous hardware.",
-      "value_prop_pitch": "I can help you build a Next.js front‑end that surfaces experiment results with instant, semantic search across all model outputs, letting scientists find relevant data in milliseconds. Coupled with a vector‑based retrieval layer, this removes the friction of digging through thousands of runs and lets your team focus on discovery rather than data wrangling.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$1.2B",
-      "hq": "",
-      "website": "https://www.discoveryloop.com",
-      "source_url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
-      "discovered_at": "2026-12-07T18:47:14+00:00",
-      "source": "web",
-      "score": 89,
-      "gaps": [
-        "location",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.discoveryloop.com",
-        "emails": [
-          {
-            "value": "info@discoveryloop.com",
-            "kind": "general",
-            "source_url": "https://www.discoveryloop.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/discoveryloop"
-        },
-        "contact_page": "https://www.discoveryloop.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.discoveryloop.com/",
-          "https://www.discoveryloop.com/about",
-          "https://www.discoveryloop.com/contact",
-          "https://www.discoveryloop.com/team"
-        ],
-        "enriched_at": "2026-12-07T18:48:26+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
-          "roles": [
-            "Member of Technical Staff"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-08-04T16:50:46.457+00:00",
-          "seen_at": "2026-12-07T18:48:39+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Sanjay Ghemawat",
-          "role": "Co‑founder",
-          "org": "Discovery Loop Inc.",
-          "evidence": "Discovery Loop’s founding team also includes former Google Fellow Sanjay Ghemawat.",
-          "linkedin": "https://www.linkedin.com/in/sanjay-ghemawat-763485428",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Oriol Vinyals",
-          "role": "Co‑founder",
-          "org": "Discovery Loop Inc.",
-          "evidence": "The startup’s two other co‑founders, Oriol Vinyals and Quoc Le, likewise held senior research posts at Google.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Quoc Le",
-          "role": "Co‑founder",
-          "org": "Discovery Loop Inc.",
-          "evidence": "The startup’s two other co‑founders, Oriol Vinyals and Quoc Le, likewise held senior research posts at Google.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jeff Dean",
-          "role": "Chief Executive Officer",
-          "org": "Discovery Loop Inc.",
-          "evidence": "Jeff Dean, Discovery Loop’s chief executive, launched the company in August after more than two decades at Google.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Jeff Dean",
-          "rel": "founded",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "Jeff Dean, Discovery Loop’s chief executive, launched the company in August"
-        },
-        {
-          "src": "Sanjay Ghemawat",
-          "rel": "cofounded",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "Discovery Loop’s founding team also includes former Google Fellow Sanjay Ghemawat"
-        },
-        {
-          "src": "Oriol Vinyals",
-          "rel": "cofounded",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "The startup’s two other co‑founders, Oriol Vinyals and Quoc Le"
-        },
-        {
-          "src": "Quoc Le",
-          "rel": "cofounded",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "The startup’s two other co‑founders, Oriol Vinyals and Quoc Le"
-        },
-        {
-          "src": "Radical Ventures",
-          "rel": "invested_in",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "Radical Ventures and Khosla Ventures jointly led the round"
-        },
-        {
-          "src": "Khosla Ventures",
-          "rel": "invested_in",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "Radical Ventures and Khosla Ventures jointly led the round"
-        },
-        {
-          "src": "Alphabet Inc.",
-          "rel": "invested_in",
-          "dst": "Discovery Loop Inc.",
-          "evidence": "Google parent Alphabet Inc. and more than 200 angel investors"
-        }
-      ]
-    },
-    {
-      "company_name": "PowerBox Technology Inc.",
-      "core_product": "An Energy Management Platform that monitors plant-floor data, creates digital twins, and recommends right-sized storage and generation solutions to cut energy waste.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling real‑time data ingestion and digital‑twin modeling across heterogeneous plant equipment.",
-      "value_prop_pitch": "You should offload your high‑frequency meter streams to a Next.js edge API that batches and normalizes the data before feeding it into a vector store for fast similarity search on usage patterns. This will let your digital twin run queries in milliseconds, letting engineers spot waste and simulate solutions instantly.",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "$4.50M",
-      "hq": "Champaign, Illinois",
-      "website": "https://powerboxtech.com",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2055877/000205587726000003/",
-      "discovered_at": "2026-12-07T18:47:14+00:00",
-      "source": "edgar",
-      "score": 62,
-      "gaps": [
-        "funding stage",
-        "tech stack",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://powerboxtech.com",
-        "emails": [
-          {
-            "value": "admin@powerbox-technology.com",
-            "kind": "person",
-            "source_url": "https://powerboxtech.com/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+12025994782",
-            "kind": "main",
-            "source_url": "https://powerboxtech.com/"
-          }
-        ],
-        "socials": {},
-        "contact_page": "https://powerboxtech.com/contact/",
-        "product_access": [],
-        "pages_crawled": [
-          "https://powerboxtech.com/",
-          "https://powerboxtech.com/contact/"
-        ],
-        "enriched_at": "2026-12-07T18:48:42+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2055877/000205587726000003/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-07T11:32:42-05:00",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Oscar Azofeifa",
-          "role": "Chief Executive Officer",
-          "org": "PowerBox Technology Inc.",
-          "evidence": "Signed by Oscar Azofeifa, Chief Executive Officer.",
-          "linkedin": "https://www.linkedin.com/in/oscar-azofeifa",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Aspire Fiber",
-      "core_product": "Aspire is a fiber-to-the-home ISP in Southern California. We’re looking for someone to build internal BI/reporting tools, systems integrations, and customer-facing applications. We expect you to build with AI and to help the rest of the com",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Moorpark, US",
-      "website": "https://www.aspirefiber.com",
-      "source_url": "https://news.ycombinator.com/item?id=50797945",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 41,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://www.aspirefiber.com",
-        "emails": [
-          {
-            "value": "hello@aspirefiber.com",
-            "kind": "general",
-            "source_url": "https://www.aspirefiber.com/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+18053220086",
-            "kind": "main",
-            "source_url": "https://www.aspirefiber.com/"
-          }
-        ],
-        "socials": {},
-        "contact_page": "https://www.aspirefiber.com/contact/",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.aspirefiber.com/",
-          "https://www.aspirefiber.com/about/",
-          "https://www.aspirefiber.com/contact/"
-        ],
-        "enriched_at": "2026-12-07T18:48:49+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50797945",
-          "roles": [
-            "Software Engineer (~3 YOE)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-07T17:34:29Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Bitonic",
-      "core_product": "In April 2012 Bitonic was the first in the Netherlands to start offering (automated) bitcoins via iDEAL. We do so via our website and our app. Besides, customers have the possibility to store their bitcoin at Bitonic (custodial) instead of ",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://bitonic.nl",
-      "source_url": "https://news.ycombinator.com/item?id=50793973",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 41,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://bitonic.nl",
-        "emails": [
-          {
-            "value": "contact@bitonic.nl",
-            "kind": "general",
-            "source_url": "https://bitonic.nl/contact"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+31202265289",
-            "kind": "main",
-            "source_url": "https://bitonic.nl/"
-          }
-        ],
-        "socials": {
-          "twitter": "https://x.com/bitonic",
-          "linkedin": "https://www.linkedin.com/company/bitonic-b-v-",
-          "github": "https://github.com/BitonicNL"
-        },
-        "contact_page": "https://bitonic.nl/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://bitonic.nl/",
-          "https://bitonic.nl/about",
-          "https://bitonic.nl/contact",
-          "https://bitonic.nl/team"
-        ],
-        "enriched_at": "2026-12-07T18:48:54+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50793973",
-          "roles": [
-            "Sysops Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-07T11:33:37Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Straitly",
-      "core_product": "We run one API that gives developers access to many AI models at lower prices. We're doing paid market research and building a group of freelancers we can send studies to.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "San Francisco, US",
-      "website": "https://straitly.ai",
-      "source_url": "https://news.ycombinator.com/item?id=50791313",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 54,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://straitly.ai",
-        "emails": [
-          {
-            "value": "support@straitly.ai",
+            "value": "support@contextpath.com",
             "kind": "support",
-            "source_url": "https://straitly.ai/"
-          },
-          {
-            "value": "muj@straitly.ai",
-            "kind": "person",
-            "source_url": "https://straitly.ai/contact"
+            "source_url": "https://www.contextpath.com/about"
           }
         ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/straitlyai",
-          "linkedin": "https://www.linkedin.com/company/straitly"
+          "linkedin": "https://www.linkedin.com/company/contextpath"
         },
-        "contact_page": "https://straitly.ai/contact",
-        "product_access": [
-          {
-            "label": "Docs",
-            "url": "https://straitly.ai/docs/quickstart"
-          },
-          {
-            "label": "Get started",
-            "url": "https://straitly.ai/signup"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://straitly.ai/pricing"
-          }
-        ],
+        "contact_page": "",
+        "product_access": [],
         "pages_crawled": [
-          "https://straitly.ai/",
-          "https://straitly.ai/about",
-          "https://straitly.ai/contact"
+          "https://www.contextpath.com/",
+          "https://www.contextpath.com/about"
         ],
-        "enriched_at": "2026-12-07T18:48:57+00:00",
+        "enriched_at": "2026-12-08T17:54:42+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -743,10 +210,6 @@
             "category": "analytics"
           },
           {
-            "name": "Netlify",
-            "category": "hosting"
-          },
-          {
             "name": "React",
             "category": "framework"
           }
@@ -754,48 +217,637 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50791313",
-          "roles": [
-            "Paid Market Research Tester"
-          ],
-          "role_kinds": [
-            "customer"
-          ],
-          "posted_at": "2026-12-07T05:01:41Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
+          "type": "funding",
+          "source": "rss",
+          "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Tue, 08 Dec 2026 15:00:32 +0000",
+          "seen_at": "2026-12-08T17:54:25+00:00"
         }
       ],
       "people": [
         {
-          "name": "Mujtaba Syed",
-          "role": "",
-          "org": "Straitly",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/hashim-syed-7b07a024b",
-          "twitter": "https://x.com/Hashim__Syed",
+          "name": "Majdi Haouech",
+          "role": "Co‑founder & CTO",
+          "org": "ContextPath",
+          "evidence": "ContextPath co‑founders Sabir Alizada (left) and Majdi Haouech ... now ContextPath’s CTO",
+          "linkedin": "",
+          "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://straitly.ai/about"
+          "link_source": ""
         },
         {
-          "name": "Hashim Syed",
-          "role": "",
-          "org": "Straitly",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/hashim-syed-7b07a024b",
-          "twitter": "https://x.com/Hashim__Syed",
+          "name": "Ross Mason",
+          "role": "Founding Partner, DIG Ventures; Board Member",
+          "org": "DIG Ventures",
+          "evidence": "Ross Mason, DIG’s founding partner and founder and former CEO of MuleSoft, is also joining ContextPath’s board",
+          "linkedin": "",
+          "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://straitly.ai/about"
+          "link_source": ""
+        },
+        {
+          "name": "Garib Mehdiyev",
+          "role": "Angel Investor",
+          "org": "WeTravel",
+          "evidence": "angel investors including WeTravel’s Garib Mehdiyev",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Luke Harries",
+          "role": "Angel Investor, Head of Growth at ElevenLabs",
+          "org": "ElevenLabs",
+          "evidence": "angel investors ... Luke Harries, head of growth at ElevenLabs",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Rytis Vitkauskas",
+          "role": "Partner",
+          "org": "DIG Ventures",
+          "evidence": "Rytis Vitkauskas, a partner at DIG Ventures, told Crunchbase News via email",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         }
       ],
+      "edges": [
+        {
+          "src": "Majdi Haouech",
+          "rel": "cofounded",
+          "dst": "ContextPath",
+          "evidence": "ContextPath co‑founders Sabir Alizada (left) and Majdi Haouech"
+        },
+        {
+          "src": "Ross Mason",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "DIG Ventures led the financing. Ross Mason ... is also joining ContextPath’s board"
+        },
+        {
+          "src": "DIG Ventures",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "DIG Ventures led the financing"
+        },
+        {
+          "src": "Blissgrowth",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "Blissgrowth ... also participated in the funding deal"
+        },
+        {
+          "src": "Caucasus Ventures",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "Caucasus Ventures ... also participated in the funding deal"
+        },
+        {
+          "src": "Repeat VC",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "Repeat VC ... also participated in the funding deal"
+        },
+        {
+          "src": "Thunder Future",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "Thunder Future ... also participated in the funding deal"
+        },
+        {
+          "src": "Garib Mehdiyev",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "angel investors including WeTravel’s Garib Mehdiyev"
+        },
+        {
+          "src": "Luke Harries",
+          "rel": "invested_in",
+          "dst": "ContextPath",
+          "evidence": "angel investors ... Luke Harries, head of growth at ElevenLabs"
+        },
+        {
+          "src": "Rytis Vitkauskas",
+          "rel": "backed_by",
+          "dst": "ContextPath",
+          "evidence": "Rytis Vitkauskas, a partner at DIG Ventures, told Crunchbase News via email"
+        }
+      ]
+    },
+    {
+      "company_name": "Whirring, Inc.",
+      "core_product": "AI software that you own and runs on your own computer.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling local‑first AI workloads on user machines without cloud resources.",
+      "value_prop_pitch": "You could serve your AI tool with a fast, SEO‑friendly Next.js front‑end that pre‑renders product pages and reduces client‑side load. Then add a vector‑based semantic search layer so users can instantly find relevant features and documentation without hitting the local model each time.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$125K",
+      "hq": "Denver, CO",
+      "website": "https://whirring.io",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2164092/000216409226000001/",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
+      "source": "edgar",
+      "score": 62,
+      "gaps": [
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://whirring.io",
+        "emails": [
+          {
+            "value": "support@whirring.io",
+            "kind": "support",
+            "source_url": "https://whirring.io/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://whirring.io/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://whirring.io/",
+          "https://whirring.io/about",
+          "https://whirring.io/contact"
+        ],
+        "enriched_at": "2026-12-08T17:54:51+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2164092/000216409226000001/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-08T12:15:16-05:00",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Megan Wooley",
+          "role": "Executive Officer, Director",
+          "org": "Whirring, Inc.",
+          "evidence": "- Megan Wooley — Executive Officer, Director",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Michael Rockey",
+          "role": "President and Chief Executive Officer",
+          "org": "Whirring, Inc.",
+          "evidence": "Signed by Michael Sheridan Rockey, President and Chief Executive Officer.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Michael Rockey",
+          "rel": "founded",
+          "dst": "Whirring, Inc.",
+          "evidence": "Michael Rockey is a co‑founder of Whirring, Inc."
+        },
+        {
+          "src": "Megan Wooley",
+          "rel": "founded",
+          "dst": "Whirring, Inc.",
+          "evidence": "Megan Wooley is a co‑founder of Whirring, Inc."
+        }
+      ]
+    },
+    {
+      "company_name": "AirCaps AI",
+      "core_product": "AirCaps AI Live-1 is a streaming speech‑to‑text model that delivers final transcripts in 9 ms and handles turn detection, code‑switching and background noise for voice agents.",
+      "tech_stack": [
+        "Python",
+        "WebSocket",
+        "REST API",
+        "GitHub"
+      ],
+      "likely_bottleneck": "scaling low‑latency, high‑throughput GPU inference for real‑time streaming transcription",
+      "value_prop_pitch": "You could wrap the Live‑1 endpoint in a Next.js front‑end that pre‑fetches context vectors and caches recent turn embeddings, dramatically reducing round‑trip overhead. Then add a semantic vector store to instantly match incoming audio snippets to prior utterances, cutting inference latency and improving turn‑detection accuracy.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "San Francisco, US",
+      "website": "https://aircaps.ai",
+      "source_url": "https://www.ycombinator.com/launches/ZNe-aircaps-ai-live-1-world-s-fastest-and-most-accurate-speech-to-text-for-voice-agents",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
+      "source": "yc",
+      "score": 65,
+      "gaps": [
+        "funding amount",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://aircaps.ai",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "github": "https://github.com/aircaps",
+          "linkedin": "https://www.linkedin.com/company/tryaircaps",
+          "twitter": "https://x.com/tryaircaps"
+        },
+        "contact_page": "https://aircaps.ai/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://aircaps.ai/pricing"
+          },
+          {
+            "label": "Docs",
+            "url": "https://aircaps.ai/docs"
+          },
+          {
+            "label": "Start free",
+            "url": "https://console.aircaps.ai/"
+          }
+        ],
+        "pages_crawled": [
+          "https://aircaps.ai/",
+          "https://aircaps.ai/contact"
+        ],
+        "enriched_at": "2026-12-08T17:55:01+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/ZNe-aircaps-ai-live-1-world-s-fastest-and-most-accurate-speech-to-text-for-voice-agents",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Madhav Lavakare",
+          "role": "co‑founder",
+          "org": "AirCaps AI",
+          "evidence": "Hey everyone! Madhav and Nirbhay from AirCaps AI (F25) here. Today we're launching AirCaps AI Live-1",
+          "linkedin": "https://www.linkedin.com/in/madhav-lavakare",
+          "twitter": "https://x.com/madlavak",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Nirbhay Narang",
+          "role": "Founder & CTO",
+          "org": "AirCaps AI",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/nirbhay-singh-narang-6188a11ab",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://aircaps.ai/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Madhav Lavakare",
+          "rel": "cofounded",
+          "dst": "AirCaps AI",
+          "evidence": "Hey everyone! Madhav and Nirbhay from AirCaps AI (F25) here."
+        },
+        {
+          "src": "Nirbhay Narang",
+          "rel": "cofounded",
+          "dst": "AirCaps AI",
+          "evidence": "Hey everyone! Madhav and Nirbhay from AirCaps AI (F25) here."
+        }
+      ]
+    },
+    {
+      "company_name": "Qdrant",
+      "core_product": "An open‑source vector database and search engine for AI applications.",
+      "tech_stack": [
+        "Rust"
+      ],
+      "likely_bottleneck": "Scaling high‑throughput, low‑latency vector search as data volume and query concurrency grow.",
+      "value_prop_pitch": "We can wrap your Rust‑based vector engine with a Next.js front‑end that handles request routing, caching and authentication out of the box, letting you focus on core indexing performance. Then we add a semantic‑search layer that pre‑computes embeddings and uses efficient ANN algorithms so you avoid costly re‑indexing while delivering instant results.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "$28M",
+      "hq": "Berlin",
+      "website": "https://qdrant.tech",
+      "source_url": "https://techcrunch.com/2024/01/23/qdrant-open-source-vector-database/",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
+      "source": "web",
+      "score": 92,
+      "gaps": [
+        "phone"
+      ],
+      "contact": {
+        "website": "https://qdrant.tech",
+        "emails": [
+          {
+            "value": "info@qdrant.com",
+            "kind": "general",
+            "source_url": "https://qdrant.tech/"
+          },
+          {
+            "value": "support@qdrant.io",
+            "kind": "support",
+            "source_url": "https://qdrant.tech/contact-us/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/qdrant",
+          "twitter": "https://x.com/qdrant_engine"
+        },
+        "contact_page": "https://qdrant.tech/contact-us/",
+        "product_access": [
+          {
+            "label": "Documentation",
+            "url": "https://qdrant.tech/documentation/"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://qdrant.tech/pricing/"
+          },
+          {
+            "label": "Start Free",
+            "url": "https://cloud.qdrant.io/signup"
+          },
+          {
+            "label": "Try Web UI",
+            "url": "https://qdrant.tech/documentation/web-ui/"
+          }
+        ],
+        "pages_crawled": [
+          "https://qdrant.tech/",
+          "https://qdrant.tech/contact-us/",
+          "https://qdrant.tech/about-us/"
+        ],
+        "enriched_at": "2026-12-08T17:55:07+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://techcrunch.com/2024/01/23/qdrant-open-source-vector-database/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Andre Zayarni",
+          "role": "CEO & Co‑founder",
+          "org": "Qdrant",
+          "evidence": "Qdrant CEO and co‑founder Andre Zayarni explained to TechCrunch",
+          "linkedin": "https://www.linkedin.com/in/zayarni",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Andrey Vasnetsov",
+          "role": "",
+          "org": "Qdrant",
+          "evidence": "schema.org Person markup",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://qdrant.tech/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Andre Zayarni",
+          "rel": "founded",
+          "dst": "Qdrant",
+          "evidence": "Qdrant CEO and co‑founder Andre Zayarni explained to TechCrunch"
+        },
+        {
+          "src": "Spark Capital",
+          "rel": "invested_in",
+          "dst": "Qdrant",
+          "evidence": "Series A round of funding led by Spark Capital"
+        },
+        {
+          "src": "Unusual Ventures",
+          "rel": "invested_in",
+          "dst": "Qdrant",
+          "evidence": "included participation from Unusual Ventures"
+        }
+      ]
+    },
+    {
+      "company_name": "Duranium",
+      "core_product": "A vertically integrated platform that produces high‑purity magnesium and aluminum using proprietary carbochlorination and molten‑salt electrolysis processes.",
+      "tech_stack": [
+        "industrial automation",
+        "proprietary reactors",
+        "electrolysis cells",
+        "molten‑salt electrolysis"
+      ],
+      "likely_bottleneck": "scaling the highly automated metallurgical production line while maintaining process control and yield",
+      "value_prop_pitch": "We can build a custom Next.js dashboard that surfaces real‑time plant metrics and alerts, letting your engineers focus on chemistry instead of UI plumbing. Coupled with a vector‑based semantic search over your process logs, you’ll instantly surface root‑cause insights and cut downtime dramatically.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "Oakland, CA",
+      "website": "https://duranium.co",
+      "source_url": "https://www.ycombinator.com/launches/ZKw-duranium-building-the-next-great-american-light-metals-company",
+      "discovered_at": "2026-12-08T17:53:14+00:00",
+      "source": "yc",
+      "score": 61,
+      "gaps": [
+        "funding amount",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://duranium.co",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://duranium.co/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://duranium.co/",
+          "https://duranium.co/about",
+          "https://duranium.co/team",
+          "https://duranium.co/contact"
+        ],
+        "enriched_at": "2026-12-08T17:55:13+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Framer",
+            "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/ZKw-duranium-building-the-next-great-american-light-metals-company",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Brenden Prins-McKinney",
+          "role": "Founder",
+          "org": "Duranium",
+          "evidence": "Hey everyone! We're Brenden and Berkley, the founders of Duranium (S25).",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Brenden Prins-McKinney",
+          "rel": "founded",
+          "dst": "Duranium",
+          "evidence": "Hey everyone! We're Brenden and Berkley, the founders of Duranium (S25)."
+        },
+        {
+          "src": "Y Combinator",
+          "rel": "invested_in",
+          "dst": "Duranium",
+          "evidence": "Since completing YC's Summer 2025 batch, we've grown to a team of 14"
+        }
+      ]
+    },
+    {
+      "company_name": "Acquill",
+      "core_product": "Acquill is an AI agent for accounting firms. It runs on the accountant's own Windows PC and works in the programs they already use: Excel, QuickBooks Online, Sage, tax software such as TaxCycle, and any website. It reconciles, prepares and ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "Toronto, CA",
+      "website": "https://acquill.com",
+      "source_url": "https://news.ycombinator.com/item?id=50808083",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 37,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://acquill.com",
+        "emails": [
+          {
+            "value": "hello@acquill.com",
+            "kind": "general",
+            "source_url": "https://acquill.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://acquill.com/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://acquill.com/"
+          }
+        ],
+        "pages_crawled": [
+          "https://acquill.com/",
+          "https://acquill.com/contact"
+        ],
+        "enriched_at": "2026-12-08T17:55:22+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50808083",
+          "roles": [
+            "Accounting Product Specialist (CPA)",
+            "engineers",
+            "designers",
+            "marketers"
+          ],
+          "role_kinds": [
+            "other",
+            "eng",
+            "design"
+          ],
+          "posted_at": "2026-12-08T13:37:11Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [],
       "edges": []
     },
     {
-      "company_name": "AI Sound Lab",
-      "core_product": "On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own things end to end, with strong product taste and solid first-principles engineering underne",
+      "company_name": "Stride",
+      "core_product": "Stride brings together DNA, blood, gut health and wearable data to build a full picture of each person’s biology. A personal AI health agent then turns that picture into daily action.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -803,11 +855,206 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://www.soundlabs.ai",
-      "source_url": "https://news.ycombinator.com/item?id=50785111",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50807923",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
       "source": "hiring",
-      "score": 20,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-08T17:55:26+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50807923",
+          "roles": [
+            "Head of AI"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-08T13:24:22Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Serendy",
+      "core_product": "New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://serendy.store",
+      "source_url": "https://news.ycombinator.com/item?id=50807781",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 34,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://serendy.store",
+        "emails": [
+          {
+            "value": "support@serendy.store",
+            "kind": "support",
+            "source_url": "https://serendy.store/"
+          },
+          {
+            "value": "info@serendy.ai",
+            "kind": "general",
+            "source_url": "https://news.ycombinator.com/item?id=50807781"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://serendy.store/pages/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://serendy.store/",
+          "https://serendy.store/pages/contact"
+        ],
+        "enriched_at": "2026-12-08T17:55:30+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Hotjar",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50807781",
+          "roles": [
+            "Two roles: Senior Mobile Engineer (React Native/Expo)",
+            "Senior Backend Engineer (Supabase/Postgres, partner product feeds)"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-08T13:12:30Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Veridue",
+      "core_product": "I’m Xander, CTO at Veridue. We build AI for renewable energy M&A and due diligence. We raised a $4M pre-seed led by Episode 1 Ventures.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50800554",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-08T17:55:34+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50800554",
+          "roles": [
+            "AI Product Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-07T20:56:01Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "NX1 Capital",
+      "core_product": "We are a discretionary, tech industry focused hedge fund. I lead the data/technology team here and previously ran data science at a different large hedge fund.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://nx1capital.com",
+      "source_url": "https://news.ycombinator.com/item?id=50737644",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 25,
       "gaps": [
         "funding stage",
         "location",
@@ -820,23 +1067,92 @@
         "phone"
       ],
       "contact": {
-        "website": "https://www.soundlabs.ai",
+        "website": "https://nx1capital.com",
         "emails": [],
         "phones": [],
-        "socials": {
-          "twitter": "https://x.com/soundlabsai"
-        },
-        "contact_page": "",
+        "socials": {},
+        "contact_page": "https://nx1capital.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://www.soundlabs.ai/",
-          "https://www.soundlabs.ai/pages/about"
+          "https://nx1capital.com/",
+          "https://nx1capital.com/about",
+          "https://nx1capital.com/team",
+          "https://nx1capital.com/contact"
         ],
-        "enriched_at": "2026-12-07T18:49:03+00:00",
+        "enriched_at": "2026-12-08T17:55:38+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50737644",
+          "roles": [
+            "AI Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-02T22:48:05Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "CLASSIC.COM",
+      "core_product": "We are building CLASSIC.COM a comprehensive platform for classic, collectible, and rare automobiles. As a leader in our vertical, our platform serves millions of users, and we are seeking two Software Engineers to help take our systems to t",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.classic.com",
+      "source_url": "https://news.ycombinator.com/item?id=50737149",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 37,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.classic.com",
+        "emails": [
+          {
+            "value": "insight@classic.com",
+            "kind": "person",
+            "source_url": "https://www.classic.com/contact"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://www.classic.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.classic.com/contact"
+        ],
+        "enriched_at": "2026-12-08T17:55:41+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
           {
             "name": "Google Analytics",
             "category": "analytics"
@@ -851,307 +1167,23 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50785111",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-06T16:31:42Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "LINKIT",
-      "core_product": "At LINKIT we fill the gap between how fast IT moves and how fast companies can move by themselves, we provide services related to low code, like mendix and outsystems, data and AI and I am now starting to build a team to help companies incr",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://careers.linkit.nl",
-      "source_url": "https://news.ycombinator.com/item?id=50742494",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 41,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://careers.linkit.nl",
-        "emails": [
-          {
-            "value": "contact@linkit.nl",
-            "kind": "general",
-            "source_url": "https://careers.linkit.nl/contact"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+31302650265",
-            "kind": "main",
-            "source_url": "https://careers.linkit.nl/contact"
-          }
-        ],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/linkit"
-        },
-        "contact_page": "https://careers.linkit.nl/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://careers.linkit.nl/",
-          "https://careers.linkit.nl/contact"
-        ],
-        "enriched_at": "2026-12-07T18:49:07+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50742494",
+          "url": "https://news.ycombinator.com/item?id=50737149",
           "roles": [
-            "Platform Engineer",
-            "SRE",
-            "DevOps Engineer"
+            "Software Engineering Roles"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-03T08:20:36Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
+          "posted_at": "2026-12-02T22:11:22Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "StaysUp",
-      "core_product": "We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Lisbon, PT",
-      "website": "https://staysup.io",
-      "source_url": "https://news.ycombinator.com/item?id=50742258",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 46,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://staysup.io",
-        "emails": [
-          {
-            "value": "hello@staysup.io",
-            "kind": "general",
-            "source_url": "https://staysup.io/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/StaysUp",
-          "linkedin": "https://www.linkedin.com/company/139464131"
-        },
-        "contact_page": "https://staysup.io/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://staysup.io/",
-          "https://staysup.io/about",
-          "https://staysup.io/team",
-          "https://staysup.io/contact"
-        ],
-        "enriched_at": "2026-12-07T18:49:10+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50742258",
-          "roles": [
-            "AI Engineer",
-            "Founding Engineer"
-          ],
-          "role_kinds": [
-            "eng",
-            "founding"
-          ],
-          "posted_at": "2026-12-03T07:54:32Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Dmitrii Branitskii",
-          "role": "",
-          "org": "StaysUp",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "https://github.com/B1aZer",
-          "homepage": "https://staysup.io/",
-          "link_source": "https://staysup.io/"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Phaselaw",
-      "core_product": "Phaselaw (https://phase.law) is building the AI-native eDiscovery platform for in-house legal and privacy teams. We save teams thousands of hours with tools for document review and redaction. We're seed stage but already working with some o",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.phase.law",
-      "source_url": "https://news.ycombinator.com/item?id=50741856",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
-      "source": "hiring",
-      "score": 34,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.phase.law",
-        "emails": [
-          {
-            "value": "hello@phase.law",
-            "kind": "general",
-            "source_url": "https://www.phase.law/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/phaselaw"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.phase.law/pricing"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.phase.law/",
-          "https://www.phase.law/about-us"
-        ],
-        "enriched_at": "2026-12-07T18:49:13+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Webflow",
-            "category": "cms"
-          },
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50741856",
-          "roles": [
-            "Support Engineer"
-          ],
-          "role_kinds": [
-            "customer"
-          ],
-          "posted_at": "2026-12-03T07:05:45Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Pear-VC",
-          "roles": [
-            "Executive Assistant - Pear VC",
-            "Founding Enterprise AE - Spur",
-            "Founding Engineer - Frontend - Oodle (Bangalore, India)",
-            "Founding Product Engineer - Listen Labs",
-            "Care Manager - NeuroNav",
-            "Founding Engineer (Distributed Systems) - Oodle - Bangalore, India",
-            "Senior Full Stack Software Engineer - Brico",
-            "General Application",
-            "Chief of Staff/Business Operations - Matter Intelligence",
-            "Subject Matter Expert (SME) - Matter Intelligence",
-            "Senior Backend Engineer - Endless Commerce",
-            "Senior Account Executive - Gryps"
-          ],
-          "role_kinds": [
-            "other",
-            "founding",
-            "eng",
-            "sales",
-            "customer",
-            "design",
-            "product"
-          ],
-          "posted_at": "2026-12-07T15:43:09.946+00:00",
-          "seen_at": "2026-12-07T18:49:13+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Springshare",
-      "core_product": "Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers.",
+      "company_name": "Bantor",
+      "core_product": "AI floods digital channels, B2B sales is moving back to in-person meetings and events. Bantor captures the context from those conversations and feeds it into the systems and workflows your team already uses. That makes your most valuable sa",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1160,10 +1192,10 @@
       "funding_amount": "",
       "hq": "",
       "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50737649",
-      "discovered_at": "2026-12-07T18:48:04+00:00",
+      "source_url": "https://news.ycombinator.com/item?id=50735147",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
       "source": "hiring",
-      "score": 21,
+      "score": 27,
       "gaps": [
         "funding stage",
         "website",
@@ -1179,9 +1211,9 @@
         "website": "",
         "emails": [
           {
-            "value": "jobs@springshare.com",
-            "kind": "other",
-            "source_url": "https://news.ycombinator.com/item?id=50737649"
+            "value": "kasey@bantor.ai",
+            "kind": "person",
+            "source_url": "https://news.ycombinator.com/item?id=50735147"
           }
         ],
         "phones": [],
@@ -1189,7 +1221,7 @@
         "contact_page": "",
         "product_access": [],
         "pages_crawled": [],
-        "enriched_at": "2026-12-07T18:49:18+00:00",
+        "enriched_at": "2026-12-08T17:55:44+00:00",
         "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
@@ -1199,85 +1231,210 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50737649",
+          "url": "https://news.ycombinator.com/item?id=50735147",
           "roles": [
-            "ML Developer"
+            "Full Time"
           ],
           "role_kinds": [
-            "eng"
+            "other"
           ],
-          "posted_at": "2026-12-02T22:48:22Z",
-          "seen_at": "2026-12-07T18:48:04+00:00"
+          "posted_at": "2026-12-02T20:05:36Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
         }
       ],
       "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Scorecard",
+      "core_product": "Scorecard builds simulation environments and reward models that AI labs and enterprises use to train and evaluate their agents. It's the same discipline that made self-driving cars work, applied to LLM agents. We're a small team with 7-figu",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.scorecard.io",
+      "source_url": "https://news.ycombinator.com/item?id=50734973",
+      "discovered_at": "2026-12-08T17:54:25+00:00",
+      "source": "hiring",
+      "score": 31,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.scorecard.io",
+        "emails": [
+          {
+            "value": "jobs@scorecard.io",
+            "kind": "other",
+            "source_url": "https://news.ycombinator.com/item?id=50734973"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "github": "https://github.com/scorecard-ai",
+          "linkedin": "https://www.linkedin.com/company/scorecard-ai",
+          "twitter": "https://x.com/scorecardai"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.scorecard.io/pricing"
+          },
+          {
+            "label": "Docs",
+            "url": "https://docs.scorecard.io/docs/documentation/how-to-use-scorecard/quickstart/python"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.scorecard.io/",
+          "https://www.scorecard.io/about-us"
+        ],
+        "enriched_at": "2026-12-08T17:55:47+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Netlify",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50734973",
+          "roles": [
+            "Founding Software Engineer",
+            "Research Engineer"
+          ],
+          "role_kinds": [
+            "founding",
+            "customer"
+          ],
+          "posted_at": "2026-12-02T19:55:31Z",
+          "seen_at": "2026-12-08T17:54:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Darius Emrani",
+          "role": "",
+          "org": "Scorecard",
+          "evidence": "schema.org Person markup",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.scorecard.io/"
+        }
+      ],
       "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Gaiia",
-        "score": 57,
+        "company": "Bites",
+        "score": 88,
         "source": "rss"
       },
       {
-        "company": "Discovery Loop",
-        "score": 92,
-        "source": "web"
+        "company": "ContextPath",
+        "score": 80,
+        "source": "rss"
       },
       {
-        "company": "Discovery Loop Inc.",
-        "score": 89,
-        "source": "web"
-      },
-      {
-        "company": "PowerBox Technology Inc.",
+        "company": "Whirring, Inc.",
         "score": 62,
         "source": "edgar"
       },
       {
-        "company": "Aspire Fiber",
-        "score": 41,
+        "company": "AirCaps AI",
+        "score": 65,
+        "source": "yc"
+      },
+      {
+        "company": "Duranium",
+        "score": 61,
+        "source": "yc"
+      },
+      {
+        "company": "Acquill",
+        "score": 37,
         "source": "hiring"
       },
       {
-        "company": "Bitonic",
-        "score": 41,
+        "company": "Stride",
+        "score": 15,
         "source": "hiring"
       },
       {
-        "company": "Straitly",
-        "score": 54,
-        "source": "hiring"
-      },
-      {
-        "company": "AI Sound Lab",
-        "score": 20,
-        "source": "hiring"
-      },
-      {
-        "company": "LINKIT",
-        "score": 41,
-        "source": "hiring"
-      },
-      {
-        "company": "StaysUp",
-        "score": 46,
-        "source": "hiring"
-      },
-      {
-        "company": "Phaselaw",
+        "company": "Serendy",
         "score": 34,
         "source": "hiring"
       },
       {
-        "company": "Springshare",
-        "score": 21,
+        "company": "Veridue",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "NX1 Capital",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "CLASSIC.COM",
+        "score": 37,
+        "source": "hiring"
+      },
+      {
+        "company": "Bantor",
+        "score": 27,
+        "source": "hiring"
+      },
+      {
+        "company": "Scorecard",
+        "score": 31,
         "source": "hiring"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "Qdrant",
+        "score": 92,
+        "score_before": 88,
+        "source": "web"
+      }
+    ]
   },
-  "watchlist_hits": []
+  "watchlist_hits": [
+    {
+      "company": "Qdrant",
+      "why": [
+        "keyword: vector search"
+      ]
+    }
+  ]
 }
