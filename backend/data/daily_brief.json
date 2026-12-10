@@ -1,588 +1,174 @@
 {
-  "generated_at": "2026-12-09T20:15:56+00:00",
+  "generated_at": "2026-12-10T22:12:02+00:00",
   "findings": [
     {
-      "company_name": "AgentPhone",
-      "core_product": "An API platform that lets AI agents send and receive calls, SMS, WhatsApp, iMessage and RCS without human intervention.",
-      "tech_stack": [],
-      "likely_bottleneck": "Integrating and maintaining compliance across multiple legacy carrier APIs.",
-      "value_prop_pitch": "Hey AgentPhone, as a freelance engineer I can build a Next.js front‑end that lets you manage carrier compliance dashboards with instant, searchable logs powered by vector semantic search. This will let your team surface integration issues across providers in seconds instead of hours.",
+      "company_name": "Sunflower",
+      "core_product": "An AI‑enhanced email app that curates a calm inbox with features like Magic Reply and an in‑app assistant named Sunny.",
+      "tech_stack": [
+        "Gemini",
+        "Google Cloud",
+        "iOS"
+      ],
+      "likely_bottleneck": "efficient on‑device semantic search and reply generation at scale while preserving user privacy",
+      "value_prop_pitch": "I can integrate Next.js with a vector‑based semantic search layer to offload heavy language‑model queries to the edge, dramatically reducing latency for on‑device AI features. This will let Sunflower keep the user experience calm and fast while still leveraging powerful LLM capabilities.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$4.5M",
+      "funding_amount": "$4.2 million",
       "hq": "San Francisco",
-      "website": "https://agentphone.ai",
-      "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "discovered_at": "2026-12-09T20:13:45+00:00",
+      "website": "https://www.sunflowerbank.com",
+      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "discovered_at": "2026-12-10T22:10:17+00:00",
       "source": "rss",
-      "score": 92,
+      "score": 60,
       "gaps": [
-        "tech stack"
+        "founder",
+        "people profiles",
+        "investors"
       ],
       "contact": {
-        "website": "https://agentphone.ai",
+        "website": "https://www.sunflowerbank.com",
         "emails": [
           {
-            "value": "founders@agentphone.ai",
+            "value": "%20mortgagesupport@sunflowerbank.com",
             "kind": "person",
-            "source_url": "https://agentphone.ai/"
+            "source_url": "https://www.sunflowerbank.com/about-us/contact-us"
           },
           {
-            "value": "founders@agentphone.to",
+            "value": "brian.walsh@sunflowerbank.com",
             "kind": "person",
-            "source_url": "https://agentphone.ai/help"
+            "source_url": "https://www.sunflowerbank.com/about-us/leadership"
+          },
+          {
+            "value": "customerservice@sunflowerbank.com",
+            "kind": "person",
+            "source_url": "https://www.sunflowerbank.com/"
+          },
+          {
+            "value": "mortgagesupport@sunflowerbank.com",
+            "kind": "person",
+            "source_url": "https://www.sunflowerbank.com/about-us/contact-us"
+          },
+          {
+            "value": "tmclientsupport@sunflowerbank.com",
+            "kind": "person",
+            "source_url": "https://www.sunflowerbank.com/about-us/contact-us"
           }
         ],
         "phones": [
           {
-            "value": "+14155550142",
+            "value": "+18888275564",
             "kind": "main",
-            "source_url": "https://agentphone.ai/"
+            "source_url": "https://www.sunflowerbank.com/"
           },
           {
-            "value": "+14155550127",
+            "value": "+19728069504",
             "kind": "main",
-            "source_url": "https://agentphone.ai/"
+            "source_url": "https://www.sunflowerbank.com/about-us/leadership"
           },
           {
-            "value": "+15875550112",
+            "value": "+18003314799",
             "kind": "main",
-            "source_url": "https://agentphone.ai/"
+            "source_url": "https://www.sunflowerbank.com/about-us/contact-us"
           }
         ],
         "socials": {
-          "github": "https://github.com/AgentPhone-AI",
-          "twitter": "https://x.com/AgentPhoneHQ"
+          "linkedin": "https://www.linkedin.com/company/sunflower-bank"
+        },
+        "contact_page": "https://www.sunflowerbank.com/about-us/contact-us",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.sunflowerbank.com/",
+          "https://www.sunflowerbank.com/about-us",
+          "https://www.sunflowerbank.com/about-us/leadership",
+          "https://www.sunflowerbank.com/about-us/who-we-are",
+          "https://www.sunflowerbank.com/about-us/contact-us"
+        ],
+        "enriched_at": "2026-12-10T22:11:28+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Hotjar",
+            "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Thu, 10 Dec 2026 15:20:13 +0000",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Formal",
+      "core_product": "A network‑layer access‑control platform that installs a client on each device and a programmable proxy to enforce least‑privilege policies for AI agents and users in real time.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling policy enforcement and real‑time decision making across thousands of devices and AI agents.",
+      "value_prop_pitch": "I can refactor your policy engine UI with Next.js to give engineers instant, searchable access to policy definitions, and layer a vector‑based semantic search so you can retrieve relevant rules instantly. This will cut latency and developer overhead, letting your team scale enforcement without rewriting core networking code.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "$35M",
+      "hq": "San Francisco",
+      "website": "https://www.formal.ai",
+      "source_url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "discovered_at": "2026-12-10T22:10:17+00:00",
+      "source": "rss",
+      "score": 80,
+      "gaps": [
+        "tech stack",
+        "people profiles",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.formal.ai",
+        "emails": [
+          {
+            "value": "hi@formal.ai",
+            "kind": "general",
+            "source_url": "https://www.formal.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/formalhq",
+          "twitter": "https://x.com/formalhq",
+          "github": "https://github.com/formalco"
         },
         "contact_page": "",
         "product_access": [
           {
-            "label": "Docs",
-            "url": "https://docs.agentphone.ai"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://agentphone.ai/pricing"
+            "label": "Documentation",
+            "url": "https://www.formal.ai/docs"
           }
         ],
         "pages_crawled": [
-          "https://agentphone.ai/",
-          "https://agentphone.ai/about",
-          "https://agentphone.ai/help",
-          "https://agentphone.ai/team"
+          "https://www.formal.ai/",
+          "https://www.formal.ai/about/"
         ],
-        "enriched_at": "2026-12-09T20:14:47+00:00",
+        "enriched_at": "2026-12-10T22:11:32+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "PostHog",
-            "category": "analytics"
+            "name": "Astro",
+            "category": "framework"
           },
           {
             "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Stripe",
-            "category": "payments"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Wed, 09 Dec 2026 15:25:26 +0000",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Manav Modi",
-          "role": "co‑founder",
-          "org": "AgentPhone",
-          "evidence": "co‑founded by brothers Manav Modi and Meet Modi",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Meet Modi",
-          "role": "co‑founder",
-          "org": "AgentPhone",
-          "evidence": "co‑founded by brothers Manav Modi and Meet Modi",
-          "linkedin": "https://www.linkedin.com/in/manav2modi",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Manav Modi",
-          "rel": "founded",
-          "dst": "AgentPhone",
-          "evidence": "co‑founded by brothers Manav Modi and Meet Modi"
-        },
-        {
-          "src": "Meet Modi",
-          "rel": "cofounded",
-          "dst": "AgentPhone",
-          "evidence": "co‑founded by brothers Manav Modi and Meet Modi"
-        },
-        {
-          "src": "Robinhood Ventures",
-          "rel": "invested_in",
-          "dst": "AgentPhone",
-          "evidence": "Investors in the startup include Robinhood Ventures"
-        }
-      ]
-    },
-    {
-      "company_name": "Hercules",
-      "core_product": "An AI‑native platform that lets businesses build and run custom CRM, ERP and supply‑chain applications without relying on third‑party services.",
-      "tech_stack": [
-        "custom hosting",
-        "custom identity and access management",
-        "custom payments",
-        "custom email delivery",
-        "custom file storage",
-        "AI model integration"
-      ],
-      "likely_bottleneck": "Scaling and performance of its custom‑built multi‑service infrastructure as usage grows",
-      "value_prop_pitch": "You can offload your UI layer to a Next.js front‑end backed by a vector‑semantic search layer that caches and serves frequently accessed data instantly, dramatically reducing load on your custom backend. This lets your team focus on core AI and business logic while we handle scalability and low‑latency queries.",
-      "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$41M",
-      "hq": "San Francisco",
-      "website": "https://hercules.app",
-      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "discovered_at": "2026-12-09T20:13:45+00:00",
-      "source": "rss",
-      "score": 92,
-      "gaps": [
-        "people profiles",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://hercules.app",
-        "emails": [
-          {
-            "value": "hello@hercules.app",
-            "kind": "general",
-            "source_url": "https://hercules.app/"
-          },
-          {
-            "value": "support@hercules.app",
-            "kind": "support",
-            "source_url": "https://hercules.app/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "twitter": "https://x.com/usehercules",
-          "linkedin": "https://www.linkedin.com/company/37897552",
-          "github": "https://github.com/withzeusai"
-        },
-        "contact_page": "https://hercules.app/contact",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://hercules.app/pricing"
-          },
-          {
-            "label": "Docs",
-            "url": "https://hercules.app/docs/welcome"
-          }
-        ],
-        "pages_crawled": [
-          "https://hercules.app/",
-          "https://hercules.app/about",
-          "https://hercules.app/contact",
-          "https://hercules.app/team"
-        ],
-        "enriched_at": "2026-12-09T20:14:57+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Wed, 09 Dec 2026 17:00:00 +0000",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Brendan Falk",
-          "role": "Co‑founder & CEO",
-          "org": "Hercules",
-          "evidence": "Founded in 2025 by Falk and Grant Gurvis",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Grant Gurvis",
-          "role": "Co‑founder & Engineering",
-          "org": "Hercules",
-          "evidence": "Founded in 2025 by Falk and Grant Gurvis",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Quentin Clark",
-          "role": "Board member",
-          "org": "Hercules",
-          "evidence": "Quentin Clark, former chief technology officer at SAP and Dropbox, is joining Hercules’ board",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Brendan Falk",
-          "rel": "founded",
-          "dst": "Hercules",
-          "evidence": "Founded in 2025 by Falk and Grant Gurvis"
-        },
-        {
-          "src": "Grant Gurvis",
-          "rel": "cofounded",
-          "dst": "Hercules",
-          "evidence": "Founded in 2025 by Falk and Grant Gurvis"
-        },
-        {
-          "src": "General Catalyst",
-          "rel": "invested_in",
-          "dst": "Hercules",
-          "evidence": "Series A round led by General Catalyst"
-        },
-        {
-          "src": "Andreessen Horowitz",
-          "rel": "invested_in",
-          "dst": "Hercules",
-          "evidence": "participation from Andreessen Horowitz"
-        },
-        {
-          "src": "Quentin Clark",
-          "rel": "backed_by",
-          "dst": "Hercules",
-          "evidence": "Quentin Clark, former chief technology officer at SAP and Dropbox, is joining Hercules’ board"
-        },
-        {
-          "src": "Quentin Clark",
-          "rel": "previously_at",
-          "dst": "SAP",
-          "evidence": "Quentin Clark, former chief technology officer at SAP and Dropbox"
-        },
-        {
-          "src": "Quentin Clark",
-          "rel": "previously_at",
-          "dst": "Dropbox",
-          "evidence": "Quentin Clark, former chief technology officer at SAP and Dropbox"
-        }
-      ]
-    },
-    {
-      "company_name": "Computable",
-      "core_product": "Backchannel is a matching engine that connects GPU compute buyers and sellers in real time based on specifications, terms and price.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the real‑time matching engine and ingesting private deal data across many sources.",
-      "value_prop_pitch": "You could accelerate your matching layer by rebuilding the UI with Next.js, giving you fast, server‑rendered pages and API routes for low‑latency data fetching. Then add a vector‑based semantic search index so you can instantly surface relevant GPU offers from unstructured market chatter.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.getcomputable.com",
-      "source_url": "https://www.ycombinator.com/launches/ZNg-backchannel-by-computable-the-matching-engine-for-compute",
-      "discovered_at": "2026-12-09T20:13:45+00:00",
-      "source": "yc",
-      "score": 58,
-      "gaps": [
-        "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.getcomputable.com",
-        "emails": [
-          {
-            "value": "team@getcomputable.com",
-            "kind": "general",
-            "source_url": "https://www.getcomputable.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "twitter": "https://x.com/getcomputable",
-          "linkedin": "https://www.linkedin.com/company/getcomputable"
-        },
-        "contact_page": "https://www.getcomputable.com/contact",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.getcomputable.com/pricing"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.getcomputable.com/",
-          "https://www.getcomputable.com/about",
-          "https://www.getcomputable.com/contact",
-          "https://www.getcomputable.com/team"
-        ],
-        "enriched_at": "2026-12-09T20:15:06+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/ZNg-backchannel-by-computable-the-matching-engine-for-compute",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Ray Song",
-          "role": "Founder",
-          "org": "Computable",
-          "evidence": "**Ray Song**",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Ray Song",
-          "rel": "founded",
-          "dst": "Computable",
-          "evidence": "**Ray Song**"
-        }
-      ]
-    },
-    {
-      "company_name": "Artie",
-      "core_product": "Artie Catalog is a free hosted data catalog that connects to your warehouses and provides column‑level lineage, usage metrics and searchable metadata for tables and agents.",
-      "tech_stack": [
-        "Snowflake",
-        "BigQuery",
-        "Databricks",
-        "Redshift",
-        "Postgres",
-        "MySQL",
-        "MariaDB",
-        "Oracle",
-        "MongoDB",
-        "DocumentDB",
-        "CockroachDB",
-        "PlanetScale",
-        "Supabase",
-        "Amazon Keyspaces",
-        "ClickHouse",
-        "MotherDuck"
-      ],
-      "likely_bottleneck": "efficiently indexing and serving semantic search over rapidly growing metadata across many data sources",
-      "value_prop_pitch": "You could offload the heavy lifting of building a fast, scalable search UI by using Next.js for the front‑end and a vector‑based semantic search layer to index table metadata, dramatically cutting latency. This lets you focus on the catalog logic while we handle the search performance and scaling challenges.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "San Francisco, US",
-      "website": "https://www.artie.com",
-      "source_url": "https://www.ycombinator.com/launches/ZNm-artie-catalog-a-free-data-catalog-for-your-team-and-your-agents",
-      "discovered_at": "2026-12-09T20:13:45+00:00",
-      "source": "yc",
-      "score": 45,
-      "gaps": [
-        "funding amount",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.artie.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/artie-technologies",
-          "twitter": "https://x.com/artie_labs",
-          "github": "https://github.com/artie-labs"
-        },
-        "contact_page": "https://www.artie.com/contact",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.artie.com/pricing"
-          },
-          {
-            "label": "Docs",
-            "url": "https://www.artie.com/docs/quickstart"
-          },
-          {
-            "label": "Try free with",
-            "url": "https://aws.amazon.com/marketplace/pp/prodview-jcy7kzvp66ru6?trk=41156f33-2a52-4124-8993-f9cde0e7aaab&sc_channel=el&source=artie"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.artie.com/",
-          "https://www.artie.com/contact",
-          "https://www.artie.com/about"
-        ],
-        "enriched_at": "2026-12-09T20:15:13+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/ZNm-artie-catalog-a-free-data-catalog-for-your-team-and-your-agents",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Jacqueline Cheong",
-          "role": "author",
-          "org": "Artie",
-          "evidence": "Jacqueline Cheong",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "TypeSafe AI",
-      "core_product": "Jev, a fast, cheap AI model designed as a software primitive for semantic judgment and intelligent decisions in applications",
-      "tech_stack": [
-        "Python",
-        "PyTorch",
-        "GPU",
-        "RLCD"
-      ],
-      "likely_bottleneck": "scaling low‑latency inference for high‑throughput parallel requests",
-      "value_prop_pitch": "You could wrap Jev’s API in a Next.js edge function to cache and batch calls, dramatically cutting latency for end‑users. Then add a vector‑based semantic search layer so the model only processes the most relevant context, slashing compute costs.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$40 million",
-      "hq": "San Francisco",
-      "website": "https://typesafe.ai",
-      "source_url": "https://techstartups.com/2026/09/16/typesafe-ai-an-ai-startup-founded-by-chatgpt-co-inventor-emerges-from-stealth-with-40m-to-build-ai-thats-100x-faster-and-cheaper/",
-      "discovered_at": "2026-12-09T20:13:45+00:00",
-      "source": "web",
-      "score": 88,
-      "gaps": [
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://typesafe.ai",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/typesafe-ai",
-          "twitter": "https://x.com/typesafeai"
-        },
-        "contact_page": "https://typesafe.ai/contact",
-        "product_access": [
-          {
-            "label": "Docs",
-            "url": "https://docs.typesafe.ai/"
-          }
-        ],
-        "pages_crawled": [
-          "https://typesafe.ai/",
-          "https://typesafe.ai/about",
-          "https://typesafe.ai/contact",
-          "https://typesafe.ai/team"
-        ],
-        "enriched_at": "2026-12-09T20:15:17+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "PostHog",
             "category": "analytics"
           },
           {
@@ -594,69 +180,69 @@
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://techstartups.com/2026/09/16/typesafe-ai-an-ai-startup-founded-by-chatgpt-co-inventor-emerges-from-stealth-with-40m-to-build-ai-thats-100x-faster-and-cheaper/",
+          "source": "rss",
+          "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "posted_at": "Tue, 08 Dec 2026 16:41:00 +0000",
+          "seen_at": "2026-12-10T22:11:22+00:00"
         },
         {
           "type": "hiring",
           "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/typesafe-ai",
+          "url": "https://jobs.ashbyhq.com/formal",
           "roles": [
-            "Model Capabilities Engineer",
-            "Platform & Infra Engineer",
-            "Developer Advocate",
-            "Generalist",
-            "GTM Generalist",
-            "Recruiter",
-            "Enterprise Product Designer",
-            "Safety Jevroni (Contract, 6 weeks)",
-            "Founding Product Manager",
-            "Software Engineer Generalist",
-            "Data Demons",
-            "Console Engineer (Full-Stack)"
+            "Software Engineer | Security",
+            "Solutions Engineer",
+            "Founding Designer",
+            "Software Engineer | Fullstack",
+            "Channel Account Specialist",
+            "Software Engineer | Systems and L7 Protocols",
+            "Account Executive",
+            "Product Marketing Manager",
+            "Software Engineer | Infrastructure",
+            "Field Marketing Manager",
+            "Software Engineer | Developer Relations"
           ],
           "role_kinds": [
             "eng",
+            "customer",
+            "founding",
             "other",
-            "design",
-            "founding"
+            "sales"
           ],
-          "posted_at": "2026-11-26T03:07:14.717+00:00",
-          "seen_at": "2026-12-09T20:15:18+00:00"
+          "posted_at": "2026-11-23T22:02:53.037+00:00",
+          "seen_at": "2026-12-10T22:11:35+00:00"
         }
       ],
       "people": [
         {
-          "name": "Erik Gafni",
-          "role": "Co‑founder",
-          "org": "TypeSafe AI",
-          "evidence": "founded in 2024 by Diogo Almeida ... alongside Erik Gafni and Sasha Sheng",
-          "linkedin": "https://www.linkedin.com/in/erik-spock-gafni-906b0125",
-          "twitter": "https://x.com/EGafni",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://typesafe.ai/team"
-        },
-        {
-          "name": "Sasha Sheng",
-          "role": "Co‑founder",
-          "org": "TypeSafe AI",
-          "evidence": "founded in 2024 by Diogo Almeida ... alongside Erik Gafni and Sasha Sheng",
-          "linkedin": "https://www.linkedin.com/in/sashasheng",
+          "name": "Mokhtar Bacha",
+          "role": "Founder & CEO",
+          "org": "Formal",
+          "evidence": "Now the 26‑year‑old Bacha is leading his own company, Formal, a cybersecurity startup founded in 2023",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://typesafe.ai/team"
+          "link_source": ""
         },
         {
-          "name": "James Hardiman",
-          "role": "General Partner at DCVC",
-          "org": "DCVC",
-          "evidence": "\"TypeSafe is approaching one of the biggest remaining challenges...\" said James Hardiman, General Partner at DCVC",
+          "name": "Zane Lackey",
+          "role": "General Partner",
+          "org": "Andreessen Horowitz",
+          "evidence": "Series A led by Andreessen Horowitz’s Zane Lackey",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Philip Clark",
+          "role": "Partner",
+          "org": "Thrive Capital",
+          "evidence": "Thrive partner Philip Clark noticed him signing big Silicon Valley names and realized that maybe Thrive should take a closer look at the startup and invest",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -666,86 +252,91 @@
       ],
       "edges": [
         {
-          "src": "Diogo Almeida",
+          "src": "Mokhtar Bacha",
           "rel": "founded",
-          "dst": "TypeSafe AI",
-          "evidence": "founded in 2024 by Diogo Almeida ..."
+          "dst": "Formal",
+          "evidence": "Now the 26‑year‑old Bacha is leading his own company, Formal, a cybersecurity startup founded in 2023"
         },
         {
-          "src": "Erik Gafni",
-          "rel": "cofounded",
-          "dst": "TypeSafe AI",
-          "evidence": "alongside Erik Gafni and Sasha Sheng"
-        },
-        {
-          "src": "Sasha Sheng",
-          "rel": "cofounded",
-          "dst": "TypeSafe AI",
-          "evidence": "alongside Erik Gafni and Sasha Sheng"
-        },
-        {
-          "src": "Diogo Almeida",
-          "rel": "previously_at",
-          "dst": "OpenAI",
-          "evidence": "Diogo Almeida, a former OpenAI researcher who worked on reinforcement learning from human feedback"
-        },
-        {
-          "src": "DCVC",
+          "src": "Zane Lackey",
           "rel": "invested_in",
-          "dst": "TypeSafe AI",
-          "evidence": "DCVC led the seed round"
+          "dst": "Formal",
+          "evidence": "Series A led by Andreessen Horowitz’s Zane Lackey"
         },
         {
-          "src": "James Hardiman",
-          "rel": "backed_by",
-          "dst": "TypeSafe AI",
-          "evidence": "\"TypeSafe is approaching one of the biggest remaining challenges...\" said James Hardiman, General Partner at DCVC"
+          "src": "Thrive Capital",
+          "rel": "invested_in",
+          "dst": "Formal",
+          "evidence": "Thrive Capital, Y Combinator, and Definition Capital also participated in Formal’s round"
+        },
+        {
+          "src": "Definition Capital",
+          "rel": "invested_in",
+          "dst": "Formal",
+          "evidence": "Thrive Capital, Y Combinator, and Definition Capital also participated in Formal’s round"
+        },
+        {
+          "src": "Y Combinator",
+          "rel": "invested_in",
+          "dst": "Formal",
+          "evidence": "Thrive Capital, Y Combinator, and Definition Capital also participated in Formal’s round"
         }
       ]
     },
     {
-      "company_name": "Machina",
-      "core_product": "We're building simulations and AI models for real-world engineering. Team from Mercor, SpaceX, Tesla, and Harvard, backed by $10M+ from investors at Physical Intelligence, Google DeepMind, OpenAI, and Anthropic.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "company_name": "Cedana",
+      "core_product": "CedanaRL is an RL post‑training platform that wraps existing simulators to enable instant, bit‑exact forking of physics, renderer, GPU memory and RNG state for faster reinforcement learning at scale.",
+      "tech_stack": [
+        "Python",
+        "CUDA",
+        "GPU virtualization",
+        "RL frameworks"
+      ],
+      "likely_bottleneck": "high latency and resource overhead when retrieving and forking exact simulation states at scale",
+      "value_prop_pitch": "We can build a Next.js dashboard that indexes simulation checkpoints with vector semantic search, letting you instantly retrieve the exact state you need without replaying the whole rollout. This eliminates the costly fork latency and lets your RL pipeline scale to thousands of parallel branches.",
       "is_relevant": true,
-      "funding_stage": "",
+      "funding_stage": "YC",
       "funding_amount": "",
       "hq": "",
-      "website": "https://www.machina.how",
-      "source_url": "https://news.ycombinator.com/item?id=50828100",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 29,
+      "website": "https://cedana.com",
+      "source_url": "https://www.ycombinator.com/launches/ZZt-cedanarl-260x-faster-physical-simulation-for-rl",
+      "discovered_at": "2026-12-10T22:10:17+00:00",
+      "source": "yc",
+      "score": 57,
       "gaps": [
-        "funding stage",
         "location",
         "funding amount",
-        "tech stack",
-        "founder",
         "people profiles",
         "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.machina.how",
-        "emails": [],
+        "website": "https://cedana.com",
+        "emails": [
+          {
+            "value": "contact@cedana.ai",
+            "kind": "general",
+            "source_url": "https://cedana.com/"
+          }
+        ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/machina_how",
-          "linkedin": "https://www.linkedin.com/company/machinacorp"
+          "linkedin": "https://www.linkedin.com/company/cedanacorp",
+          "twitter": "https://x.com/cedanacorp",
+          "github": "https://github.com/cedana"
         },
-        "contact_page": "https://www.machina.how/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.machina.how/",
-          "https://www.machina.how/about",
-          "https://www.machina.how/contact",
-          "https://www.machina.how/team"
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Docs",
+            "url": "https://docs.cedana.ai"
+          }
         ],
-        "enriched_at": "2026-12-09T20:15:21+00:00",
+        "pages_crawled": [
+          "https://cedana.com/",
+          "https://cedana.com/about/"
+        ],
+        "enriched_at": "2026-12-10T22:11:38+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -755,8 +346,12 @@
             "category": "framework"
           },
           {
-            "name": "PostHog",
+            "name": "Google Analytics",
             "category": "analytics"
+          },
+          {
+            "name": "Vercel",
+            "category": "hosting"
           },
           {
             "name": "React",
@@ -766,37 +361,52 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50828100",
-          "roles": [
-            "Software Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-09T20:08:11Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/ZZt-cedanarl-260x-faster-physical-simulation-for-rl",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-10T22:11:22+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Niranjan Ravichandra",
+          "role": "Founder",
+          "org": "Cedana",
+          "evidence": "**Niranjan Ravichandra**",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Niranjan Ravichandra",
+          "rel": "founded",
+          "dst": "Cedana",
+          "evidence": "**Niranjan Ravichandra**"
+        }
+      ]
     },
     {
-      "company_name": "NetBird",
-      "core_product": "NetBird replaces old VPNS: devices find each other, punch through NATs and talk directly over WireGuard, while we handle identity and access policies. It's open source (~31k GitHub stars), self-hostable, and used by thousands of companies. ",
+      "company_name": "Tutki",
+      "core_product": "A collaborative LaTeX editor that lets multiple users edit and compile papers in real time with AI agents like Claude, Codex, and Cursor.",
       "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "likely_bottleneck": "Scaling real‑time PDF compilation for many concurrent users while keeping latency low.",
+      "value_prop_pitch": "I can integrate Next.js edge functions to cache compilation results and serve them instantly to collaborators. Then I’ll add a vector‑semantic search layer so your AI agents can retrieve relevant LaTeX snippets instantly, cutting compile latency dramatically.",
       "is_relevant": true,
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://netbird.io",
-      "source_url": "https://news.ycombinator.com/item?id=50827860",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 21,
+      "website": "https://tutki.app",
+      "source_url": "https://tutki.app/",
+      "discovered_at": "2026-12-10T22:10:17+00:00",
+      "source": "hn",
+      "score": 27,
       "gaps": [
         "funding stage",
         "location",
@@ -805,38 +415,33 @@
         "founder",
         "people profiles",
         "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://netbird.io",
-        "emails": [],
+        "website": "https://tutki.app",
+        "emails": [
+          {
+            "value": "support@tutki.app",
+            "kind": "support",
+            "source_url": "https://tutki.app/"
+          }
+        ],
         "phones": [],
         "socials": {},
         "contact_page": "",
         "product_access": [
           {
-            "label": "Docs",
-            "url": "https://docs.netbird.io/"
-          },
-          {
             "label": "Pricing",
-            "url": "https://netbird.io/pricing"
-          },
-          {
-            "label": "Get Started",
-            "url": "https://app.netbird.io/"
-          },
-          {
-            "label": "Demo for Enterprise",
-            "url": "https://netbird.io/demo?form=enterprise"
+            "url": "https://tutki.app/pricing"
           }
         ],
         "pages_crawled": [
-          "https://netbird.io/",
-          "https://netbird.io/about"
+          "https://tutki.app/",
+          "https://tutki.app/sign-in",
+          "https://tutki.app/sign-in",
+          "https://tutki.app/sign-in"
         ],
-        "enriched_at": "2026-12-09T20:15:23+00:00",
+        "enriched_at": "2026-12-10T22:11:43+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -853,310 +458,21 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50827860",
-          "roles": [
-            "Senior",
-            "Technical Support Engineer",
-            "Technical Product Owner"
-          ],
-          "role_kinds": [
-            "other",
-            "customer",
-            "product"
-          ],
-          "posted_at": "2026-12-09T19:53:38Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "type": "launch",
+          "source": "hn",
+          "url": "https://tutki.app/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-09T22:55:57Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Vasona / HiringCafe",
-      "core_product": "Vasona.co is a Stanford AI Lab spinout. Our mission is to help every person on earth achieve upward economic mobility. We are building a large-scale, real-time map of the entire labor market, spanning 100s of millions of people and 10s of m",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://hiringcafe.com",
-      "source_url": "https://news.ycombinator.com/item?id=50821599",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 25,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://hiringcafe.com",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://hiringcafe.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://hiringcafe.com/contact"
-        ],
-        "enriched_at": "2026-12-09T20:15:28+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50821599",
-          "roles": [
-            "San Francisco Bay Area"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-12-09T12:06:11Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Defense Technology Institute",
-      "core_product": "We are a small team building counter-drone systems for the conditions where others fail: bad weather, darkness and cluttered environments. We started at ETH Zurich, are backed by the Defense Technology Institute (DTI), and plan to found a c",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.defense-technology.com",
-      "source_url": "https://news.ycombinator.com/item?id=50820279",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 29,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email"
-      ],
-      "contact": {
-        "website": "https://www.defense-technology.com",
-        "emails": [],
-        "phones": [
-          {
-            "value": "+18003471200",
-            "kind": "main",
-            "source_url": "https://www.defense-technology.com/"
-          }
-        ],
-        "socials": {},
-        "contact_page": "https://www.defense-technology.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.defense-technology.com/",
-          "https://www.defense-technology.com/about",
-          "https://www.defense-technology.com/team",
-          "https://www.defense-technology.com/contact"
-        ],
-        "enriched_at": "2026-12-09T20:15:33+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "WordPress",
-            "category": "cms"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50820279",
-          "roles": [
-            "Perception Engineer",
-            "Counter-Drone Systems"
-          ],
-          "role_kinds": [
-            "eng",
-            "other"
-          ],
-          "posted_at": "2026-12-09T09:01:12Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "TalentGro Global",
-      "core_product": "HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Zirakpur, IN",
-      "website": "https://talentg.io",
-      "source_url": "https://news.ycombinator.com/item?id=50818380",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 59,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors"
-      ],
-      "contact": {
-        "website": "https://talentg.io",
-        "emails": [
-          {
-            "value": "contact@talentgroglobal.com",
-            "kind": "general",
-            "source_url": "https://talentg.io/"
-          },
-          {
-            "value": "support@talentgroglobal.com",
-            "kind": "support",
-            "source_url": "https://talentg.io/contact-us"
-          },
-          {
-            "value": "it@talentgroglobal.com",
-            "kind": "person",
-            "source_url": "https://talentg.io/contact-us"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+919888877722",
-            "kind": "main",
-            "source_url": "https://talentg.io/"
-          },
-          {
-            "value": "+919815370979",
-            "kind": "main",
-            "source_url": "https://talentg.io/"
-          }
-        ],
-        "socials": {
-          "twitter": "https://x.com/talentgroglobal",
-          "linkedin": "https://www.linkedin.com/company/talentgroglobal"
-        },
-        "contact_page": "https://talentg.io/contact-us",
-        "product_access": [
-          {
-            "label": "Try it",
-            "url": "https://talentg.io/college-finder"
-          }
-        ],
-        "pages_crawled": [
-          "https://talentg.io/",
-          "https://talentg.io/contact-us",
-          "https://talentg.io/about-us"
-        ],
-        "enriched_at": "2026-12-09T20:15:39+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50818380",
-          "roles": [
-            "Senior Full Stack Developer (AI-first)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-09T04:24:25Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Sanjay Aggarwal",
-          "role": "Co-Founder",
-          "org": "TalentGro Global",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://talentg.io/"
-        },
-        {
-          "name": "Indu Aggarwal",
-          "role": "Founder & CEO",
-          "org": "TalentGro Global",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://talentg.io/"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "iodyne",
-      "core_product": "iodyne builds rugged edge storage and data-processing systems for creative, government and field professionals. Our gear has captured footage for the NFL, NBA, NHL and MLB, films like F1, and YouTube channels like Slo Mo Guys and Brave Wild",
+      "company_name": "Multifactor",
+      "core_product": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1165,8 +481,8 @@
       "funding_amount": "",
       "hq": "",
       "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50817850",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
+      "source_url": "https://news.ycombinator.com/item?id=50844602",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
       "source": "hiring",
       "score": 15,
       "gaps": [
@@ -1189,7 +505,7 @@
         "contact_page": "",
         "product_access": [],
         "pages_crawled": [],
-        "enriched_at": "2026-12-09T20:15:49+00:00",
+        "enriched_at": "2026-12-10T22:11:45+00:00",
         "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
@@ -1199,28 +515,23 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50817850",
+          "url": "https://news.ycombinator.com/item?id=50844602",
           "roles": [
-            "4 roles - Cloud",
-            "Frontend",
-            "Apps",
-            "Device Firmware",
-            "Flash Firmware (US only)"
+            "San Francisco"
           ],
           "role_kinds": [
-            "other",
-            "eng"
+            "other"
           ],
-          "posted_at": "2026-12-09T02:58:04Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "posted_at": "2026-12-10T21:15:19Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "TransCore",
-      "core_product": "Our Smart Mobility team is developing a cloud-native platform that connects tolling, parking, and transit through mobile applications.",
+      "company_name": "Taskdesk",
+      "core_product": "Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1228,11 +539,11 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://transcore.com",
-      "source_url": "https://news.ycombinator.com/item?id=50813488",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
+      "website": "https://taskdesk.dev",
+      "source_url": "https://news.ycombinator.com/item?id=50841946",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
       "source": "hiring",
-      "score": 41,
+      "score": 35,
       "gaps": [
         "funding stage",
         "location",
@@ -1240,65 +551,414 @@
         "tech stack",
         "founder",
         "people profiles",
-        "investors"
+        "investors",
+        "phone"
       ],
       "contact": {
-        "website": "https://transcore.com",
+        "website": "https://taskdesk.dev",
         "emails": [
           {
-            "value": "marketing.communications@transcore.com",
-            "kind": "person",
-            "source_url": "https://transcore.com/contact"
-          },
-          {
-            "value": "rfidtechsupport@transcore.com",
-            "kind": "person",
-            "source_url": "https://transcore.com/contact"
+            "value": "jobs@taskdesk.dev",
+            "kind": "other",
+            "source_url": "https://news.ycombinator.com/item?id=50841946"
           }
         ],
-        "phones": [
-          {
-            "value": "+971505589286",
-            "kind": "main",
-            "source_url": "https://transcore.com/contact"
-          },
-          {
-            "value": "+18888170110",
-            "kind": "main",
-            "source_url": "https://transcore.com/contact"
-          },
-          {
-            "value": "+15058568007",
-            "kind": "main",
-            "source_url": "https://transcore.com/contact"
-          }
-        ],
+        "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/transcorelp"
+          "twitter": "https://x.com/taskdeskapp",
+          "linkedin": "https://www.linkedin.com/company/taskdeskapp",
+          "github": "https://github.com/taskdeskdev"
         },
-        "contact_page": "https://transcore.com/contact",
+        "contact_page": "https://taskdesk.dev/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://transcore.com/",
-          "https://transcore.com/about",
-          "https://transcore.com/contact"
+          "https://taskdesk.dev/",
+          "https://taskdesk.dev/about",
+          "https://taskdesk.dev/team",
+          "https://taskdesk.dev/contact"
         ],
-        "enriched_at": "2026-12-09T20:15:52+00:00",
+        "enriched_at": "2026-12-10T22:11:47+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50841946",
+          "roles": [
+            "Software Engineer",
+            "Student Software Engineer (part-time)",
+            "Open Source Developer Advocate (part-time)"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-10T18:20:19Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Stealth AI agents startup",
+      "core_product": "We're building a team of AI agents for creators and companies: diagnosing a profile and its niche, predicting which scripts will perform before they're posted, creating and editing content (image, carousel, video, digital twin) through conv",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50840520",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-10T22:11:51+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50840520",
+          "roles": [
+            "Technical Co-Founder"
+          ],
+          "role_kinds": [
+            "founding"
+          ],
+          "posted_at": "2026-12-10T16:38:47Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Pango.ai",
+      "core_product": "AI agents are about to rewrite how companies run. We're doing it for e-commerce, with a small team of people who want these to be the best working years of their lives. We have a five-year plan to build the operating system e-commerce runs ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50836431",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
+      "source": "hiring",
+      "score": 27,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [
+          {
+            "value": "steve@pango.ai",
+            "kind": "person",
+            "source_url": "https://news.ycombinator.com/item?id=50836431"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-10T22:11:54+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50836431",
+          "roles": [
+            "Founding Engineer (Full-stack)"
+          ],
+          "role_kinds": [
+            "founding"
+          ],
+          "posted_at": "2026-12-10T10:57:18Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "FutureSearch",
+      "core_product": "Note: I advertised other (non-technical) roles in last month's \"Who is hiring?\" thread. I'm posting this month for Research Scientists, other roles are also at the link below.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://futuresearch.ai",
+      "source_url": "https://news.ycombinator.com/item?id=50734886",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
+      "source": "hiring",
+      "score": 34,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://futuresearch.ai",
+        "emails": [
+          {
+            "value": "hello@futuresearch.ai",
+            "kind": "general",
+            "source_url": "https://futuresearch.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/FUTURESEARCHAI",
+          "linkedin": "https://www.linkedin.com/company/futuresearch",
+          "github": "https://github.com/futuresearch"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://futuresearch.ai/pricing/"
+          },
+          {
+            "label": "Docs",
+            "url": "https://futuresearch.ai/docs/"
+          },
+          {
+            "label": "Try it for free",
+            "url": "https://futuresearch.ai/app/"
+          }
+        ],
+        "pages_crawled": [
+          "https://futuresearch.ai/",
+          "https://futuresearch.ai/company/"
+        ],
+        "enriched_at": "2026-12-10T22:11:57+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "WordPress",
-            "category": "cms"
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50734886",
+          "roles": [
+            "Research Scientist"
+          ],
+          "role_kinds": [
+            "customer"
+          ],
+          "posted_at": "2026-12-02T19:51:11Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Rangeview",
+      "core_product": "We're a ~40-person startup building a modern metal casting foundry in Los Angeles. I'm the founding engineer and have built out our digital infrastructure to date. I'm looking for someone to help me take it to the next level.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50734621",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-10T22:11:59+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50734621",
+          "roles": [
+            "IT Infrastructure",
+            "Systems Engineer (L2–L3)"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-02T19:34:37Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Rho",
+      "core_product": "Rho is the modern banking platform built for startups: open accounts, issue cards, manage expenses, pay bills, and close the books in one connected platform with real human support.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.rho.co",
+      "source_url": "https://news.ycombinator.com/item?id=50734347",
+      "discovered_at": "2026-12-10T22:11:22+00:00",
+      "source": "hiring",
+      "score": 61,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "investors"
+      ],
+      "contact": {
+        "website": "https://www.rho.co",
+        "emails": [
+          {
+            "value": "clientservice@rho.co",
+            "kind": "person",
+            "source_url": "https://www.rho.co/"
+          }
+        ],
+        "phones": [
+          {
+            "value": "+18557438746",
+            "kind": "main",
+            "source_url": "https://www.rho.co/"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/rhobusiness",
+          "twitter": "https://x.com/rhobusiness"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.rho.co/pricing"
+          },
+          {
+            "label": "Try Rho Today",
+            "url": "https://www.rho.co/contact-sales"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.rho.co/",
+          "https://www.rho.co/about"
+        ],
+        "enriched_at": "2026-12-10T22:12:02+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
           },
           {
             "name": "HubSpot",
             "category": "marketing"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Vercel",
+            "category": "hosting"
+          },
+          {
+            "name": "React",
+            "category": "framework"
           }
         ]
       },
@@ -1306,145 +966,99 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50813488",
+          "url": "https://news.ycombinator.com/item?id=50734347",
           "roles": [
-            "Multiple Roles (SRE / Senior Engineer / Principal Engineer)"
+            "Software Engineer"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-08T19:44:39Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "posted_at": "2026-12-02T19:18:28Z",
+          "seen_at": "2026-12-10T22:11:22+00:00"
         }
       ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "DataSF",
-      "core_product": "DataSF is looking for a Data Engineer to help us build out the city's central Snowflake instance, which powers the majority of SF's analytics, open data, and data science efforts. This role is on the enablement team, which works directly wi",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50812696",
-      "discovered_at": "2026-12-09T20:14:43+00:00",
-      "source": "hiring",
-      "score": 15,
-      "gaps": [
-        "funding stage",
-        "website",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-09T20:15:56+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
+      "people": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50812696",
-          "roles": [
-            "Data Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-08T18:53:29Z",
-          "seen_at": "2026-12-09T20:14:43+00:00"
+          "name": "Alex Wheldon",
+          "role": "Co-Founder",
+          "org": "Rho",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/alexwheldon",
+          "twitter": "https://x.com/awheldon",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.rho.co/"
+        },
+        {
+          "name": "Everett Cook",
+          "role": "Co-founder & CEO",
+          "org": "Rho",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/everettcook",
+          "twitter": "https://x.com/everettcookny",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.rho.co/"
         }
       ],
-      "people": [],
       "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "AgentPhone",
-        "score": 92,
+        "company": "Sunflower",
+        "score": 60,
         "source": "rss"
       },
       {
-        "company": "Hercules",
-        "score": 92,
+        "company": "Formal",
+        "score": 80,
         "source": "rss"
       },
       {
-        "company": "Computable",
-        "score": 58,
+        "company": "Cedana",
+        "score": 57,
         "source": "yc"
       },
       {
-        "company": "Artie",
-        "score": 45,
-        "source": "yc"
+        "company": "Tutki",
+        "score": 27,
+        "source": "hn"
       },
       {
-        "company": "TypeSafe AI",
-        "score": 88,
-        "source": "web"
-      },
-      {
-        "company": "Machina",
-        "score": 29,
-        "source": "hiring"
-      },
-      {
-        "company": "NetBird",
-        "score": 21,
-        "source": "hiring"
-      },
-      {
-        "company": "Vasona / HiringCafe",
-        "score": 25,
-        "source": "hiring"
-      },
-      {
-        "company": "Defense Technology Institute",
-        "score": 29,
-        "source": "hiring"
-      },
-      {
-        "company": "TalentGro Global",
-        "score": 59,
-        "source": "hiring"
-      },
-      {
-        "company": "iodyne",
+        "company": "Multifactor",
         "score": 15,
         "source": "hiring"
       },
       {
-        "company": "TransCore",
-        "score": 41,
+        "company": "Taskdesk",
+        "score": 35,
         "source": "hiring"
       },
       {
-        "company": "DataSF",
+        "company": "Stealth AI agents startup",
         "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Pango.ai",
+        "score": 27,
+        "source": "hiring"
+      },
+      {
+        "company": "FutureSearch",
+        "score": 34,
+        "source": "hiring"
+      },
+      {
+        "company": "Rangeview",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "Rho",
+        "score": 61,
         "source": "hiring"
       }
     ],
