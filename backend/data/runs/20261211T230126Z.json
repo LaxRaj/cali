@@ -1,0 +1,644 @@
+{
+  "run_id": "20261211T230126Z",
+  "started_at": "2026-12-11T23:01:26+00:00",
+  "duration_s": 200.9,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 249,
+    "selected": 9,
+    "crawled": 8,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4
+  },
+  "tokens": 20514,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "rss": 46,
+    "hiring": 120,
+    "web": 30,
+    "edgar": 5,
+    "hn": 36
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre\u2011seed startup launches AI\u2011powered semantic search platform funding round July 2024",
+      "Series A round for developer tooling startup building vector search API announced last week",
+      "founder interview startup using RAG for enterprise knowledge bases seed funding November 2024",
+      "early\u2011stage company raises capital for Next.js\u2011based data\u2011heavy web app search engine",
+      "investor backs startup focused on retrieval\u2011augmented generation for SaaS products July 2024"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG startup",
+      "vector search API",
+      "developer tooling",
+      "AI knowledge base"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 29,
+        "accepted": 21,
+        "score_sum": 1692,
+        "yield": 0.724,
+        "avg_score": 80.6
+      },
+      "edgar": {
+        "crawled": 25,
+        "accepted": 7,
+        "score_sum": 470,
+        "yield": 0.28,
+        "avg_score": 67.1
+      },
+      "yc": {
+        "crawled": 14,
+        "accepted": 14,
+        "score_sum": 846,
+        "yield": 1.0,
+        "avg_score": 60.4
+      },
+      "hiring": {
+        "crawled": 76,
+        "accepted": 75,
+        "score_sum": 2341,
+        "yield": 0.987,
+        "avg_score": 31.2
+      },
+      "hn": {
+        "crawled": 5,
+        "accepted": 1,
+        "score_sum": 27,
+        "yield": 0.2,
+        "avg_score": 27.0
+      },
+      "web": {
+        "crawled": 15,
+        "accepted": 14,
+        "score_sum": 1160,
+        "yield": 0.933,
+        "avg_score": 82.9
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "rss": 3,
+      "web": 3,
+      "yc": 3
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 94,
+    "fallbacks": 0,
+    "avg_latency_ms": 60.5,
+    "jev_input_tokens": 44873,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-11T23:01:26+00:00",
+      "offset_s": 0.0,
+      "duration_s": 19.93,
+      "status": "ok",
+      "counts": {
+        "candidates": 249,
+        "src_hn": 36,
+        "src_rss": 46,
+        "src_yc": 12,
+        "src_web": 30,
+        "src_edgar": 5,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-11T23:01:46+00:00",
+      "offset_s": 19.93,
+      "duration_s": 5.42,
+      "status": "ok",
+      "counts": {
+        "in": 249,
+        "selected": 9,
+        "hiring_lane": 8,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'rss': 3, 'web': 3, 'yc': 3}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-11T23:01:51+00:00",
+      "offset_s": 25.36,
+      "duration_s": 14.84,
+      "status": "ok",
+      "counts": {
+        "requested": 9,
+        "crawled": 8
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-11T23:02:06+00:00",
+      "offset_s": 40.2,
+      "duration_s": 58.7,
+      "status": "ok",
+      "counts": {
+        "extracted": 5,
+        "relevant": 4,
+        "valid": 4
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-11T23:03:05+00:00",
+      "offset_s": 98.9,
+      "duration_s": 93.95,
+      "status": "ok",
+      "counts": {
+        "startups": 12,
+        "websites": 10,
+        "emails": 6,
+        "phones": 1
+      },
+      "notes": [
+        "structured data: 2 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "12 open roles (ashby)",
+        "no website found",
+        "20 open roles (ashby)",
+        "team llm: 4 people proposed, 4 grounded",
+        "team page: +4 people, +0 edges",
+        "no website found",
+        "team llm: 9 people proposed, 9 grounded"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-11T23:04:39+00:00",
+      "offset_s": 192.85,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 49
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-11T23:04:39+00:00",
+      "offset_s": 192.85,
+      "duration_s": 3.91,
+      "status": "ok",
+      "counts": {
+        "startups": 12,
+        "people": 23,
+        "edges": 32
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.5,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 46,
+      "seconds": 1.5,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 6.95,
+      "error": ""
+    },
+    "web": {
+      "candidates": 30,
+      "seconds": 8.8,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 5,
+      "seconds": 9.22,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 36,
+      "seconds": 19.24,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 15628,
+    "completion_tokens": 4886,
+    "total_tokens": 20514,
+    "calls": 9,
+    "by_purpose": {
+      "plan": {
+        "prompt_tokens": 340,
+        "completion_tokens": 151,
+        "total_tokens": 491,
+        "calls": 1
+      },
+      "extract": {
+        "prompt_tokens": 11396,
+        "completion_tokens": 3507,
+        "total_tokens": 14903,
+        "calls": 5
+      },
+      "team": {
+        "prompt_tokens": 3892,
+        "completion_tokens": 1228,
+        "total_tokens": 5120,
+        "calls": 3
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 15628,
+        "completion_tokens": 4886,
+        "total_tokens": 20514,
+        "calls": 9
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 15628,
+        "completion_tokens": 4886,
+        "total_tokens": 20514,
+        "calls": 9
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 249,
+    "crawled": 8,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4,
+    "sources": {
+      "rss": 3,
+      "web": 1
+    },
+    "people": 23,
+    "edges": 32,
+    "dropped_ungrounded": 0,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 10,
+    "with_website": 10,
+    "with_email": 6,
+    "with_phone": 1,
+    "people_linked": 7,
+    "avg_score": 49.8,
+    "qualified": 3,
+    "avg_qualified_score": 88.7,
+    "issues": {
+      "warn: empty tech_stack": 2,
+      "not a relevant startup page": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "ventureburn.com/vector-raises-10m-series-a",
+      "run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
+      "ycombinator.com/launches/ZRL-agentdesk-talk-directly-to-the-ai-agents-that-visit-your-website"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Prime Minute",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "source": "rss",
+      "people": 9,
+      "edges": 9,
+      "score": 93,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://prime-minute.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Edgecom",
+      "url": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+      "source": "rss",
+      "people": 1,
+      "edges": 5,
+      "score": 92,
+      "gaps": [
+        "tech stack"
+      ],
+      "website": "https://edgecom.ai",
+      "emails": 1,
+      "phones": 1
+    },
+    {
+      "company": "Ragie Corp.",
+      "url": "https://siliconangle.com/2024/08/12/ragie-launches-5-5m-funding-ease-rag-application-development/",
+      "source": "web",
+      "people": 0,
+      "edges": 4,
+      "score": 49,
+      "gaps": [
+        "website",
+        "founder",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Runlayer",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "source": "rss",
+      "people": 4,
+      "edges": 5,
+      "score": 81,
+      "gaps": [
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://www.runlayer.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Global Development Incubator",
+      "url": "https://www.linkedin.com/in/shahrukhwani/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 40,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://globaldevincubator.org",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Consumer social app",
+      "url": "https://news.ycombinator.com/item?id=50854406",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "SumerSports",
+      "url": "https://sumersports.com/careers/?jobId=65f3a402-7cba-40ac-aa47-d0e1a447fb1f",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 54,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://sumersports.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "ClickHouse",
+      "url": "https://clickhouse.com/blog/make-before-break-faster-scaling-mechanics-for-clickhouse-cloud",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 29,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://clickhouse.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Perry Street Software",
+      "url": "https://www.perrystreet.com/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 37,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.perrystreet.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Immersive Gamebox",
+      "url": "https://www.immersivegamebox.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 37,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www4.immersivegamebox.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Full Stack Engineer",
+      "url": "https://news.ycombinator.com/item?id=50729452",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 29,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.fullstack.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Trivium China",
+      "url": "https://news.ycombinator.com/item?id=50729251",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://triviumchina.com",
+      "emails": 2,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2169814/000216981426000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226056470/",
+      "source": "edgar",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "Prime Minute",
+        "score": 93,
+        "source": "rss"
+      },
+      {
+        "company": "Edgecom",
+        "score": 92,
+        "source": "rss"
+      },
+      {
+        "company": "Ragie Corp.",
+        "score": 49,
+        "source": "web"
+      },
+      {
+        "company": "Runlayer",
+        "score": 81,
+        "source": "rss"
+      },
+      {
+        "company": "Global Development Incubator",
+        "score": 40,
+        "source": "hiring"
+      },
+      {
+        "company": "Consumer social app",
+        "score": 15,
+        "source": "hiring"
+      },
+      {
+        "company": "SumerSports",
+        "score": 54,
+        "source": "hiring"
+      },
+      {
+        "company": "ClickHouse",
+        "score": 29,
+        "source": "hiring"
+      },
+      {
+        "company": "Perry Street Software",
+        "score": 37,
+        "source": "hiring"
+      },
+      {
+        "company": "Immersive Gamebox",
+        "score": 37,
+        "source": "hiring"
+      },
+      {
+        "company": "Full Stack Engineer",
+        "score": 29,
+        "source": "hiring"
+      },
+      {
+        "company": "Trivium China",
+        "score": 41,
+        "source": "hiring"
+      }
+    ],
+    "updated": []
+  }
+}
