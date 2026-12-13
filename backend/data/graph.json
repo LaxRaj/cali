@@ -628,7 +628,13 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 72
+      "score": 92
+    },
+    {
+      "id": "elman bio ltd",
+      "label": "Elman Bio Ltd",
+      "type": "org",
+      "degree": 6
     },
     {
       "id": "andreessen horowitz",
@@ -855,6 +861,14 @@
       "degree": 5,
       "website": "https://www.runlayer.com",
       "score": 76
+    },
+    {
+      "id": "perpetual automata",
+      "label": "Perpetual Automata",
+      "type": "startup",
+      "degree": 5,
+      "website": "https://perpetualautomata.com",
+      "score": 47
     },
     {
       "id": "guillaume miara",
@@ -1155,12 +1169,6 @@
     {
       "id": "amazon",
       "label": "Amazon",
-      "type": "org",
-      "degree": 4
-    },
-    {
-      "id": "elman bio ltd",
-      "label": "Elman Bio Ltd",
       "type": "org",
       "degree": 4
     },
@@ -1632,6 +1640,26 @@
       }
     },
     {
+      "id": "dr. moustafa khedr",
+      "label": "Dr. Moustafa Khedr",
+      "type": "person",
+      "degree": 3,
+      "role": "Co-founder",
+      "links": {
+        "linkedin": "https://linkedin.com/in/khedrm"
+      }
+    },
+    {
+      "id": "dr. francesco moramarco",
+      "label": "Dr. Francesco Moramarco",
+      "type": "person",
+      "degree": 3,
+      "role": "Co-founder",
+      "links": {
+        "linkedin": "https://linkedin.com/in/fm2g11"
+      }
+    },
+    {
       "id": "lightspeed venture partners",
       "label": "Lightspeed Venture Partners",
       "type": "org",
@@ -2086,7 +2114,15 @@
       "label": "Vector",
       "type": "startup",
       "degree": 2,
-      "website": "",
+      "website": "https://www.vector.com",
+      "score": 62
+    },
+    {
+      "id": "posthog",
+      "label": "PostHog",
+      "type": "startup",
+      "degree": 2,
+      "website": "https://posthog.com",
       "score": 48
     },
     {
@@ -2154,26 +2190,6 @@
       "degree": 2,
       "role": "Investor",
       "links": {}
-    },
-    {
-      "id": "dr. moustafa khedr",
-      "label": "Dr. Moustafa Khedr",
-      "type": "person",
-      "degree": 2,
-      "role": "Co-founder",
-      "links": {
-        "linkedin": "https://linkedin.com/in/khedrm"
-      }
-    },
-    {
-      "id": "dr. francesco moramarco",
-      "label": "Dr. Francesco Moramarco",
-      "type": "person",
-      "degree": 2,
-      "role": "Co-founder",
-      "links": {
-        "linkedin": "https://linkedin.com/in/fm2g11"
-      }
     },
     {
       "id": "robin choy",
@@ -9333,32 +9349,6 @@
       }
     },
     {
-      "id": "arvid lithander",
-      "label": "Arvid Lithander",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
-      "id": "bjorn bergstrom",
-      "label": "Bjorn Bergstrom",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/bergstrombjorn"
-      }
-    },
-    {
-      "id": "shannon cullum",
-      "label": "Shannon Cullum",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
       "id": "dr. li wu",
       "label": "Dr. Li Wu",
       "type": "person",
@@ -9397,6 +9387,93 @@
       "links": {
         "linkedin": "https://www.linkedin.com/in/thibaut-ceyrolle-40079a1"
       }
+    },
+    {
+      "id": "arvid lithander",
+      "label": "Arvid Lithander",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "bjorn bergstrom",
+      "label": "Bjorn Bergstrom",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/bergstrombjorn"
+      }
+    },
+    {
+      "id": "shannon cullum",
+      "label": "Shannon Cullum",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "james hawkins",
+      "label": "James Hawkins",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder, Co-CEO",
+      "links": {
+        "twitter": "https://x.com/james406",
+        "homepage": "https://posthog.com/community/profiles/27732"
+      }
+    },
+    {
+      "id": "tim glaser",
+      "label": "Tim Glaser",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/timgl"
+      }
+    },
+    {
+      "id": "jake henderson",
+      "label": "Jake Henderson",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "colton botta",
+      "label": "Colton Botta",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "daniel jones",
+      "label": "Daniel Jones",
+      "type": "person",
+      "degree": 1,
+      "role": "Founding Engineer",
+      "links": {}
+    },
+    {
+      "id": "max norris",
+      "label": "Max Norris",
+      "type": "person",
+      "degree": 1,
+      "role": "Founding Engineer",
+      "links": {}
+    },
+    {
+      "id": "max thomas",
+      "label": "Max Thomas",
+      "type": "person",
+      "degree": 1,
+      "role": "Founding Engineer",
+      "links": {}
     },
     {
       "id": "endgrate",
@@ -11565,6 +11642,18 @@
       "degree": 1
     },
     {
+      "id": "jmi equity",
+      "label": "JMI Equity",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "general catalyst’s customer value fund (cvf)",
+      "label": "General Catalyst’s Customer Value Fund (CVF)",
+      "type": "org",
+      "degree": 1
+    },
+    {
       "id": "beenext ventures",
       "label": "Beenext Ventures",
       "type": "org",
@@ -11577,12 +11666,6 @@
       "degree": 1
     },
     {
-      "id": "jmi equity",
-      "label": "JMI Equity",
-      "type": "org",
-      "degree": 1
-    },
-    {
       "id": "pelion venture partners",
       "label": "Pelion Venture Partners",
       "type": "org",
@@ -11591,12 +11674,6 @@
     {
       "id": "run ventures",
       "label": "Run Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "general catalyst’s customer value fund (cvf)",
-      "label": "General Catalyst’s Customer Value Fund (CVF)",
       "type": "org",
       "degree": 1
     },
@@ -11687,14 +11764,6 @@
       "degree": 0,
       "website": "https://www.mechanize.work",
       "score": 49
-    },
-    {
-      "id": "elman",
-      "label": "Elman",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://elman.ai",
-      "score": 51
     },
     {
       "id": "intuitivo",
@@ -13401,6 +13470,22 @@
       "score": 54
     },
     {
+      "id": "interviewsparrow",
+      "label": "InterviewSparrow",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://interviewsparrow.ai",
+      "score": 49
+    },
+    {
+      "id": "lyra",
+      "label": "Lyra",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://lyraspace.co",
+      "score": 21
+    },
+    {
       "id": "habi labs",
       "label": "Habi Labs",
       "type": "startup",
@@ -13417,44 +13502,12 @@
       "score": 25
     },
     {
-      "id": "posthog",
-      "label": "PostHog",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://posthog.com",
-      "score": 28
-    },
-    {
-      "id": "interviewsparrow",
-      "label": "InterviewSparrow",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://interviewsparrow.ai",
-      "score": 49
-    },
-    {
       "id": "applied physics laboratory university of washington",
       "label": "Applied Physics Laboratory University of Washington",
       "type": "startup",
       "degree": 0,
-      "website": "https://www.apl.washington.edu",
+      "website": "https://oa.apl.washington.edu",
       "score": 25
-    },
-    {
-      "id": "lyra",
-      "label": "Lyra",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://lyraspace.co",
-      "score": 33
-    },
-    {
-      "id": "perpetual automata",
-      "label": "Perpetual Automata",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://perpetualautomata.com",
-      "score": 27
     },
     {
       "id": "the smyth group",
@@ -13463,6 +13516,14 @@
       "degree": 0,
       "website": "https://hire.thesmythgroup.com",
       "score": 21
+    },
+    {
+      "id": "elman",
+      "label": "Elman",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://elman.ai",
+      "score": 66
     },
     {
       "id": "kevin hartz",
@@ -14175,22 +14236,6 @@
       "type": "person",
       "degree": 0,
       "role": "Executive Officer",
-      "links": {}
-    },
-    {
-      "id": "moustafa khedr",
-      "label": "Moustafa Khedr",
-      "type": "person",
-      "degree": 0,
-      "role": "",
-      "links": {}
-    },
-    {
-      "id": "francesco moramarco",
-      "label": "Francesco Moramarco",
-      "type": "person",
-      "degree": 0,
-      "role": "",
       "links": {}
     },
     {
@@ -16607,14 +16652,6 @@
       }
     },
     {
-      "id": "joshua perk",
-      "label": "Joshua Perk",
-      "type": "person",
-      "degree": 0,
-      "role": "co‑founder and CEO",
-      "links": {}
-    },
-    {
       "id": "matthew mazzuca",
       "label": "Matthew Mazzuca",
       "type": "person",
@@ -16631,6 +16668,30 @@
       "links": {
         "linkedin": "https://www.linkedin.com/in/shivangi-jain-205717153"
       }
+    },
+    {
+      "id": "joshua perk",
+      "label": "Joshua Perk",
+      "type": "person",
+      "degree": 0,
+      "role": "co‑founder and CEO",
+      "links": {}
+    },
+    {
+      "id": "moustafa khedr",
+      "label": "Moustafa Khedr",
+      "type": "person",
+      "degree": 0,
+      "role": "",
+      "links": {}
+    },
+    {
+      "id": "francesco moramarco",
+      "label": "Francesco Moramarco",
+      "type": "person",
+      "degree": 0,
+      "role": "",
+      "links": {}
     }
   ],
   "edges": [
@@ -34686,132 +34747,6 @@
       ]
     },
     {
-      "source": "beenext ventures",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "lotus",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "stefan lindeberg",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "alex bouaziz",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "thomas ekman",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "hedda båverud olsson",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "arvid lithander",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Arvid Lithander\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "bjorn bergstrom",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Bjorn Bergstrom\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "source": "shannon cullum",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Shannon Cullum\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-12",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-12T23:56:28+00:00"
-        }
-      ]
-    },
-    {
       "source": "dr. li wu",
       "target": "virtusan",
       "rel": "founded",
@@ -34868,34 +34803,6 @@
       ]
     },
     {
-      "source": "pelion venture partners",
-      "target": "vector",
-      "rel": "invested_in",
-      "evidence": "Series A financing led by Pelion Venture Partners",
-      "sources": [
-        {
-          "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-          "run_id": "20261213T210419Z",
-          "first_seen": "2026-12-13T21:07:14+00:00",
-          "last_seen": "2026-12-13T21:07:14+00:00"
-        }
-      ]
-    },
-    {
-      "source": "run ventures",
-      "target": "vector",
-      "rel": "invested_in",
-      "evidence": "participation from Run Ventures",
-      "sources": [
-        {
-          "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-          "run_id": "20261213T210419Z",
-          "first_seen": "2026-12-13T21:07:14+00:00",
-          "last_seen": "2026-12-13T21:07:14+00:00"
-        }
-      ]
-    },
-    {
       "source": "michael mitterlehner",
       "target": "aries global",
       "rel": "founded",
@@ -34934,6 +34841,286 @@
           "run_id": "20261213T210419Z",
           "first_seen": "2026-12-13T21:07:14+00:00",
           "last_seen": "2026-12-13T21:07:14+00:00"
+        }
+      ]
+    },
+    {
+      "source": "beenext ventures",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lotus",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stefan lindeberg",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alex bouaziz",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thomas ekman",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hedda båverud olsson",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arvid lithander",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Arvid Lithander\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bjorn bergstrom",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Bjorn Bergstrom\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shannon cullum",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Shannon Cullum\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pelion venture partners",
+      "target": "vector",
+      "rel": "invested_in",
+      "evidence": "Series A financing led by Pelion Venture Partners",
+      "sources": [
+        {
+          "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T21:07:14+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "run ventures",
+      "target": "vector",
+      "rel": "invested_in",
+      "evidence": "participation from Run Ventures",
+      "sources": [
+        {
+          "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T21:07:14+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "james hawkins",
+      "target": "posthog",
+      "rel": "founded",
+      "evidence": "**James Hawkins** Co-founder",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50720459",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tim glaser",
+      "target": "posthog",
+      "rel": "works_at",
+      "evidence": "**Tim Glaser** Co-CEO",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50720459",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jake henderson",
+      "target": "perpetual automata",
+      "rel": "founded",
+      "evidence": "Jake Henderson\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50718260",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "colton botta",
+      "target": "perpetual automata",
+      "rel": "founded",
+      "evidence": "Colton Botta\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50718260",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "daniel jones",
+      "target": "perpetual automata",
+      "rel": "works_at",
+      "evidence": "Daniel Jones\nFounding Engineer",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50718260",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "max norris",
+      "target": "perpetual automata",
+      "rel": "works_at",
+      "evidence": "Max Norris\nFounding Engineer",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50718260",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "max thomas",
+      "target": "perpetual automata",
+      "rel": "works_at",
+      "evidence": "Max Thomas\nFounding Engineer",
+      "sources": [
+        {
+          "source_url": "https://news.ycombinator.com/item?id=50718260",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dr. moustafa khedr",
+      "target": "elman bio ltd",
+      "rel": "works_at",
+      "evidence": "Dr. Moustafa Khedr\nCo‑founder · biology + architecture",
+      "sources": [
+        {
+          "source_url": "https://elman.ai/preprint",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dr. francesco moramarco",
+      "target": "elman bio ltd",
+      "rel": "works_at",
+      "evidence": "Dr. Francesco Moramarco\nCo‑founder · AI / engineering + architecture",
+      "sources": [
+        {
+          "source_url": "https://elman.ai/preprint",
+          "run_id": "backfill-2026-12-13",
+          "first_seen": "2026-12-13T23:40:47+00:00",
+          "last_seen": "2026-12-13T23:40:47+00:00"
         }
       ]
     }
