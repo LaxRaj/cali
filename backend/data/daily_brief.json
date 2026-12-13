@@ -1,198 +1,95 @@
 {
-  "generated_at": "2026-12-12T21:49:17+00:00",
+  "generated_at": "2026-12-13T21:07:14+00:00",
   "findings": [
     {
-      "company_name": "Blackletter",
-      "core_product": "An AI‑powered law firm that offers fixed‑fee, outcome‑based legal services using its proprietary legal‑tech platform.",
+      "company_name": "Vector",
+      "core_product": "A contact-level advertising platform for B2B marketers that uses AI to build ad audiences by name and offers a natural‑language interface (MCP) powered by LLMs.",
       "tech_stack": [
-        "AI",
-        "large language models",
-        "Microsoft Word"
+        "LLM",
+        "Claude",
+        "ChatGPT",
+        "AI"
       ],
-      "likely_bottleneck": "Scaling lawyer productivity while integrating AI tools into existing workflows",
-      "value_prop_pitch": "You can accelerate lawyer onboarding and case preparation by building a Next.js front‑end that pulls in relevant statutes and precedents via vector semantic search, letting attorneys focus on strategy instead of digging for information. This approach also reduces latency and operational overhead, giving your AI‑legal platform the speed and reliability needed to compete with traditional firms.",
+      "likely_bottleneck": "Scaling real‑time intent signal processing and LLM query handling for millions of named buyers.",
+      "value_prop_pitch": "We can streamline your real‑time intent pipeline by building a Next.js front‑end that caches and serves pre‑computed embeddings, reducing latency for ad audience generation. Coupled with a vector‑based semantic search layer, this will let your LLMs retrieve relevant signals instantly, eliminating the current scaling bottleneck.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$6 million USD",
-      "hq": "Toronto and New York City",
-      "website": "https://blackletterfirm.com",
-      "source_url": "https://betakit.com/why-an-ex-cohere-leader-doesnt-want-you-to-call-his-new-law-firm-ai-native/",
-      "discovered_at": "2026-12-12T21:47:24+00:00",
-      "source": "rss",
-      "score": 90,
+      "funding_stage": "Series A",
+      "funding_amount": "$10M",
+      "hq": "Boston",
+      "website": "https://www.vector.co",
+      "source_url": "https://finance.yahoo.com/news/vector-raises-10m-series-build-110000230.html?fr=sycsrp_catchall",
+      "discovered_at": "2026-12-13T21:04:50+00:00",
+      "source": "web",
+      "score": 60,
       "gaps": [
-        "people profiles"
+        "people profiles",
+        "investors",
+        "phone"
       ],
       "contact": {
-        "website": "https://blackletterfirm.com",
+        "website": "https://www.vector.co",
         "emails": [
           {
-            "value": "contact@blackletterfirm.com",
-            "kind": "general",
-            "source_url": "https://blackletterfirm.com/"
+            "value": "support@vector.co",
+            "kind": "support",
+            "source_url": "https://www.vector.co/"
           }
         ],
-        "phones": [
-          {
-            "value": "+16463558411",
-            "kind": "main",
-            "source_url": "https://blackletterfirm.com/"
-          }
-        ],
+        "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/blackletterfirm",
-          "twitter": "https://x.com/blackletterfirm"
+          "linkedin": "https://www.linkedin.com/company/getvector"
         },
-        "contact_page": "https://blackletterfirm.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://blackletterfirm.com/",
-          "https://blackletterfirm.com/about",
-          "https://blackletterfirm.com/contact",
-          "https://blackletterfirm.com/team"
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.vector.co/pricing"
+          }
         ],
-        "enriched_at": "2026-12-12T21:48:18+00:00",
+        "pages_crawled": [
+          "https://www.vector.co/",
+          "https://www.vector.co/company"
+        ],
+        "enriched_at": "2026-12-13T21:05:59+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Framer",
-            "category": "cms"
+            "name": "Astro",
+            "category": "framework"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
           },
           {
             "name": "Google Analytics",
             "category": "analytics"
+          },
+          {
+            "name": "Vercel",
+            "category": "hosting"
           }
         ]
       },
       "signals": [
         {
           "type": "funding",
-          "source": "rss",
-          "url": "https://betakit.com/why-an-ex-cohere-leader-doesnt-want-you-to-call-his-new-law-firm-ai-native/",
+          "source": "web",
+          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 10 Nov 2026 17:52:35 +0000",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "posted_at": "",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
       "people": [
         {
-          "name": "Jonathan Rosenbluth",
-          "role": "founder",
-          "org": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "David Stewart",
-          "role": "founder",
-          "org": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Avi Brudner",
-          "role": "COO / cofounder",
-          "org": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Lerer Hippeau",
-          "role": "investor",
-          "org": "",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Seven Stars",
-          "role": "investor",
-          "org": "",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Maple VC",
-          "role": "investor",
-          "org": "",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Aidan Gomez",
-          "role": "investor",
-          "org": "",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Ivan Zhang",
-          "role": "investor",
-          "org": "",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Nick Frosst",
-          "role": "investor",
-          "org": "",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jae Lee",
-          "role": "investor",
-          "org": "",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Sara Hooker",
-          "role": "investor",
-          "org": "",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated",
+          "name": "Joshua Perk",
+          "role": "co‑founder and CEO",
+          "org": "Vector",
+          "evidence": "\"The real opportunity is using AI to compound what good marketers already do. We're not building a product that takes the marketer out of the loop. We're building one that gives them better data, faster answers, and the ability to operate at a scale that wasn't possible before.\"",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -200,122 +97,62 @@
           "link_source": ""
         }
       ],
-      "edges": [
-        {
-          "src": "Jonathan Rosenbluth",
-          "rel": "founded",
-          "dst": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner"
-        },
-        {
-          "src": "David Stewart",
-          "rel": "founded",
-          "dst": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner"
-        },
-        {
-          "src": "Avi Brudner",
-          "rel": "cofounded",
-          "dst": "Blackletter",
-          "evidence": "The company was founded by ex‑Cohere product and engineering leaders Jonathan Rosenbluth and David Stewart, alongside former Blue J COO Avi Brudner"
-        },
-        {
-          "src": "Lerer Hippeau",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures"
-        },
-        {
-          "src": "Seven Stars",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures"
-        },
-        {
-          "src": "Maple VC",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures"
-        },
-        {
-          "src": "Garage Capital",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures"
-        },
-        {
-          "src": "Ripple Ventures",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "The round was led by New York City‑based venture capital firm Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, and Ripple Ventures"
-        },
-        {
-          "src": "Aidan Gomez",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated"
-        },
-        {
-          "src": "Ivan Zhang",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well as TwelveLabs CEO Jae Lee and Adaption CEO Sara Hooker, also participated"
-        },
-        {
-          "src": "Nick Frosst",
-          "rel": "invested_in",
-          "dst": "Blackletter",
-          "evidence": "Cohere co‑founders Aidan Gomez, Ivan Zhang, and Nick Frosst, as well\n\n..."
-        }
-      ]
+      "edges": []
     },
     {
-      "company_name": "Grey Matter Neurosciences",
-      "core_product": "FUSion One helmet – a wearable device that delivers low‑intensity focused ultrasound to modulate brain activity for treating disorders such as depression and Alzheimer’s",
-      "tech_stack": [
-        "embedded systems",
-        "ultrasound hardware",
-        "cloud backend",
-        "AI"
-      ],
-      "likely_bottleneck": "real‑time signal processing and data pipelines for high‑frequency ultrasound control",
-      "value_prop_pitch": "As a freelance engineer, I can help you build a Next.js front‑end that streams device telemetry and lets clinicians visualize treatment sessions instantly. Coupled with a vector‑based semantic search layer, you’ll be able to query past patient data and imaging studies in milliseconds, accelerating protocol optimization.",
+      "company_name": "Vector",
+      "core_product": "An AI‑driven advertising platform that provides contact‑level intent signals and a natural‑language query tool (MCP) for B2B marketers.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling real‑time AI inference and delivering fast, interactive query results in the MCP UI.",
+      "value_prop_pitch": "We can rebuild your MCP front‑end with Next.js to serve pre‑rendered pages and incremental static regeneration, slashing load times for complex query results. Coupled with a vector‑based semantic search layer, you’ll get sub‑second, relevance‑aware answers without overloading your inference servers.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$14M CAD",
-      "hq": "Toronto, Canada",
-      "website": "https://greymatterneurosciences.com",
-      "source_url": "https://betakit.com/grey-matter-unveils-depression-fighting-ultrasound-helmet-as-it-gears-up-for-clinical-trial/",
-      "discovered_at": "2026-12-12T21:47:24+00:00",
-      "source": "rss",
-      "score": 88,
+      "funding_stage": "Series A",
+      "funding_amount": "$10M",
+      "hq": "",
+      "website": "https://www.vectorofficial.com",
+      "source_url": "https://ventureburn.com/vector-raises-10m-series-a/",
+      "discovered_at": "2026-12-13T21:04:50+00:00",
+      "source": "web",
+      "score": 50,
       "gaps": [
-        "email",
+        "location",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
         "phone"
       ],
       "contact": {
-        "website": "https://greymatterneurosciences.com",
-        "emails": [],
+        "website": "https://www.vectorofficial.com",
+        "emails": [
+          {
+            "value": "support@vector-outdoor.com",
+            "kind": "support",
+            "source_url": "https://www.vectorofficial.com/pages/contact"
+          },
+          {
+            "value": "vectorpr01@vector-outdoor.com",
+            "kind": "person",
+            "source_url": "https://www.vectorofficial.com/pages/contact"
+          }
+        ],
         "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/grey-matter-neurosciences",
-          "twitter": "https://x.com/GreyMatterNeuro"
-        },
-        "contact_page": "https://greymatterneurosciences.com/contact/",
+        "socials": {},
+        "contact_page": "https://www.vectorofficial.com/pages/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://greymatterneurosciences.com/",
-          "https://greymatterneurosciences.com/about/",
-          "https://greymatterneurosciences.com/contact/"
+          "https://www.vectorofficial.com/",
+          "https://www.vectorofficial.com/pages/contact",
+          "https://www.vectorofficial.com/pages/about-us"
         ],
-        "enriched_at": "2026-12-12T21:48:31+00:00",
+        "enriched_at": "2026-12-13T21:06:26+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "WordPress",
-            "category": "cms"
+            "name": "React",
+            "category": "framework"
           },
           {
             "name": "Google Analytics",
@@ -330,358 +167,124 @@
       "signals": [
         {
           "type": "funding",
-          "source": "rss",
-          "url": "https://betakit.com/grey-matter-unveils-depression-fighting-ultrasound-helmet-as-it-gears-up-for-clinical-trial/",
+          "source": "web",
+          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Mon, 30 Nov 2026 11:00:00 +0000",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "posted_at": "",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
-      "people": [
-        {
-          "name": "Jeffrey Coull",
-          "role": "Founder & CEO",
-          "org": "Grey Matter Neurosciences",
-          "evidence": "founder and CEO Jeffrey Coull told BetaKit",
-          "linkedin": "https://www.linkedin.com/in/jeffreycoull",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://greymatterneurosciences.com/about/"
-        },
-        {
-          "name": "Dr. Kullervo Hynynen",
-          "role": "Researcher, Sunnybrook Research Institute",
-          "org": "Sunnybrook Research Institute",
-          "evidence": "Dr. Kullervo Hynynen is the mind behind the patented LIFU tech",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jim Orlando",
-          "role": "Managing Partner, Wittington Ventures",
-          "org": "Wittington Ventures",
-          "evidence": "Wittington managing partner Jim Orlando, created Grey Matter",
-          "linkedin": "https://www.linkedin.com/in/jim-orlando-1092a7",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://greymatterneurosciences.com/about/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Jeffrey Coull",
-          "rel": "founded",
-          "dst": "Grey Matter Neurosciences",
-          "evidence": "founder and CEO Jeffrey Coull told BetaKit"
-        },
-        {
-          "src": "Jim Orlando",
-          "rel": "backed_by",
-          "dst": "Wittington Ventures",
-          "evidence": "Wittington managing partner Jim Orlando, created Grey Matter"
-        },
-        {
-          "src": "Wittington Ventures",
-          "rel": "invested_in",
-          "dst": "Grey Matter Neurosciences",
-          "evidence": "seed funding ... led by Weston family‑backed Wittington Ventures"
-        },
-        {
-          "src": "Ontario Brain Institute",
-          "rel": "invested_in",
-          "dst": "Grey Matter Neurosciences",
-          "evidence": "support from the Ontario Brain Institute"
-        },
-        {
-          "src": "Dr. Kullervo Hynynen",
-          "rel": "partner_of",
-          "dst": "Grey Matter Neurosciences",
-          "evidence": "Hynynen and the institution are both regarded as global leaders in this space"
-        }
-      ]
+      "people": [],
+      "edges": []
     },
     {
-      "company_name": "Karta",
-      "core_product": "A U.S.-issued credit card and AI concierge service for wealthy non‑resident individuals with assets in the United States",
+      "company_name": "Vector",
+      "core_product": "Next-generation autonomous systems for defense and national security applications",
       "tech_stack": [],
-      "likely_bottleneck": "Scaling the AI‑driven WhatsApp concierge while maintaining low latency and compliance across jurisdictions",
-      "value_prop_pitch": "I can refactor your concierge backend with Next.js to give you a fast, server‑rendered UI layer that caches semantic search results for instant responses. Then I’ll integrate a vector‑based semantic search engine so the assistant can retrieve relevant policy and transaction data in milliseconds, eliminating latency bottlenecks.",
+      "likely_bottleneck": "Scaling the data processing and UI for real‑time autonomous platform monitoring and control",
+      "value_prop_pitch": "As a freelance engineer, I can help Vector build a fast, scalable dashboard with Next.js that streamlines your real‑time data visualizations. Coupled with vector semantic search, it will let your team instantly retrieve relevant telemetry and operational insights across massive datasets.",
       "is_relevant": true,
-      "funding_stage": "Series B",
-      "funding_amount": "$50M",
-      "hq": "Miami, Florida",
-      "website": "https://www.conkarta.com",
-      "source_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-      "discovered_at": "2026-12-12T21:47:24+00:00",
-      "source": "rss",
-      "score": 71,
+      "funding_stage": "Series A",
+      "funding_amount": "$61 million",
+      "hq": "",
+      "website": "",
+      "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
+      "discovered_at": "2026-12-13T21:04:50+00:00",
+      "source": "web",
+      "score": 38,
       "gaps": [
+        "website",
+        "location",
         "tech stack",
+        "founder",
         "people profiles",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.conkarta.com",
+        "website": "",
         "emails": [],
         "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/conkarta"
-        },
-        "contact_page": "https://www.conkarta.com/contact",
+        "socials": {},
+        "contact_page": "",
         "product_access": [],
-        "pages_crawled": [
-          "https://www.conkarta.com/",
-          "https://www.conkarta.com/about",
-          "https://www.conkarta.com/contact",
-          "https://www.conkarta.com/team"
-        ],
-        "enriched_at": "2026-12-12T21:48:34+00:00",
-        "status": "ok",
+        "pages_crawled": [],
+        "enriched_at": "2026-12-13T21:06:31+00:00",
+        "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
-          "source": "rss",
-          "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Wed, 09 Dec 2026 16:44:28 +0000",
-          "seen_at": "2026-12-12T21:48:13+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Freddy Juez",
-          "role": "Co‑founder & CEO",
-          "org": "Karta",
-          "evidence": "Founded by Freddy Juez and Orlando Espinoza",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Orlando Espinoza",
-          "role": "Co‑founder & President",
-          "org": "Karta",
-          "evidence": "Founded by Freddy Juez and Orlando Espinoza",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jordan Leites",
-          "role": "Principal",
-          "org": "Norwest",
-          "evidence": "Jordan Leites, principal at Norwest, said in a statement",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Freddy Juez",
-          "rel": "founded",
-          "dst": "Karta",
-          "evidence": "Founded by Freddy Juez and Orlando Espinoza"
-        },
-        {
-          "src": "Orlando Espinoza",
-          "rel": "cofounded",
-          "dst": "Karta",
-          "evidence": "Founded by Freddy Juez and Orlando Espinoza"
-        },
-        {
-          "src": "Norwest",
-          "rel": "invested_in",
-          "dst": "Karta",
-          "evidence": "Series B funding round led by Norwest"
-        },
-        {
-          "src": "Galaxy Ventures",
-          "rel": "invested_in",
-          "dst": "Karta",
-          "evidence": "participation from Galaxy Ventures"
-        }
-      ]
-    },
-    {
-      "company_name": "AgentDesk",
-      "core_product": "A platform that lets website visitors' AI agents converse directly with a company's sales interface in real time",
-      "tech_stack": [
-        "Next.js",
-        "vector semantic search",
-        "AI language models"
-      ],
-      "likely_bottleneck": "scaling real‑time retrieval and ranking of relevant conversation snippets as traffic grows",
-      "value_prop_pitch": "I can integrate Next.js with a vector‑based semantic search layer to instantly surface the most relevant knowledge base entries for each AI agent query, cutting latency dramatically. This will let AgentDesk handle far more concurrent agent conversations without degrading response quality.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://agentdesk.unusual.ai",
-      "source_url": "https://www.ycombinator.com/launches/ZRL-agentdesk-talk-directly-to-the-ai-agents-that-visit-your-website",
-      "discovered_at": "2026-12-12T21:47:24+00:00",
-      "source": "yc",
-      "score": 52,
-      "gaps": [
-        "location",
-        "funding amount",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://agentdesk.unusual.ai",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/unusual-ai",
-          "twitter": "https://x.com/tryUnusual"
-        },
-        "contact_page": "https://agentdesk.unusual.ai/contact",
-        "product_access": [
-          {
-            "label": "Get started free",
-            "url": "https://intuitive-town-73.authkit.app/sign-up"
-          }
-        ],
-        "pages_crawled": [
-          "https://agentdesk.unusual.ai/",
-          "https://agentdesk.unusual.ai/about",
-          "https://agentdesk.unusual.ai/team",
-          "https://agentdesk.unusual.ai/contact"
-        ],
-        "enriched_at": "2026-12-12T21:48:43+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/ZRL-agentdesk-talk-directly-to-the-ai-agents-that-visit-your-website",
+          "source": "web",
+          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
-      "people": [
-        {
-          "name": "Keller Maloney",
-          "role": "Founder",
-          "org": "AgentDesk",
-          "evidence": "Keller Maloney",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
+      "people": [],
       "edges": [
         {
-          "src": "Keller Maloney",
-          "rel": "founded",
-          "dst": "AgentDesk",
-          "evidence": "Keller Maloney"
+          "src": "Pelion Venture Partners",
+          "rel": "invested_in",
+          "dst": "Vector",
+          "evidence": "Series A financing led by Pelion Venture Partners"
+        },
+        {
+          "src": "Run Ventures",
+          "rel": "invested_in",
+          "dst": "Vector",
+          "evidence": "participation from Run Ventures"
         }
       ]
     },
     {
-      "company_name": "Adalat AI",
-      "core_product": "An AI-powered platform that transcribes court proceedings, automates order dictation, and provides end‑to‑end digital workflow for courts in India and the Global South.",
-      "tech_stack": [
-        "Python",
-        "TensorFlow",
-        "PyTorch",
-        "Speech‑to‑text models (e.g., Whisper)",
-        "Node.js",
-        "Next.js",
-        "PostgreSQL",
-        "AWS"
-      ],
-      "likely_bottleneck": "scaling multilingual speech‑to‑text and NLP models for noisy, low‑resource courtroom environments",
-      "value_prop_pitch": "You could wrap your transcription pipeline in a Next.js front‑end to streamline judge interactions and reduce latency. Adding a vector‑based semantic search layer would let courts instantly retrieve relevant past rulings and evidence, cutting down manual lookup time.",
+      "company_name": "Aries Global",
+      "core_product": "Aries Global acquires B2B SaaS companies and embeds AI to accelerate revenue growth across the portfolio",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling AI integration and forward‑deployed engineering across dozens of acquired products",
+      "value_prop_pitch": "We can build a unified Next.js front‑end that wraps each acquired product’s UI, letting you roll out AI‑driven features instantly. Coupled with a vector‑based semantic search layer, you’ll surface relevant insights across all your portfolio without rewriting each codebase.",
       "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "Bay Area, USA",
-      "website": "https://www.adalat.ai",
-      "source_url": "https://www.ycombinator.com/launches/Yet-adalat-ai-timely-justice-for-all",
-      "discovered_at": "2026-12-12T21:47:24+00:00",
-      "source": "yc",
-      "score": 71,
+      "funding_stage": "growth",
+      "funding_amount": "$500M",
+      "hq": "United Kingdom",
+      "website": "https://www.aries.global",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "discovered_at": "2026-12-13T21:04:50+00:00",
+      "source": "rss",
+      "score": 82,
       "gaps": [
-        "funding amount",
-        "investors",
+        "funding stage",
+        "tech stack",
         "phone"
       ],
       "contact": {
-        "website": "https://www.adalat.ai",
+        "website": "https://www.aries.global",
         "emails": [
           {
-            "value": "support@adalat.ai",
-            "kind": "support",
-            "source_url": "https://www.adalat.ai/"
+            "value": "partnership@aries.global",
+            "kind": "person",
+            "source_url": "https://www.aries.global/"
           }
         ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/adalat_ai",
-          "linkedin": "https://www.linkedin.com/company/adalat-in"
+          "linkedin": "https://www.linkedin.com/company/aries-global"
         },
-        "contact_page": "https://www.adalat.ai/contact",
+        "contact_page": "https://www.aries.global/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://www.adalat.ai/",
-          "https://www.adalat.ai/about",
-          "https://www.adalat.ai/team",
-          "https://www.adalat.ai/contact"
+          "https://www.aries.global/",
+          "https://www.aries.global/about",
+          "https://www.aries.global/team",
+          "https://www.aries.global/contact"
         ],
-        "enriched_at": "2026-12-12T21:48:48+00:00",
+        "enriched_at": "2026-12-13T21:06:34+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -690,122 +293,6 @@
             "name": "Framer",
             "category": "cms"
           },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Mixpanel",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Yet-adalat-ai-timely-justice-for-all",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-12T21:48:13+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Utkarsh Saxena",
-          "role": "Founder",
-          "org": "Adalat AI",
-          "evidence": "We’re [Utkarsh](https://www.linkedin.com/in/utkarsh-saxena-2048636a/) and [Arghya](https://orgho.ai/), the founders of [Adalat AI](https://www.adalat.ai/)",
-          "linkedin": "https://www.linkedin.com/in/utkarsh-saxena-2048636a/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.ycombinator.com/launches/Yet-adalat-ai-timely-justice-for-all"
-        },
-        {
-          "name": "Arghya",
-          "role": "Founder",
-          "org": "Adalat AI",
-          "evidence": "We’re [Utkarsh](https://www.linkedin.com/in/utkarsh-saxena-2048636a/) and [Arghya](https://orgho.ai/), the founders of [Adalat AI](https://www.adalat.ai/)",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "https://orgho.ai/",
-          "link_source": "https://www.ycombinator.com/launches/Yet-adalat-ai-timely-justice-for-all"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Utkarsh Saxena",
-          "rel": "founded",
-          "dst": "Adalat AI",
-          "evidence": "We’re [Utkarsh](https://www.linkedin.com/in/utkarsh-saxena-2048636a/) and [Arghya](https://orgho.ai/), the founders of [Adalat AI](https://www.adalat.ai/)"
-        },
-        {
-          "src": "Arghya",
-          "rel": "cofounded",
-          "dst": "Adalat AI",
-          "evidence": "We’re [Utkarsh](https://www.linkedin.com/in/utkarsh-saxena-2048636a/) and [Arghya](https://orgho.ai/), the founders of [Adalat AI](https://www.adalat.ai/)"
-        }
-      ]
-    },
-    {
-      "company_name": "Stradem",
-      "core_product": "Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.stradem.com",
-      "source_url": "https://news.ycombinator.com/item?id=50862074",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
-      "source": "hiring",
-      "score": 61,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.stradem.com",
-        "emails": [
-          {
-            "value": "hello@stradem.com",
-            "kind": "general",
-            "source_url": "https://www.stradem.com/"
-          },
-          {
-            "value": "recruiting@stradem.com",
-            "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50862074"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/stradem-inc",
-          "twitter": "https://x.com/strademhq"
-        },
-        "contact_page": "https://www.stradem.com/contact/?intent=question",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.stradem.com/",
-          "https://www.stradem.com/about/",
-          "https://www.stradem.com/contact/?intent=question",
-          "https://www.stradem.com/contact/",
-          "https://www.stradem.com/contact/?intent=session"
-        ],
-        "enriched_at": "2026-12-12T21:48:53+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
           {
             "name": "HubSpot",
             "category": "marketing"
@@ -818,250 +305,171 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50862074",
-          "roles": [
-            "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-12T02:45:56Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "type": "funding",
+          "source": "rss",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Tue, 01 Dec 2026 08:00:00 +0000",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
       "people": [
         {
-          "name": "Lluis Gasso",
-          "role": "Co-founder and CTO",
-          "org": "Stradem",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/lluisgasso/",
+          "name": "Michael Mitterlehner",
+          "role": "Founder & CEO",
+          "org": "Aries Global",
+          "evidence": "Founded two years ago by Michael Mitterlehner (pictured right)",
+          "linkedin": "https://www.linkedin.com/in/michaelmitterlehner",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://www.stradem.com/"
+          "link_source": "https://www.aries.global/about"
         },
         {
-          "name": "Chirag Deshpande",
-          "role": "Founder and CEO",
-          "org": "Stradem",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/chiragdeshpande",
+          "name": "Thibaut Ceyrolle",
+          "role": "Co‑Founder & President",
+          "org": "Aries Global",
+          "evidence": "Founded two years ago by ... Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico",
+          "linkedin": "https://www.linkedin.com/in/thibaut-ceyrolle-40079a1",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://www.stradem.com/"
+          "link_source": "https://www.aries.global/about"
         }
       ],
       "edges": [
         {
-          "src": "Chirag Deshpande",
+          "src": "Michael Mitterlehner",
           "rel": "founded",
-          "dst": "Stradem",
-          "evidence": "Founder and CEO"
+          "dst": "Aries Global",
+          "evidence": "Founded two years ago by Michael Mitterlehner"
         },
         {
-          "src": "Lluis Gasso",
+          "src": "Thibaut Ceyrolle",
           "rel": "cofounded",
-          "dst": "Stradem",
-          "evidence": "Co-founder and CTO"
+          "dst": "Aries Global",
+          "evidence": "... Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico"
+        },
+        {
+          "src": "General Catalyst’s Customer Value Fund (CVF)",
+          "rel": "invested_in",
+          "dst": "Aries Global",
+          "evidence": "has raised $500 million ... from General Catalyst’s Customer Value Fund (CVF)"
         }
       ]
     },
     {
-      "company_name": "Virtusan",
-      "core_product": "Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols.",
+      "company_name": "Stealth Health",
+      "core_product": "A white‑label telehealth platform with pharmacy infrastructure that powers online clinics and now operates its own direct‑to‑consumer clinic, Mira Health, for weight‑management and sexual‑health services.",
       "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "likely_bottleneck": "Integrating acquired patient data and scaling the white‑label platform to support both third‑party clinics and its own direct‑to‑consumer service.",
+      "value_prop_pitch": "We can streamline your data integration pipeline with a Next.js front‑end that unifies patient portals and a vector‑based semantic search layer to instantly retrieve clinical records across providers. This will cut integration time dramatically and let you scale Mira Health without bottlenecking on custom backend glue code.",
       "is_relevant": true,
       "funding_stage": "",
       "funding_amount": "",
-      "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50727185",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
-      "source": "hiring",
-      "score": 27,
+      "hq": "Toronto, Canada",
+      "website": "https://stealth.health",
+      "source_url": "https://betakit.com/stealth-health-launches-direct-to-consumer-clinic-with-medexpress-acquisition/",
+      "discovered_at": "2026-12-13T21:04:50+00:00",
+      "source": "rss",
+      "score": 54,
       "gaps": [
         "funding stage",
-        "website",
-        "location",
         "funding amount",
         "tech stack",
-        "founder",
         "people profiles",
         "investors",
         "phone"
       ],
       "contact": {
-        "website": "",
+        "website": "https://stealth.health",
         "emails": [
           {
-            "value": "basak@virtusan.com",
+            "value": "partners@stealth.health",
+            "kind": "sales",
+            "source_url": "https://stealth.health/"
+          },
+          {
+            "value": "support@stealth.health",
+            "kind": "support",
+            "source_url": "https://stealth.health/"
+          },
+          {
+            "value": "billing@stealth.health",
             "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50727185"
-          }
-        ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-12T21:48:57+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50727185",
-          "roles": [
-            "Senior AI Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-02T09:58:48Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Grafana Labs",
-      "core_product": "Join our Catalog team to work on the tools that enable our open source community and commercial partners to build, publish, and monitor over 300 Grafana plugins:",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50726835",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
-      "source": "hiring",
-      "score": 15,
-      "gaps": [
-        "funding stage",
-        "website",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-12T21:49:00+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50726835",
-          "roles": [
-            "Senior Fullstack Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-02T09:02:48Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Desana",
-      "core_product": "Desana is the infrastructure flexible office portfolios run on. Enterprise real estate teams, brokers and workspace providers use one platform for sourcing, quote collection, payments and portfolio management. Customers include Microsoft, G",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50726196",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
-      "source": "hiring",
-      "score": 21,
-      "gaps": [
-        "funding stage",
-        "website",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "",
-        "emails": [
+            "source_url": "https://stealth.health/"
+          },
           {
-            "value": "careers@desana.io",
-            "kind": "other",
-            "source_url": "https://news.ycombinator.com/item?id=50726196"
+            "value": "tech@stealth.health",
+            "kind": "person",
+            "source_url": "https://stealth.health/"
           }
         ],
         "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-12T21:49:04+00:00",
-        "status": "no_website",
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/get-stealth-health"
+        },
+        "contact_page": "https://stealth.health/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://stealth.health/pricing"
+          },
+          {
+            "label": "Start free",
+            "url": "https://stealth.health/start"
+          }
+        ],
+        "pages_crawled": [
+          "https://stealth.health/",
+          "https://stealth.health/about",
+          "https://stealth.health/contact"
+        ],
+        "enriched_at": "2026-12-13T21:06:38+00:00",
+        "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": []
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50726196",
-          "roles": [
-            "Intermediate Software Developer",
-            "Business Ops Automation"
-          ],
-          "role_kinds": [
-            "eng",
-            "other"
-          ],
-          "posted_at": "2026-12-02T07:23:13Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "type": "launch",
+          "source": "rss",
+          "url": "https://betakit.com/stealth-health-launches-direct-to-consumer-clinic-with-medexpress-acquisition/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Tue, 24 Nov 2026 18:11:55 +0000",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
-      "people": [],
+      "people": [
+        {
+          "name": "Matthew Mazzuca",
+          "role": "co‑founder and CEO",
+          "org": "Stealth Health",
+          "evidence": "Stealth Health co‑founder and CEO Matthew Mazzuca said in a statement that his company’s goal is to become “the centre of longevity medicine in Canada and the United States.”",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
       "edges": []
     },
     {
-      "company_name": "Seeing Systems",
-      "core_product": "We build autonomous drones and the software that flies them in swarms.",
+      "company_name": "Habi Labs",
+      "core_product": "Habi Labs is a San Francisco-based company exploring practical applications of artificial intelligence.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1069,9 +477,9 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://seeingapp.net",
-      "source_url": "https://news.ycombinator.com/item?id=50725947",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
+      "website": "https://habi-labs.com",
+      "source_url": "https://news.ycombinator.com/item?id=50880351",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
       "source": "hiring",
       "score": 25,
       "gaps": [
@@ -1086,19 +494,93 @@
         "phone"
       ],
       "contact": {
-        "website": "https://seeingapp.net",
+        "website": "https://habi-labs.com",
         "emails": [],
         "phones": [],
         "socials": {},
-        "contact_page": "https://seeingapp.net/contact/",
+        "contact_page": "https://habi-labs.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://seeingapp.net/",
-          "https://seeingapp.net/about/",
-          "https://seeingapp.net/contact/",
-          "https://seeingapp.net/team/"
+          "https://habi-labs.com/",
+          "https://habi-labs.com/about",
+          "https://habi-labs.com/contact",
+          "https://habi-labs.com/team"
         ],
-        "enriched_at": "2026-12-12T21:49:09+00:00",
+        "enriched_at": "2026-12-13T21:06:44+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "Calendly",
+            "category": "scheduling"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50880351",
+          "roles": [
+            "AI Writing Specialist"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-13T19:51:03Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "qSpark",
+      "core_product": "qSpark builds and runs low-latency trading infrastructure for US equity markets. Our hardware lives in the three New Jersey data center campuses where the exchanges are, and our DevOps team works from around the world.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://qspark.co",
+      "source_url": "https://news.ycombinator.com/item?id=50721524",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "source": "hiring",
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://qspark.co",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://qspark.co/contact-us/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://qspark.co/",
+          "https://qspark.co/contact-us/"
+        ],
+        "enriched_at": "2026-12-13T21:06:48+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -1106,7 +588,261 @@
           {
             "name": "WordPress",
             "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50721524",
+          "roles": [
+            "Data Center Operations Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T21:48:27Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "PostHog",
+      "core_product": "* we have a public handbook (posthog.com/handbook) if you want to learn how we work, pay and more in complete detail.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "San Francisco, US",
+      "website": "https://posthog.com",
+      "source_url": "https://news.ycombinator.com/item?id=50720459",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "source": "hiring",
+      "score": 28,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://posthog.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/PostHog",
+          "github": "https://github.com/PostHog",
+          "linkedin": "https://www.linkedin.com/company/posthog"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://posthog.com/pricing"
           },
+          {
+            "label": "Get started – free",
+            "url": "https://app.posthog.com/signup"
+          },
+          {
+            "label": "Docs",
+            "url": "https://posthog.com/docs"
+          },
+          {
+            "label": "Demo",
+            "url": "https://posthog.com/demo"
+          }
+        ],
+        "pages_crawled": [
+          "https://posthog.com/",
+          "https://posthog.com/about"
+        ],
+        "enriched_at": "2026-12-13T21:06:53+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Gatsby",
+            "category": "framework"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50720459",
+          "roles": [
+            "Full-Time"
+          ],
+          "role_kinds": [
+            "other"
+          ],
+          "posted_at": "2026-12-01T20:17:05Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "InterviewSparrow",
+      "core_product": "We built an AI that runs the first round of a job interview out loud: it asks, listens, follows up on what the candidate said, and quotes the evidence behind every score. It's live.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "Ghaziabad, IN",
+      "website": "https://interviewsparrow.ai",
+      "source_url": "https://news.ycombinator.com/item?id=50719210",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "source": "hiring",
+      "score": 49,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://interviewsparrow.ai",
+        "emails": [
+          {
+            "value": "support@interviewsparrow.ai",
+            "kind": "support",
+            "source_url": "https://interviewsparrow.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/interview-sparrow",
+          "twitter": "https://x.com/interviewsparro"
+        },
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://interviewsparrow.ai/pricing"
+          },
+          {
+            "label": "Get started",
+            "url": "https://interviewsparrow.ai/signup"
+          }
+        ],
+        "pages_crawled": [
+          "https://interviewsparrow.ai/",
+          "https://interviewsparrow.ai/about"
+        ],
+        "enriched_at": "2026-12-13T21:06:57+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50719210",
+          "roles": [
+            "Staff Software Engineer (MERN + LangChain)"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T18:47:32Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Shivangi Jain",
+          "role": "CEO",
+          "org": "InterviewSparrow",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/shivangi-jain-205717153",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://interviewsparrow.ai/about"
+        }
+      ],
+      "edges": []
+    },
+    {
+      "company_name": "Applied Physics Laboratory University of Washington",
+      "core_product": "My team at the UW Applied Physics Lab is hiring an Embedded Firmware Engineer! Come join us in the Ocean Engineering department, where we get to engineer and deploy all kinds of neat systems for oceanographic research - marine energy turbin",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.apl.washington.edu",
+      "source_url": "https://news.ycombinator.com/item?id=50718667",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "source": "hiring",
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.apl.washington.edu",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://www.apl.washington.edu/contact/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.apl.washington.edu/",
+          "https://www.apl.washington.edu/contact/",
+          "https://www.apl.washington.edu/about/",
+          "https://www.apl.washington.edu/team"
+        ],
+        "enriched_at": "2026-12-13T21:07:03+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
           {
             "name": "Google Analytics",
             "category": "analytics"
@@ -1117,23 +853,23 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50725947",
+          "url": "https://news.ycombinator.com/item?id=50718667",
           "roles": [
-            "Software Engineering Intern (OCaml)"
+            "Embedded Firmware Engineer"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-02T06:44:35Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "posted_at": "2026-12-01T18:10:14Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Quiet Computing",
-      "core_product": "We’re building our own phone OS. It’s running on the Pixel in alpha. Ten people have switched to it from their iPhones.",
+      "company_name": "Lyra",
+      "core_product": "Lyra is building an AI-native platform to solve the problem of mission integration that exists today: a slow, expensive, and manual process of information extraction and design for satellite missions. You will work on a small, fast-paced te",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1141,14 +877,13 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50725019",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
+      "website": "https://lyraspace.co",
+      "source_url": "https://news.ycombinator.com/item?id=50718427",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
       "source": "hiring",
-      "score": 27,
+      "score": 33,
       "gaps": [
         "funding stage",
-        "website",
         "location",
         "funding amount",
         "tech stack",
@@ -1158,21 +893,24 @@
         "phone"
       ],
       "contact": {
-        "website": "",
+        "website": "https://lyraspace.co",
         "emails": [
           {
-            "value": "lauri@quietcomputing.com",
+            "value": "tanmayi@lyraspace.co",
             "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50725019"
+            "source_url": "https://news.ycombinator.com/item?id=50718427"
           }
         ],
         "phones": [],
         "socials": {},
         "contact_page": "",
         "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-12T21:49:11+00:00",
-        "status": "no_website",
+        "pages_crawled": [
+          "https://lyraspace.co/",
+          "https://lyraspace.co/about"
+        ],
+        "enriched_at": "2026-12-13T21:07:06+00:00",
+        "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": []
@@ -1181,203 +919,23 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50725019",
+          "url": "https://news.ycombinator.com/item?id=50718427",
           "roles": [
-            "AI-native phone OS"
+            "Full-Time"
           ],
           "role_kinds": [
-            "eng"
+            "other"
           ],
-          "posted_at": "2026-12-02T04:28:01Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "posted_at": "2026-12-01T17:54:28Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Covenant Biosciences",
-      "core_product": "We build specialised, physics-grounded AI models for drug discovery that run inside partners' own environments. AtlasOne Lite (drug repurposing) is already used outside the company, and our engines for cryptic pockets, small molecules, nucl",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Philadelphia, US",
-      "website": "https://thecovenant.bio",
-      "source_url": "https://news.ycombinator.com/item?id=50724170",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
-      "source": "hiring",
-      "score": 64,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://thecovenant.bio",
-        "emails": [
-          {
-            "value": "connect@thecovenant.bio",
-            "kind": "person",
-            "source_url": "https://thecovenant.bio/"
-          },
-          {
-            "value": "ryanvmathew@thecovenant.bio",
-            "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50724170"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/covenant-biosciences",
-          "twitter": "https://x.com/Covenant_Bio"
-        },
-        "contact_page": "https://thecovenant.bio/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://thecovenant.bio/",
-          "https://thecovenant.bio/company",
-          "https://thecovenant.bio/contact",
-          "https://thecovenant.bio/company/leadership"
-        ],
-        "enriched_at": "2026-12-12T21:49:14+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50724170",
-          "roles": [
-            "Founding ML",
-            "computational leads"
-          ],
-          "role_kinds": [
-            "founding",
-            "other"
-          ],
-          "posted_at": "2026-12-02T02:19:07Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Ryan V Mathew",
-          "role": "Founder and Chief Executive",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/ryan-varghese-mathew-587a65171",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Nicholas A. Meanwell, PhD",
-          "role": "Advisory board · Medicinal chemistry",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Thomas D. Steele, PhD",
-          "role": "Advisory board · Nonclinical safety",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Ian A. Watson, PhD",
-          "role": "Advisory board · Computation",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Prashant S Kharkar, PhD",
-          "role": "Medicinal and computational chemistry",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Nomi M Varghese",
-          "role": "CMC and manufacturing",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Pardeep K Gupta, PhD",
-          "role": "CMC and manufacturing",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Vikram Gota, MD",
-          "role": "Clinical development",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        },
-        {
-          "name": "Manjunath Nookala, DM",
-          "role": "Clinical development",
-          "org": "Covenant Biosciences",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://thecovenant.bio/company/leadership"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Robo OI",
-      "core_product": "Robo OI is an early-stage research startup exploring the intersection of biological intelligence, artificial intelligence and robotics. We use living human neurons (organoid intelligence) as a training instrument for robots. Our aim is to t",
+      "company_name": "Perpetual Automata",
+      "core_product": "We’re a research lab studying how AI agents behave in the most complex scenarios. Things like novel, highly sophisticated agent configurations, coordination across large swarms, and agent clusters that try to avoid discovery.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -1385,11 +943,11 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://robooi.bio",
-      "source_url": "https://news.ycombinator.com/item?id=50723980",
-      "discovered_at": "2026-12-12T21:48:13+00:00",
+      "website": "https://perpetualautomata.com",
+      "source_url": "https://news.ycombinator.com/item?id=50718260",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
       "source": "hiring",
-      "score": 38,
+      "score": 27,
       "gaps": [
         "funding stage",
         "location",
@@ -1401,35 +959,103 @@
         "phone"
       ],
       "contact": {
-        "website": "https://robooi.bio",
+        "website": "https://perpetualautomata.com",
         "emails": [
           {
-            "value": "info@robooi.bio",
-            "kind": "general",
-            "source_url": "https://robooi.bio/"
+            "value": "careers@perpetualautomata.com",
+            "kind": "other",
+            "source_url": "https://perpetualautomata.com/"
           }
         ],
         "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/robooi",
-          "twitter": "https://x.com/robooi_bio"
-        },
-        "contact_page": "https://robooi.bio/contact",
+        "socials": {},
+        "contact_page": "",
         "product_access": [],
         "pages_crawled": [
-          "https://robooi.bio/",
-          "https://robooi.bio/about",
-          "https://robooi.bio/contact",
-          "https://robooi.bio/team"
+          "https://perpetualautomata.com/",
+          "https://perpetualautomata.com/team"
         ],
-        "enriched_at": "2026-12-12T21:49:16+00:00",
+        "enriched_at": "2026-12-13T21:07:08+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50718260",
+          "roles": [
+            "Research",
+            "infra",
+            "systems",
+            "GTM",
+            "ops"
+          ],
+          "role_kinds": [
+            "customer",
+            "eng",
+            "other"
+          ],
+          "posted_at": "2026-12-01T17:45:18Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "The Smyth Group",
+      "core_product": "We're looking for a senior, hands-on fullstack engineer to join a long-term client team building a logistics platform in a healthcare setting. About 80% hands-on coding and 20% mentoring and code review.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://hire.thesmythgroup.com",
+      "source_url": "https://news.ycombinator.com/item?id=50718246",
+      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "source": "hiring",
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://hire.thesmythgroup.com",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://hire.thesmythgroup.com/login?next=%2F",
+          "https://hire.thesmythgroup.com/login?next=%2Fabout",
+          "https://hire.thesmythgroup.com/login?next=%2Fcontact",
+          "https://hire.thesmythgroup.com/login?next=%2Fteam"
+        ],
+        "enriched_at": "2026-12-13T21:07:14+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Cloudflare",
-            "category": "hosting"
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
           }
         ]
       },
@@ -1437,17 +1063,15 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50723980",
+          "url": "https://news.ycombinator.com/item?id=50718246",
           "roles": [
-            "Bioengineering Research Intern",
-            "Content Creator Intern"
+            "Senior Fullstack Software Engineer (React / Node.js)"
           ],
           "role_kinds": [
-            "customer",
-            "other"
+            "eng"
           ],
-          "posted_at": "2026-12-02T01:51:23Z",
-          "seen_at": "2026-12-12T21:48:13+00:00"
+          "posted_at": "2026-12-01T17:44:33Z",
+          "seen_at": "2026-12-13T21:05:56+00:00"
         }
       ],
       "people": [],
@@ -1457,72 +1081,76 @@
   "diff": {
     "added": [
       {
-        "company": "Blackletter",
-        "score": 90,
+        "company": "Aries Global",
+        "score": 82,
         "source": "rss"
       },
       {
-        "company": "Grey Matter Neurosciences",
-        "score": 88,
+        "company": "Stealth Health",
+        "score": 54,
         "source": "rss"
       },
       {
-        "company": "Karta",
-        "score": 71,
-        "source": "rss"
-      },
-      {
-        "company": "AgentDesk",
-        "score": 52,
-        "source": "yc"
-      },
-      {
-        "company": "Adalat AI",
-        "score": 71,
-        "source": "yc"
-      },
-      {
-        "company": "Stradem",
-        "score": 61,
-        "source": "hiring"
-      },
-      {
-        "company": "Virtusan",
-        "score": 27,
-        "source": "hiring"
-      },
-      {
-        "company": "Grafana Labs",
-        "score": 15,
-        "source": "hiring"
-      },
-      {
-        "company": "Desana",
-        "score": 21,
-        "source": "hiring"
-      },
-      {
-        "company": "Seeing Systems",
+        "company": "Habi Labs",
         "score": 25,
         "source": "hiring"
       },
       {
-        "company": "Quiet Computing",
+        "company": "qSpark",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "PostHog",
+        "score": 28,
+        "source": "hiring"
+      },
+      {
+        "company": "InterviewSparrow",
+        "score": 49,
+        "source": "hiring"
+      },
+      {
+        "company": "Applied Physics Laboratory University of Washington",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Lyra",
+        "score": 33,
+        "source": "hiring"
+      },
+      {
+        "company": "Perpetual Automata",
         "score": 27,
         "source": "hiring"
       },
       {
-        "company": "Covenant Biosciences",
-        "score": 64,
-        "source": "hiring"
-      },
-      {
-        "company": "Robo OI",
-        "score": 38,
+        "company": "The Smyth Group",
+        "score": 21,
         "source": "hiring"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "Vector",
+        "score": 60,
+        "score_before": 50,
+        "source": "web"
+      },
+      {
+        "company": "Vector",
+        "score": 50,
+        "score_before": 50,
+        "source": "web"
+      },
+      {
+        "company": "Vector",
+        "score": 38,
+        "score_before": 50,
+        "source": "web"
+      }
+    ]
   },
   "watchlist_hits": []
 }

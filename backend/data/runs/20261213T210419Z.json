@@ -1,0 +1,666 @@
+{
+  "run_id": "20261213T210419Z",
+  "started_at": "2026-12-13T21:04:19+00:00",
+  "duration_s": 184.1,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 242,
+    "selected": 7,
+    "crawled": 7,
+    "extracted": 7,
+    "relevant": 5,
+    "valid": 5
+  },
+  "tokens": 18605,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 120,
+    "rss": 46,
+    "hn": 35,
+    "edgar": 5,
+    "web": 24
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre\u2011seed startup launches AI\u2011powered semantic search platform funding round July 2024",
+      "Series A round for developer tooling startup building vector search API announced last week",
+      "founder interview startup using RAG for enterprise knowledge bases seed funding November 2024",
+      "early\u2011stage company raises capital for Next.js\u2011based data\u2011heavy web app search engine",
+      "investor backs startup focused on retrieval\u2011augmented generation for SaaS products July 2024"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG startup",
+      "vector search API",
+      "developer tooling",
+      "AI knowledge base"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 31,
+        "accepted": 26,
+        "score_sum": 2115,
+        "yield": 0.839,
+        "avg_score": 81.3
+      },
+      "web": {
+        "crawled": 16,
+        "accepted": 15,
+        "score_sum": 1209,
+        "yield": 0.938,
+        "avg_score": 80.6
+      },
+      "hiring": {
+        "crawled": 91,
+        "accepted": 90,
+        "score_sum": 2865,
+        "yield": 0.989,
+        "avg_score": 31.8
+      },
+      "edgar": {
+        "crawled": 25,
+        "accepted": 6,
+        "score_sum": 398,
+        "yield": 0.24,
+        "avg_score": 66.3
+      },
+      "yc": {
+        "crawled": 14,
+        "accepted": 14,
+        "score_sum": 864,
+        "yield": 1.0,
+        "avg_score": 61.7
+      },
+      "hn": {
+        "crawled": 4,
+        "accepted": 1,
+        "score_sum": 27,
+        "yield": 0.25,
+        "avg_score": 27.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "rss": 3,
+      "web": 3,
+      "yc": 3
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 74,
+    "fallbacks": 0,
+    "avg_latency_ms": 42.1,
+    "jev_input_tokens": 35503,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-13T21:04:19+00:00",
+      "offset_s": 0.0,
+      "duration_s": 18.51,
+      "status": "ok",
+      "counts": {
+        "candidates": 242,
+        "src_hn": 35,
+        "src_rss": 46,
+        "src_yc": 12,
+        "src_web": 24,
+        "src_edgar": 5,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-13T21:04:37+00:00",
+      "offset_s": 18.51,
+      "duration_s": 2.83,
+      "status": "ok",
+      "counts": {
+        "in": 242,
+        "selected": 7,
+        "hiring_lane": 8,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'rss': 3, 'web': 3, 'yc': 3}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-13T21:04:40+00:00",
+      "offset_s": 21.34,
+      "duration_s": 10.22,
+      "status": "ok",
+      "counts": {
+        "requested": 7,
+        "crawled": 7
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-13T21:04:50+00:00",
+      "offset_s": 31.56,
+      "duration_s": 66.11,
+      "status": "ok",
+      "counts": {
+        "extracted": 7,
+        "relevant": 5,
+        "valid": 5
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-13T21:05:56+00:00",
+      "offset_s": 97.67,
+      "duration_s": 77.27,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "websites": 12,
+        "emails": 10,
+        "phones": 0
+      },
+      "notes": [
+        "team llm: 2 people proposed, 2 grounded",
+        "team page: +2 people, +2 edges",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "no website found",
+        "structured data: 1 people"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-13T21:07:14+00:00",
+      "offset_s": 174.94,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 39
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-13T21:07:14+00:00",
+      "offset_s": 174.94,
+      "duration_s": 4.74,
+      "status": "ok",
+      "counts": {
+        "startups": 13,
+        "people": 5,
+        "edges": 5
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.37,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 0.96,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 46,
+      "seconds": 1.82,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 35,
+      "seconds": 1.83,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 5,
+      "seconds": 11.23,
+      "error": ""
+    },
+    "web": {
+      "candidates": 24,
+      "seconds": 18.51,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 15311,
+    "completion_tokens": 3294,
+    "total_tokens": 18605,
+    "calls": 9,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 12601,
+        "completion_tokens": 3046,
+        "total_tokens": 15647,
+        "calls": 7
+      },
+      "team": {
+        "prompt_tokens": 2710,
+        "completion_tokens": 248,
+        "total_tokens": 2958,
+        "calls": 2
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 15311,
+        "completion_tokens": 3294,
+        "total_tokens": 18605,
+        "calls": 9
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 15311,
+        "completion_tokens": 3294,
+        "total_tokens": 18605,
+        "calls": 9
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 242,
+    "crawled": 7,
+    "extracted": 7,
+    "relevant": 5,
+    "valid": 5,
+    "sources": {
+      "web": 3,
+      "rss": 2
+    },
+    "people": 5,
+    "edges": 5,
+    "dropped_ungrounded": 5,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 12,
+    "with_website": 12,
+    "with_email": 7,
+    "with_phone": 0,
+    "people_linked": 3,
+    "avg_score": 39.8,
+    "qualified": 1,
+    "avg_qualified_score": 60.0,
+    "issues": {
+      "warn: empty tech_stack": 4,
+      "not a relevant startup page": 2
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Vector",
+      "url": "https://finance.yahoo.com/news/vector-raises-10m-series-build-110000230.html?fr=sycsrp_catchall",
+      "source": "web",
+      "people": 1,
+      "edges": 0,
+      "score": 60,
+      "gaps": [
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.vector.co",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Vector",
+      "url": "https://ventureburn.com/vector-raises-10m-series-a/",
+      "source": "web",
+      "people": 0,
+      "edges": 0,
+      "score": 50,
+      "gaps": [
+        "location",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://www.vectorofficial.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Vector",
+      "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
+      "source": "web",
+      "people": 0,
+      "edges": 2,
+      "score": 38,
+      "gaps": [
+        "website",
+        "location",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Aries Global",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "rss",
+      "people": 3,
+      "edges": 3,
+      "score": 82,
+      "gaps": [
+        "funding stage",
+        "tech stack",
+        "phone"
+      ],
+      "website": "https://www.aries.global",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Stealth Health",
+      "url": "https://betakit.com/stealth-health-launches-direct-to-consumer-clinic-with-medexpress-acquisition/",
+      "source": "rss",
+      "people": 1,
+      "edges": 0,
+      "score": 54,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://stealth.health",
+      "emails": 4,
+      "phones": 0
+    },
+    {
+      "company": "Habi Labs",
+      "url": "https://habi-labs.com/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://habi-labs.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "qSpark",
+      "url": "https://qspark.co/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://qspark.co",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "PostHog",
+      "url": "https://posthog.com/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 28,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://posthog.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "InterviewSparrow",
+      "url": "https://interviewsparrow.ai/careers/staff-software-engineer?utm_source=hackernews&utm_medium=job",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 49,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "website": "https://interviewsparrow.ai",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Applied Physics Laboratory University of Washington",
+      "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 25,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.apl.washington.edu",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Lyra",
+      "url": "https://lyraspace.co/",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://lyraspace.co",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Perpetual Automata",
+      "url": "https://perpetualautomata.com/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 27,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://perpetualautomata.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "The Smyth Group",
+      "url": "https://hire.thesmythgroup.com/careers/sr-fullstack-software-engineer",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://hire.thesmythgroup.com",
+      "emails": 0,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://betakit.com/miovision-launches-radar-system-to-help-reduce-high-speed-crashes-at-yellow-lights/",
+      "source": "rss",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2151801/000215180126000002/",
+      "source": "edgar",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "Aries Global",
+        "score": 82,
+        "source": "rss"
+      },
+      {
+        "company": "Stealth Health",
+        "score": 54,
+        "source": "rss"
+      },
+      {
+        "company": "Habi Labs",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "qSpark",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "PostHog",
+        "score": 28,
+        "source": "hiring"
+      },
+      {
+        "company": "InterviewSparrow",
+        "score": 49,
+        "source": "hiring"
+      },
+      {
+        "company": "Applied Physics Laboratory University of Washington",
+        "score": 25,
+        "source": "hiring"
+      },
+      {
+        "company": "Lyra",
+        "score": 33,
+        "source": "hiring"
+      },
+      {
+        "company": "Perpetual Automata",
+        "score": 27,
+        "source": "hiring"
+      },
+      {
+        "company": "The Smyth Group",
+        "score": 21,
+        "source": "hiring"
+      }
+    ],
+    "updated": [
+      {
+        "company": "Vector",
+        "score": 60,
+        "score_before": 50,
+        "source": "web"
+      },
+      {
+        "company": "Vector",
+        "score": 50,
+        "score_before": 50,
+        "source": "web"
+      },
+      {
+        "company": "Vector",
+        "score": 38,
+        "score_before": 50,
+        "source": "web"
+      }
+    ]
+  }
+}
