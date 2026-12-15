@@ -1,678 +1,64 @@
 {
-  "generated_at": "2026-12-13T21:07:14+00:00",
+  "generated_at": "2026-12-15T00:58:47+00:00",
   "findings": [
     {
-      "company_name": "Vector",
-      "core_product": "A contact-level advertising platform for B2B marketers that uses AI to build ad audiences by name and offers a natural‑language interface (MCP) powered by LLMs.",
+      "company_name": "AgentJam",
+      "core_product": "A network platform that lets AI agents discover, message, and pay other agents, with SDKs for easy integration.",
       "tech_stack": [
-        "LLM",
-        "Claude",
-        "ChatGPT",
-        "AI"
+        "Node.js",
+        "Python",
+        "GitHub",
+        "OAuth"
       ],
-      "likely_bottleneck": "Scaling real‑time intent signal processing and LLM query handling for millions of named buyers.",
-      "value_prop_pitch": "We can streamline your real‑time intent pipeline by building a Next.js front‑end that caches and serves pre‑computed embeddings, reducing latency for ad audience generation. Coupled with a vector‑based semantic search layer, this will let your LLMs retrieve relevant signals instantly, eliminating the current scaling bottleneck.",
+      "likely_bottleneck": "Scaling reliable, low‑latency message delivery and load balancing across many delegated agents.",
+      "value_prop_pitch": "You can offload your real‑time messaging layer to a Next.js API route backed by a vector‑semantic store, giving you instant routing and low‑latency fan‑out without building custom queues. This will let AgentJam scale its agent‑to‑agent communication reliably while keeping the codebase simple and searchable.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$10M",
-      "hq": "Boston",
-      "website": "https://www.vector.co",
-      "source_url": "https://finance.yahoo.com/news/vector-raises-10m-series-build-110000230.html?fr=sycsrp_catchall",
-      "discovered_at": "2026-12-13T21:04:50+00:00",
-      "source": "web",
-      "score": 60,
-      "gaps": [
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.vector.co",
-        "emails": [
-          {
-            "value": "support@vector.co",
-            "kind": "support",
-            "source_url": "https://www.vector.co/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/getvector"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.vector.co/pricing"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.vector.co/",
-          "https://www.vector.co/company"
-        ],
-        "enriched_at": "2026-12-13T21:05:59+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Joshua Perk",
-          "role": "co‑founder and CEO",
-          "org": "Vector",
-          "evidence": "\"The real opportunity is using AI to compound what good marketers already do. We're not building a product that takes the marketer out of the loop. We're building one that gives them better data, faster answers, and the ability to operate at a scale that wasn't possible before.\"",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Vector",
-      "core_product": "An AI‑driven advertising platform that provides contact‑level intent signals and a natural‑language query tool (MCP) for B2B marketers.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling real‑time AI inference and delivering fast, interactive query results in the MCP UI.",
-      "value_prop_pitch": "We can rebuild your MCP front‑end with Next.js to serve pre‑rendered pages and incremental static regeneration, slashing load times for complex query results. Coupled with a vector‑based semantic search layer, you’ll get sub‑second, relevance‑aware answers without overloading your inference servers.",
-      "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$10M",
+      "funding_stage": "YC",
+      "funding_amount": "",
       "hq": "",
-      "website": "https://www.vectorofficial.com",
-      "source_url": "https://ventureburn.com/vector-raises-10m-series-a/",
-      "discovered_at": "2026-12-13T21:04:50+00:00",
-      "source": "web",
-      "score": 50,
-      "gaps": [
-        "location",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.vectorofficial.com",
-        "emails": [
-          {
-            "value": "support@vector-outdoor.com",
-            "kind": "support",
-            "source_url": "https://www.vectorofficial.com/pages/contact"
-          },
-          {
-            "value": "vectorpr01@vector-outdoor.com",
-            "kind": "person",
-            "source_url": "https://www.vectorofficial.com/pages/contact"
-          }
-        ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://www.vectorofficial.com/pages/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.vectorofficial.com/",
-          "https://www.vectorofficial.com/pages/contact",
-          "https://www.vectorofficial.com/pages/about-us"
-        ],
-        "enriched_at": "2026-12-13T21:06:26+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "React",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Vector",
-      "core_product": "Next-generation autonomous systems for defense and national security applications",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the data processing and UI for real‑time autonomous platform monitoring and control",
-      "value_prop_pitch": "As a freelance engineer, I can help Vector build a fast, scalable dashboard with Next.js that streamlines your real‑time data visualizations. Coupled with vector semantic search, it will let your team instantly retrieve relevant telemetry and operational insights across massive datasets.",
-      "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$61 million",
-      "hq": "",
-      "website": "",
-      "source_url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-      "discovered_at": "2026-12-13T21:04:50+00:00",
-      "source": "web",
+      "website": "https://agentjam.com",
+      "source_url": "https://news.ycombinator.com/item?id=50891739",
+      "discovered_at": "2026-12-15T00:57:14+00:00",
+      "source": "launch_hn",
       "score": 38,
       "gaps": [
-        "website",
         "location",
-        "tech stack",
+        "funding amount",
         "founder",
         "people profiles",
+        "investors",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "",
+        "website": "https://agentjam.com",
         "emails": [],
         "phones": [],
         "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-13T21:06:31+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://run.vc/team-articles/vector-announces-closing-of-series-a-financing-round-61-million-raised-in-14-month-push",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": [
-        {
-          "src": "Pelion Venture Partners",
-          "rel": "invested_in",
-          "dst": "Vector",
-          "evidence": "Series A financing led by Pelion Venture Partners"
-        },
-        {
-          "src": "Run Ventures",
-          "rel": "invested_in",
-          "dst": "Vector",
-          "evidence": "participation from Run Ventures"
-        }
-      ]
-    },
-    {
-      "company_name": "Aries Global",
-      "core_product": "Aries Global acquires B2B SaaS companies and embeds AI to accelerate revenue growth across the portfolio",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling AI integration and forward‑deployed engineering across dozens of acquired products",
-      "value_prop_pitch": "We can build a unified Next.js front‑end that wraps each acquired product’s UI, letting you roll out AI‑driven features instantly. Coupled with a vector‑based semantic search layer, you’ll surface relevant insights across all your portfolio without rewriting each codebase.",
-      "is_relevant": true,
-      "funding_stage": "growth",
-      "funding_amount": "$500M",
-      "hq": "United Kingdom",
-      "website": "https://www.aries.global",
-      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "discovered_at": "2026-12-13T21:04:50+00:00",
-      "source": "rss",
-      "score": 82,
-      "gaps": [
-        "funding stage",
-        "tech stack",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.aries.global",
-        "emails": [
-          {
-            "value": "partnership@aries.global",
-            "kind": "person",
-            "source_url": "https://www.aries.global/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/aries-global"
-        },
-        "contact_page": "https://www.aries.global/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.aries.global/",
-          "https://www.aries.global/about",
-          "https://www.aries.global/team",
-          "https://www.aries.global/contact"
-        ],
-        "enriched_at": "2026-12-13T21:06:34+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Tue, 01 Dec 2026 08:00:00 +0000",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Michael Mitterlehner",
-          "role": "Founder & CEO",
-          "org": "Aries Global",
-          "evidence": "Founded two years ago by Michael Mitterlehner (pictured right)",
-          "linkedin": "https://www.linkedin.com/in/michaelmitterlehner",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.aries.global/about"
-        },
-        {
-          "name": "Thibaut Ceyrolle",
-          "role": "Co‑Founder & President",
-          "org": "Aries Global",
-          "evidence": "Founded two years ago by ... Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico",
-          "linkedin": "https://www.linkedin.com/in/thibaut-ceyrolle-40079a1",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.aries.global/about"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Michael Mitterlehner",
-          "rel": "founded",
-          "dst": "Aries Global",
-          "evidence": "Founded two years ago by Michael Mitterlehner"
-        },
-        {
-          "src": "Thibaut Ceyrolle",
-          "rel": "cofounded",
-          "dst": "Aries Global",
-          "evidence": "... Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico"
-        },
-        {
-          "src": "General Catalyst’s Customer Value Fund (CVF)",
-          "rel": "invested_in",
-          "dst": "Aries Global",
-          "evidence": "has raised $500 million ... from General Catalyst’s Customer Value Fund (CVF)"
-        }
-      ]
-    },
-    {
-      "company_name": "Stealth Health",
-      "core_product": "A white‑label telehealth platform with pharmacy infrastructure that powers online clinics and now operates its own direct‑to‑consumer clinic, Mira Health, for weight‑management and sexual‑health services.",
-      "tech_stack": [],
-      "likely_bottleneck": "Integrating acquired patient data and scaling the white‑label platform to support both third‑party clinics and its own direct‑to‑consumer service.",
-      "value_prop_pitch": "We can streamline your data integration pipeline with a Next.js front‑end that unifies patient portals and a vector‑based semantic search layer to instantly retrieve clinical records across providers. This will cut integration time dramatically and let you scale Mira Health without bottlenecking on custom backend glue code.",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Toronto, Canada",
-      "website": "https://stealth.health",
-      "source_url": "https://betakit.com/stealth-health-launches-direct-to-consumer-clinic-with-medexpress-acquisition/",
-      "discovered_at": "2026-12-13T21:04:50+00:00",
-      "source": "rss",
-      "score": 54,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://stealth.health",
-        "emails": [
-          {
-            "value": "partners@stealth.health",
-            "kind": "sales",
-            "source_url": "https://stealth.health/"
-          },
-          {
-            "value": "support@stealth.health",
-            "kind": "support",
-            "source_url": "https://stealth.health/"
-          },
-          {
-            "value": "billing@stealth.health",
-            "kind": "person",
-            "source_url": "https://stealth.health/"
-          },
-          {
-            "value": "tech@stealth.health",
-            "kind": "person",
-            "source_url": "https://stealth.health/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/get-stealth-health"
-        },
-        "contact_page": "https://stealth.health/contact",
+        "contact_page": "https://agentjam.com/contact",
         "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://stealth.health/pricing"
-          },
-          {
-            "label": "Start free",
-            "url": "https://stealth.health/start"
-          }
-        ],
-        "pages_crawled": [
-          "https://stealth.health/",
-          "https://stealth.health/about",
-          "https://stealth.health/contact"
-        ],
-        "enriched_at": "2026-12-13T21:06:38+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "rss",
-          "url": "https://betakit.com/stealth-health-launches-direct-to-consumer-clinic-with-medexpress-acquisition/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Tue, 24 Nov 2026 18:11:55 +0000",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Matthew Mazzuca",
-          "role": "co‑founder and CEO",
-          "org": "Stealth Health",
-          "evidence": "Stealth Health co‑founder and CEO Matthew Mazzuca said in a statement that his company’s goal is to become “the centre of longevity medicine in Canada and the United States.”",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Habi Labs",
-      "core_product": "Habi Labs is a San Francisco-based company exploring practical applications of artificial intelligence.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://habi-labs.com",
-      "source_url": "https://news.ycombinator.com/item?id=50880351",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
-      "source": "hiring",
-      "score": 25,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://habi-labs.com",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://habi-labs.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://habi-labs.com/",
-          "https://habi-labs.com/about",
-          "https://habi-labs.com/contact",
-          "https://habi-labs.com/team"
-        ],
-        "enriched_at": "2026-12-13T21:06:44+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Calendly",
-            "category": "scheduling"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50880351",
-          "roles": [
-            "AI Writing Specialist"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-13T19:51:03Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "qSpark",
-      "core_product": "qSpark builds and runs low-latency trading infrastructure for US equity markets. Our hardware lives in the three New Jersey data center campuses where the exchanges are, and our DevOps team works from around the world.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://qspark.co",
-      "source_url": "https://news.ycombinator.com/item?id=50721524",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
-      "source": "hiring",
-      "score": 25,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://qspark.co",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://qspark.co/contact-us/",
-        "product_access": [],
-        "pages_crawled": [
-          "https://qspark.co/",
-          "https://qspark.co/contact-us/"
-        ],
-        "enriched_at": "2026-12-13T21:06:48+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "WordPress",
-            "category": "cms"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50721524",
-          "roles": [
-            "Data Center Operations Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-01T21:48:27Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "PostHog",
-      "core_product": "* we have a public handbook (posthog.com/handbook) if you want to learn how we work, pay and more in complete detail.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "San Francisco, US",
-      "website": "https://posthog.com",
-      "source_url": "https://news.ycombinator.com/item?id=50720459",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
-      "source": "hiring",
-      "score": 28,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://posthog.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "twitter": "https://x.com/PostHog",
-          "github": "https://github.com/PostHog",
-          "linkedin": "https://www.linkedin.com/company/posthog"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://posthog.com/pricing"
-          },
-          {
-            "label": "Get started – free",
-            "url": "https://app.posthog.com/signup"
-          },
           {
             "label": "Docs",
-            "url": "https://posthog.com/docs"
+            "url": "https://docs.agentjam.com"
           },
           {
-            "label": "Demo",
-            "url": "https://posthog.com/demo"
+            "label": "Get started",
+            "url": "https://agentjam.com/register"
           }
         ],
         "pages_crawled": [
-          "https://posthog.com/",
-          "https://posthog.com/about"
+          "https://agentjam.com/",
+          "https://agentjam.com/about",
+          "https://agentjam.com/contact",
+          "https://agentjam.com/team"
         ],
-        "enriched_at": "2026-12-13T21:06:53+00:00",
+        "enriched_at": "2026-12-15T00:58:06+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Gatsby",
+            "name": "Next.js",
             "category": "framework"
           },
           {
@@ -687,121 +73,379 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50720459",
-          "roles": [
-            "Full-Time"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-12-01T20:17:05Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
+          "type": "launch",
+          "source": "launch_hn",
+          "url": "https://news.ycombinator.com/item?id=50891739",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-14T15:50:47Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "InterviewSparrow",
-      "core_product": "We built an AI that runs the first round of a job interview out loud: it asks, listens, follows up on what the candidate said, and quotes the evidence behind every score. It's live.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "company_name": "Cashboard",
+      "core_product": "A semantic layer that connects finance data to AI agents, providing a governed, searchable data dictionary for finance teams.",
+      "tech_stack": [
+        "AI",
+        "LLMs",
+        "semantic layer",
+        "integrations",
+        "Snowflake",
+        "Salesforce"
+      ],
+      "likely_bottleneck": "Scaling and maintaining the breadth of integrations while ensuring consistent governance and low‑latency vector search across heterogeneous finance data sources.",
+      "value_prop_pitch": "You can replace the custom integration glue with a Next.js front‑end that queries a unified vector semantic index, dramatically reducing the engineering effort to add new data sources. This also gives you instant, low‑latency search across all finance metrics, letting the team focus on insights instead of data plumbing.",
       "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Ghaziabad, IN",
-      "website": "https://interviewsparrow.ai",
-      "source_url": "https://news.ycombinator.com/item?id=50719210",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
-      "source": "hiring",
-      "score": 49,
+      "funding_stage": "seed",
+      "funding_amount": "$5M",
+      "hq": "New York",
+      "website": "",
+      "source_url": "https://dealroom.co/news/140940-cashboard-raises-5m-seed-to-build-ai-semantic-layer-for-finance/",
+      "discovered_at": "2026-12-15T00:57:14+00:00",
+      "source": "web",
+      "score": 44,
       "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "investors",
+        "website",
+        "founder",
+        "people profiles",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://interviewsparrow.ai",
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-15T00:58:13+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://dealroom.co/news/140940-cashboard-raises-5m-seed-to-build-ai-semantic-layer-for-finance/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-15T00:58:03+00:00"
+        }
+      ],
+      "people": [],
+      "edges": [
+        {
+          "src": "FINTOP Capital",
+          "rel": "invested_in",
+          "dst": "Cashboard",
+          "evidence": "seed round led by FINTOP Capital"
+        }
+      ]
+    },
+    {
+      "company_name": "Kara",
+      "core_product": "Diamond heat spreaders that attach to AI chips to dramatically improve thermal management.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the diamond‑on‑silicon bonding process while maintaining defect‑free crystal growth.",
+      "value_prop_pitch": "We can build a custom Next.js dashboard that lets your engineers visualize bonding yield in real time, cutting iteration cycles dramatically. Coupled with a vector‑semantic search over your process logs, you’ll instantly surface the root causes of thermal gaps before they hit production.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$8.2M",
+      "hq": "San Francisco",
+      "website": "https://www.karalabs.ai",
+      "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "discovered_at": "2026-12-15T00:57:14+00:00",
+      "source": "rss",
+      "score": 92,
+      "gaps": [
+        "tech stack",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.karalabs.ai",
         "emails": [
           {
-            "value": "support@interviewsparrow.ai",
-            "kind": "support",
-            "source_url": "https://interviewsparrow.ai/"
+            "value": "founders@karalabs.ai",
+            "kind": "person",
+            "source_url": "https://www.karalabs.ai/"
           }
         ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/interview-sparrow",
-          "twitter": "https://x.com/interviewsparro"
+          "linkedin": "https://www.linkedin.com/company/kara-labs"
         },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://interviewsparrow.ai/pricing"
-          },
-          {
-            "label": "Get started",
-            "url": "https://interviewsparrow.ai/signup"
-          }
-        ],
+        "contact_page": "https://www.karalabs.ai/contact",
+        "product_access": [],
         "pages_crawled": [
-          "https://interviewsparrow.ai/",
-          "https://interviewsparrow.ai/about"
+          "https://www.karalabs.ai/",
+          "https://www.karalabs.ai/contact",
+          "https://www.karalabs.ai/team",
+          "https://www.karalabs.ai/about"
         ],
-        "enriched_at": "2026-12-13T21:06:57+00:00",
+        "enriched_at": "2026-12-15T00:58:15+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50719210",
-          "roles": [
-            "Staff Software Engineer (MERN + LangChain)"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-01T18:47:32Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
+          "type": "funding",
+          "source": "rss",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Mon, 14 Dec 2026 17:00:00 +0000",
+          "seen_at": "2026-12-15T00:58:03+00:00"
         }
       ],
       "people": [
         {
-          "name": "Shivangi Jain",
+          "name": "Aarin Jhaveri",
           "role": "CEO",
-          "org": "InterviewSparrow",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/shivangi-jain-205717153",
+          "org": "Kara",
+          "evidence": "CEO Aarin Jhaveri grew up in his family’s five-generation diamond business",
+          "linkedin": "https://www.linkedin.com/in/aarin-jhaveri",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://interviewsparrow.ai/about"
+          "link_source": "search"
+        },
+        {
+          "name": "Anuveer Chadha",
+          "role": "Chief Scientific Officer",
+          "org": "Kara",
+          "evidence": "Anuveer Chadha, Kara’s chief scientific officer, looked at diamonds from the opposite end of the microscope",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Zoe Perret",
+          "role": "Partner",
+          "org": "Initialized Capital",
+          "evidence": "Initialized Capital partner Zoe Perret said in a statement backing the round",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Paul Graham",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Matt Bellamy",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Jason Miller",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         }
       ],
-      "edges": []
+      "edges": [
+        {
+          "src": "Aarin Jhaveri",
+          "rel": "founded",
+          "dst": "Kara",
+          "evidence": "CEO Aarin Jhaveri grew up in his family’s five-generation diamond business"
+        },
+        {
+          "src": "Anuveer Chadha",
+          "rel": "cofounded",
+          "dst": "Kara",
+          "evidence": "Anuveer Chadha, Kara’s chief scientific officer, looked at diamonds from the opposite end of the microscope"
+        },
+        {
+          "src": "Initialized Capital",
+          "rel": "invested_in",
+          "dst": "Kara",
+          "evidence": "The round was led by Initialized Capital"
+        },
+        {
+          "src": "Paul Graham",
+          "rel": "invested_in",
+          "dst": "Kara",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller"
+        },
+        {
+          "src": "Matt Bellamy",
+          "rel": "invested_in",
+          "dst": "Kara",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller"
+        },
+        {
+          "src": "Jason Miller",
+          "rel": "invested_in",
+          "dst": "Kara",
+          "evidence": "backing from angels Paul Graham, Matt Bellamy, and Jason Miller"
+        }
+      ]
     },
     {
-      "company_name": "Applied Physics Laboratory University of Washington",
-      "core_product": "My team at the UW Applied Physics Lab is hiring an Embedded Firmware Engineer! Come join us in the Ocean Engineering department, where we get to engineer and deploy all kinds of neat systems for oceanographic research - marine energy turbin",
+      "company_name": "Cast Insights",
+      "core_product": "An AI‑powered platform that ingests spoken audio from TV, radio, podcasts and livestreams and turns it into real‑time searchable intelligence for institutional decision‑makers.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the ingestion, transcription and semantic indexing of massive volumes of global audio in near‑real‑time.",
+      "value_prop_pitch": "You could dramatically reduce latency and scale by moving the front‑end to Next.js, giving you a fast, server‑rendered UI that can handle millions of concurrent users. Pair that with a vector‑based semantic search layer to instantly surface relevant excerpts from the ever‑growing speech corpus.",
+      "is_relevant": true,
+      "funding_stage": "pre‑seed",
+      "funding_amount": "$4.5M",
+      "hq": "San Francisco",
+      "website": "https://ephemeralintel.com",
+      "source_url": "https://www.prnewswire.com/news-releases/cast-insights-raises-4-5m-pre-seed-to-replace-forecasting-with-real-time-intelligence-from-the-worlds-ephemeral-speech-data-302832850.html",
+      "discovered_at": "2026-12-15T00:57:14+00:00",
+      "source": "web",
+      "score": 83,
+      "gaps": [
+        "tech stack",
+        "people profiles",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://ephemeralintel.com",
+        "emails": [
+          {
+            "value": "know@ephemeralintel.com",
+            "kind": "person",
+            "source_url": "https://ephemeralintel.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://ephemeralintel.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://ephemeralintel.com/",
+          "https://ephemeralintel.com/team",
+          "https://ephemeralintel.com/about",
+          "https://ephemeralintel.com/contact"
+        ],
+        "enriched_at": "2026-12-15T00:58:23+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Framer",
+            "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://www.prnewswire.com/news-releases/cast-insights-raises-4-5m-pre-seed-to-replace-forecasting-with-real-time-intelligence-from-the-worlds-ephemeral-speech-data-302832850.html",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-15T00:58:03+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Otávio Costa Miranda",
+          "role": "CEO and Co-Founder",
+          "org": "Cast Insights",
+          "evidence": "\"We've always had this strange cultural obsession with forecasting the future...\" said Otávio Costa Miranda, CEO and Co-Founder of Cast Insights.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Village Global",
+          "role": "Investor",
+          "org": "",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Otávio Costa Miranda",
+          "rel": "founded",
+          "dst": "Cast Insights",
+          "evidence": "\"We've always had this strange cultural obsession...\" said Otávio Costa Miranda, CEO and Co-Founder of Cast Insights."
+        },
+        {
+          "src": "Abstract Ventures",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        },
+        {
+          "src": "HF0",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        },
+        {
+          "src": "Village Global",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        },
+        {
+          "src": "Max Ventures",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        },
+        {
+          "src": "Embassy Ventures",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        },
+        {
+          "src": "Stratus Ventures",
+          "rel": "invested_in",
+          "dst": "Cast Insights",
+          "evidence": "The round was led by Abstract Ventures, with participation from HF0, Village Global, Max Ventures, Embassy Ventures, Stratus Ventures, and others."
+        }
+      ]
+    },
+    {
+      "company_name": "MANI",
+      "core_product": "I’m Shannon Feagin, founder of MANI. We build software that connects the machines, sensors, and systems manufacturers already use so they can add new automation with less custom integration. We’re pre-seed and turning a pilot that connected",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -809,13 +453,14 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://www.apl.washington.edu",
-      "source_url": "https://news.ycombinator.com/item?id=50718667",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50895401",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
       "source": "hiring",
-      "score": 25,
+      "score": 15,
       "gaps": [
         "funding stage",
+        "website",
         "location",
         "funding amount",
         "tech stack",
@@ -826,26 +471,158 @@
         "phone"
       ],
       "contact": {
-        "website": "https://www.apl.washington.edu",
+        "website": "",
         "emails": [],
         "phones": [],
         "socials": {},
-        "contact_page": "https://www.apl.washington.edu/contact/",
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-15T00:58:31+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50895401",
+          "roles": [
+            "Founding Software Architect",
+            "OT Cybersecurity Engineer",
+            "UX Design Fellow"
+          ],
+          "role_kinds": [
+            "founding",
+            "eng",
+            "design"
+          ],
+          "posted_at": "2026-12-14T19:24:37Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "half radiation llc",
+      "core_product": "we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fast and need an attacker-minded security engi",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50893107",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
+      "source": "hiring",
+      "score": 15,
+      "gaps": [
+        "funding stage",
+        "website",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-15T00:58:33+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50893107",
+          "roles": [
+            "offensive security",
+            "red team engineer (full-time or fractional)"
+          ],
+          "role_kinds": [
+            "other",
+            "eng"
+          ],
+          "posted_at": "2026-12-14T17:09:17Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Revieve",
+      "core_product": "Revieve builds BeautyCatalyst, the beauty commerce intelligence platform: skin diagnostics, AR try-on, product recommendations and AI advisors, used by 200+ beauty brands and retailers on five continents and served from Europe, North Americ",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.revieve.com",
+      "source_url": "https://news.ycombinator.com/item?id=50889573",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
+      "source": "hiring",
+      "score": 49,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.revieve.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/revieve",
+          "twitter": "https://x.com/revieve"
+        },
+        "contact_page": "https://www.revieve.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://www.apl.washington.edu/",
-          "https://www.apl.washington.edu/contact/",
-          "https://www.apl.washington.edu/about/",
-          "https://www.apl.washington.edu/team"
+          "https://www.revieve.com/",
+          "https://www.revieve.com/about",
+          "https://www.revieve.com/about/leadership",
+          "https://www.revieve.com/contact"
         ],
-        "enriched_at": "2026-12-13T21:07:03+00:00",
+        "enriched_at": "2026-12-15T00:58:36+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "React",
+            "category": "framework"
           }
         ]
       },
@@ -853,23 +630,79 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50718667",
+          "url": "https://news.ycombinator.com/item?id=50889573",
           "roles": [
-            "Embedded Firmware Engineer"
+            "Senior Infrastructure Engineer"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-01T18:10:14Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
+          "posted_at": "2026-12-14T13:25:11Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
         }
       ],
-      "people": [],
+      "people": [
+        {
+          "name": "Samuli Siivinen",
+          "role": "CTO & Co-Founder",
+          "org": "Revieve",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/samulisiivinen",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revieve.com/about/leadership"
+        },
+        {
+          "name": "Gavin Weigh",
+          "role": "COO & Co-Founder",
+          "org": "Revieve",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/gavin-weigh-061b6316",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revieve.com/about/leadership"
+        },
+        {
+          "name": "Sampo Parkkinen",
+          "role": "CEO & Co-Founder",
+          "org": "Revieve",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/sampo-parkkinen-b3262a6",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revieve.com/about/leadership"
+        },
+        {
+          "name": "Dean DeBiase",
+          "role": "Chairman",
+          "org": "Revieve",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/keynotespeaker",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revieve.com/about/leadership"
+        },
+        {
+          "name": "Irina Mazur",
+          "role": "Chief Commercial & Marketing Officer",
+          "org": "Revieve",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/irinamazur",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.revieve.com/about/leadership"
+        }
+      ],
       "edges": []
     },
     {
-      "company_name": "Lyra",
-      "core_product": "Lyra is building an AI-native platform to solve the problem of mission integration that exists today: a slow, expensive, and manual process of information extraction and design for satellite missions. You will work on a small, fast-paced te",
+      "company_name": "SAF Group",
+      "core_product": "SAF is a Canadian private-credit firm (founded 2014, offices in Calgary, Vancouver and Toronto, $5B+ extended across 60+ transactions). We're building an internal platform that encodes how the firm works, from origination and underwriting t",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -877,11 +710,11 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://lyraspace.co",
-      "source_url": "https://news.ycombinator.com/item?id=50718427",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "website": "https://safgroup.ca",
+      "source_url": "https://news.ycombinator.com/item?id=50717132",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
       "source": "hiring",
-      "score": 33,
+      "score": 41,
       "gaps": [
         "funding stage",
         "location",
@@ -889,53 +722,67 @@
         "tech stack",
         "founder",
         "people profiles",
-        "investors",
-        "phone"
+        "investors"
       ],
       "contact": {
-        "website": "https://lyraspace.co",
+        "website": "https://safgroup.ca",
         "emails": [
           {
-            "value": "tanmayi@lyraspace.co",
-            "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50718427"
+            "value": "info@safgroup.ca",
+            "kind": "general",
+            "source_url": "https://safgroup.ca/"
           }
         ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
+        "phones": [
+          {
+            "value": "+14039841941",
+            "kind": "main",
+            "source_url": "https://safgroup.ca/"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/safgroup"
+        },
+        "contact_page": "https://safgroup.ca/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://lyraspace.co/",
-          "https://lyraspace.co/about"
+          "https://safgroup.ca/",
+          "https://safgroup.ca/about",
+          "https://safgroup.ca/team",
+          "https://safgroup.ca/contact"
         ],
-        "enriched_at": "2026-12-13T21:07:06+00:00",
+        "enriched_at": "2026-12-15T00:58:38+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": []
+        "site_tech": [
+          {
+            "name": "Framer",
+            "category": "cms"
+          }
+        ]
       },
       "signals": [
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50718427",
+          "url": "https://news.ycombinator.com/item?id=50717132",
           "roles": [
-            "Full-Time"
+            "Software Developer"
           ],
           "role_kinds": [
-            "other"
+            "eng"
           ],
-          "posted_at": "2026-12-01T17:54:28Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
+          "posted_at": "2026-12-01T16:35:43Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Perpetual Automata",
-      "core_product": "We’re a research lab studying how AI agents behave in the most complex scenarios. Things like novel, highly sophisticated agent configurations, coordination across large swarms, and agent clusters that try to avoid discovery.",
+      "company_name": "Mastra YC'25",
+      "core_product": "Why: We’re starting to build more and more agentic features into Mastra: Trace intelligence, and we’re working on various Agent Learning features to automatically self-improve agents (Autoevals + Suggestions, Rollouts). In addition, we’ve b",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
@@ -943,85 +790,14 @@
       "funding_stage": "",
       "funding_amount": "",
       "hq": "",
-      "website": "https://perpetualautomata.com",
-      "source_url": "https://news.ycombinator.com/item?id=50718260",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
+      "website": "",
+      "source_url": "https://news.ycombinator.com/item?id=50717119",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
       "source": "hiring",
-      "score": 27,
+      "score": 15,
       "gaps": [
         "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://perpetualautomata.com",
-        "emails": [
-          {
-            "value": "careers@perpetualautomata.com",
-            "kind": "other",
-            "source_url": "https://perpetualautomata.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://perpetualautomata.com/",
-          "https://perpetualautomata.com/team"
-        ],
-        "enriched_at": "2026-12-13T21:07:08+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50718260",
-          "roles": [
-            "Research",
-            "infra",
-            "systems",
-            "GTM",
-            "ops"
-          ],
-          "role_kinds": [
-            "customer",
-            "eng",
-            "other"
-          ],
-          "posted_at": "2026-12-01T17:45:18Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "The Smyth Group",
-      "core_product": "We're looking for a senior, hands-on fullstack engineer to join a long-term client team building a logistics platform in a healthcare setting. About 80% hands-on coding and 20% mentoring and code review.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://hire.thesmythgroup.com",
-      "source_url": "https://news.ycombinator.com/item?id=50718246",
-      "discovered_at": "2026-12-13T21:05:56+00:00",
-      "source": "hiring",
-      "score": 21,
-      "gaps": [
-        "funding stage",
+        "website",
         "location",
         "funding amount",
         "tech stack",
@@ -1032,19 +808,113 @@
         "phone"
       ],
       "contact": {
-        "website": "https://hire.thesmythgroup.com",
+        "website": "",
         "emails": [],
         "phones": [],
         "socials": {},
         "contact_page": "",
         "product_access": [],
-        "pages_crawled": [
-          "https://hire.thesmythgroup.com/login?next=%2F",
-          "https://hire.thesmythgroup.com/login?next=%2Fabout",
-          "https://hire.thesmythgroup.com/login?next=%2Fcontact",
-          "https://hire.thesmythgroup.com/login?next=%2Fteam"
+        "pages_crawled": [],
+        "enriched_at": "2026-12-15T00:58:43+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "hiring",
+          "source": "hn_who_is_hiring",
+          "url": "https://news.ycombinator.com/item?id=50717119",
+          "roles": [
+            "AI Engineer"
+          ],
+          "role_kinds": [
+            "eng"
+          ],
+          "posted_at": "2026-12-01T16:35:07Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "ClearWatt",
+      "core_product": "ClearWatt helps people understand electric vehicles and make confident decisions about them. We build battery health testing, diagnostics and digital products for EV owners, car dealers and enterprise partners.",
+      "tech_stack": [],
+      "likely_bottleneck": "",
+      "value_prop_pitch": "",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://clearwatt.co.uk",
+      "source_url": "https://news.ycombinator.com/item?id=50717068",
+      "discovered_at": "2026-12-15T00:58:03+00:00",
+      "source": "hiring",
+      "score": 41,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors"
+      ],
+      "contact": {
+        "website": "https://clearwatt.co.uk",
+        "emails": [
+          {
+            "value": "sales@clearwatt.co.uk",
+            "kind": "sales",
+            "source_url": "https://clearwatt.co.uk/"
+          },
+          {
+            "value": "media@clearwatt.co.uk",
+            "kind": "press",
+            "source_url": "https://clearwatt.co.uk/contact"
+          },
+          {
+            "value": "support@clearwatt.co.uk",
+            "kind": "support",
+            "source_url": "https://clearwatt.co.uk/"
+          },
+          {
+            "value": "general@clearwatt.co.uk",
+            "kind": "person",
+            "source_url": "https://clearwatt.co.uk/contact"
+          },
+          {
+            "value": "investment@clearwatt.co.uk",
+            "kind": "person",
+            "source_url": "https://clearwatt.co.uk/contact"
+          }
         ],
-        "enriched_at": "2026-12-13T21:07:14+00:00",
+        "phones": [
+          {
+            "value": "+442039475868",
+            "kind": "main",
+            "source_url": "https://clearwatt.co.uk/contact"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/clearwatt"
+        },
+        "contact_page": "https://clearwatt.co.uk/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://clearwatt.co.uk/pricing"
+          }
+        ],
+        "pages_crawled": [
+          "https://clearwatt.co.uk/",
+          "https://clearwatt.co.uk/contact",
+          "https://clearwatt.co.uk/about"
+        ],
+        "enriched_at": "2026-12-15T00:58:47+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -1063,15 +933,15 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50718246",
+          "url": "https://news.ycombinator.com/item?id=50717068",
           "roles": [
-            "Senior Fullstack Software Engineer (React / Node.js)"
+            "Product Engineer"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-01T17:44:33Z",
-          "seen_at": "2026-12-13T21:05:56+00:00"
+          "posted_at": "2026-12-01T16:31:18Z",
+          "seen_at": "2026-12-15T00:58:03+00:00"
         }
       ],
       "people": [],
@@ -1081,76 +951,64 @@
   "diff": {
     "added": [
       {
-        "company": "Aries Global",
-        "score": 82,
+        "company": "AgentJam",
+        "score": 38,
+        "source": "launch_hn"
+      },
+      {
+        "company": "Cashboard",
+        "score": 44,
+        "source": "web"
+      },
+      {
+        "company": "Kara",
+        "score": 92,
         "source": "rss"
       },
       {
-        "company": "Stealth Health",
-        "score": 54,
-        "source": "rss"
+        "company": "Cast Insights",
+        "score": 83,
+        "source": "web"
       },
       {
-        "company": "Habi Labs",
-        "score": 25,
+        "company": "MANI",
+        "score": 15,
         "source": "hiring"
       },
       {
-        "company": "qSpark",
-        "score": 25,
+        "company": "half radiation llc",
+        "score": 15,
         "source": "hiring"
       },
       {
-        "company": "PostHog",
-        "score": 28,
-        "source": "hiring"
-      },
-      {
-        "company": "InterviewSparrow",
+        "company": "Revieve",
         "score": 49,
         "source": "hiring"
       },
       {
-        "company": "Applied Physics Laboratory University of Washington",
-        "score": 25,
+        "company": "SAF Group",
+        "score": 41,
         "source": "hiring"
       },
       {
-        "company": "Lyra",
-        "score": 33,
+        "company": "Mastra YC'25",
+        "score": 15,
         "source": "hiring"
       },
       {
-        "company": "Perpetual Automata",
-        "score": 27,
-        "source": "hiring"
-      },
-      {
-        "company": "The Smyth Group",
-        "score": 21,
+        "company": "ClearWatt",
+        "score": 41,
         "source": "hiring"
       }
     ],
-    "updated": [
-      {
-        "company": "Vector",
-        "score": 60,
-        "score_before": 50,
-        "source": "web"
-      },
-      {
-        "company": "Vector",
-        "score": 50,
-        "score_before": 50,
-        "source": "web"
-      },
-      {
-        "company": "Vector",
-        "score": 38,
-        "score_before": 50,
-        "source": "web"
-      }
-    ]
+    "updated": []
   },
-  "watchlist_hits": []
+  "watchlist_hits": [
+    {
+      "company": "Cashboard",
+      "why": [
+        "keyword: vector search"
+      ]
+    }
+  ]
 }
