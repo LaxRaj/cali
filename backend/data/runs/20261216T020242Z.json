@@ -1,0 +1,620 @@
+{
+  "run_id": "20261216T020242Z",
+  "started_at": "2026-12-16T02:02:42+00:00",
+  "duration_s": 177.7,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 251,
+    "selected": 11,
+    "crawled": 8,
+    "extracted": 6,
+    "relevant": 6,
+    "valid": 6
+  },
+  "tokens": 19789,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "rss": 50,
+    "hn": 35,
+    "hiring": 120,
+    "edgar": 4,
+    "web": 30
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round July 2026",
+      "Series A round for developer tooling startup building vector search API for Next.js apps",
+      "seed funding announced for retrieval-augmented generation startup targeting web app developers",
+      "founder interview with startup creating RAG engine for data-heavy SaaS products July 2026",
+      "venture capital invests in early-stage search infrastructure startup using hybrid vector DB"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG engine",
+      "vector DB",
+      "developer tooling",
+      "search infrastructure"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 32,
+        "accepted": 26,
+        "score_sum": 2115,
+        "yield": 0.812,
+        "avg_score": 81.3
+      },
+      "edgar": {
+        "crawled": 25,
+        "accepted": 6,
+        "score_sum": 398,
+        "yield": 0.24,
+        "avg_score": 66.3
+      },
+      "yc": {
+        "crawled": 14,
+        "accepted": 14,
+        "score_sum": 864,
+        "yield": 1.0,
+        "avg_score": 61.7
+      },
+      "hiring": {
+        "crawled": 104,
+        "accepted": 103,
+        "score_sum": 3238,
+        "yield": 0.99,
+        "avg_score": 31.4
+      },
+      "web": {
+        "crawled": 18,
+        "accepted": 17,
+        "score_sum": 1236,
+        "yield": 0.944,
+        "avg_score": 72.7
+      },
+      "hn": {
+        "crawled": 4,
+        "accepted": 1,
+        "score_sum": 27,
+        "yield": 0.25,
+        "avg_score": 27.0
+      },
+      "launch_hn": {
+        "crawled": 1,
+        "accepted": 1,
+        "score_sum": 38,
+        "yield": 1.0,
+        "avg_score": 38.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 3,
+      "web": 3,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 83,
+    "fallbacks": 0,
+    "avg_latency_ms": 53.3,
+    "jev_input_tokens": 39750,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-16T02:02:42+00:00",
+      "offset_s": 0.0,
+      "duration_s": 12.55,
+      "status": "ok",
+      "counts": {
+        "candidates": 251,
+        "src_hn": 34,
+        "src_launch_hn": 1,
+        "src_rss": 50,
+        "src_yc": 12,
+        "src_web": 30,
+        "src_edgar": 4,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-16T02:02:54+00:00",
+      "offset_s": 12.55,
+      "duration_s": 4.1,
+      "status": "ok",
+      "counts": {
+        "in": 251,
+        "selected": 11,
+        "hiring_lane": 5,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 3, 'web': 3, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-16T02:02:58+00:00",
+      "offset_s": 16.65,
+      "duration_s": 10.0,
+      "status": "ok",
+      "counts": {
+        "requested": 11,
+        "crawled": 8
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-16T02:03:08+00:00",
+      "offset_s": 26.65,
+      "duration_s": 65.52,
+      "status": "ok",
+      "counts": {
+        "extracted": 6,
+        "relevant": 6,
+        "valid": 6
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-16T02:04:14+00:00",
+      "offset_s": 92.17,
+      "duration_s": 77.72,
+      "status": "ok",
+      "counts": {
+        "startups": 11,
+        "websites": 11,
+        "emails": 12,
+        "phones": 2
+      },
+      "notes": [
+        "structured data: 1 people",
+        "team llm: 3 people proposed, 3 grounded",
+        "team page: +1 people, +2 edges",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "structured data: 2 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "structured data: 3 people",
+        "crawl failed"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-16T02:05:32+00:00",
+      "offset_s": 169.89,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 54
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-16T02:05:32+00:00",
+      "offset_s": 169.89,
+      "duration_s": 4.39,
+      "status": "ok",
+      "counts": {
+        "startups": 11,
+        "people": 17,
+        "edges": 27
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.45,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 50,
+      "seconds": 1.99,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 35,
+      "seconds": 3.62,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 4.57,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 4,
+      "seconds": 9.69,
+      "error": ""
+    },
+    "web": {
+      "candidates": 30,
+      "seconds": 12.55,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 14863,
+    "completion_tokens": 4926,
+    "total_tokens": 19789,
+    "calls": 9,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 10971,
+        "completion_tokens": 4526,
+        "total_tokens": 15497,
+        "calls": 6
+      },
+      "team": {
+        "prompt_tokens": 3892,
+        "completion_tokens": 400,
+        "total_tokens": 4292,
+        "calls": 3
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 14863,
+        "completion_tokens": 4926,
+        "total_tokens": 19789,
+        "calls": 9
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 14863,
+        "completion_tokens": 4926,
+        "total_tokens": 19789,
+        "calls": 9
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 251,
+    "crawled": 8,
+    "extracted": 6,
+    "relevant": 6,
+    "valid": 6,
+    "sources": {
+      "rss": 3,
+      "web": 1,
+      "yc": 2
+    },
+    "people": 17,
+    "edges": 27,
+    "dropped_ungrounded": 0,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 10,
+    "with_website": 11,
+    "with_email": 6,
+    "with_phone": 2,
+    "people_linked": 8,
+    "avg_score": 54.7,
+    "qualified": 3,
+    "avg_qualified_score": 84.0,
+    "issues": {
+      "warn: empty tech_stack": 1,
+      "extraction error": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "mjanssen.nl/devbeacon"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Freebuff",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "rss",
+      "people": 4,
+      "edges": 7,
+      "score": 92,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://freebuff.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Waatr",
+      "url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
+      "source": "rss",
+      "people": 2,
+      "edges": 2,
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://waatr.ai",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "ChatFeatured",
+      "url": "https://www.wamda.com/2026/07/venture-partners-backs-chatfeatured-2-million-pre-seed-round",
+      "source": "web",
+      "people": 5,
+      "edges": 5,
+      "score": 88,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://chatfeatured.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "HarnessRouter",
+      "url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
+      "source": "yc",
+      "people": 2,
+      "edges": 4,
+      "score": 72,
+      "gaps": [
+        "location",
+        "funding amount",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://harnessrouter.ai",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Halter",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "rss",
+      "people": 0,
+      "edges": 7,
+      "score": 65,
+      "gaps": [
+        "funding stage",
+        "founder",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://www.halterhq.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "Trellus",
+      "url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
+      "source": "yc",
+      "people": 1,
+      "edges": 1,
+      "score": 62,
+      "gaps": [
+        "location",
+        "funding amount",
+        "investors",
+        "email"
+      ],
+      "website": "https://www.trellus.ai",
+      "emails": 0,
+      "phones": 1
+    },
+    {
+      "company": "New Lantern",
+      "url": "https://newlantern.ai",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://newlantern.ai",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Starloom AI",
+      "url": "https://starloomai.com/careers",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 30,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://starloomai.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Affiliate Group",
+      "url": "https://news.ycombinator.com/item?id=50904562",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 21,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "http://www.affiliategroup.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "aboutGolf",
+      "url": "https://www.aboutgolf.com",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors"
+      ],
+      "website": "https://www.aboutgolf.com",
+      "emails": 5,
+      "phones": 1
+    },
+    {
+      "company": "InstaSupply",
+      "url": "https://instasupply.ca",
+      "source": "hiring",
+      "people": 0,
+      "edges": 0,
+      "score": 40,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://instasupply.ca",
+      "emails": 2,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2159155/000215915526000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2169466/000216946626000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://venturebeat.com/technology/contextual-ai-launches-agent-composer-to-turn-enterprise-rag-into-production",
+      "source": "web",
+      "reasons": [
+        "extraction error"
+      ]
+    }
+  ],
+  "errors": [
+    "extract failed https://venturebeat.com/technology/contextual-ai-launches-agent-composer-to-turn-enterprise-rag-into-production: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m5bf9z41exwbn31jnvk60sb3` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5100, Requested 2993. Please try again in 697.5ms. Need more "
+  ],
+  "diff": {
+    "added": [
+      {
+        "company": "Freebuff",
+        "score": 92,
+        "source": "rss"
+      },
+      {
+        "company": "Waatr",
+        "score": 44,
+        "source": "rss"
+      },
+      {
+        "company": "ChatFeatured",
+        "score": 88,
+        "source": "web"
+      },
+      {
+        "company": "HarnessRouter",
+        "score": 72,
+        "source": "yc"
+      },
+      {
+        "company": "Halter",
+        "score": 65,
+        "source": "rss"
+      },
+      {
+        "company": "Trellus",
+        "score": 62,
+        "source": "yc"
+      },
+      {
+        "company": "New Lantern",
+        "score": 44,
+        "source": "hiring"
+      },
+      {
+        "company": "Starloom AI",
+        "score": 30,
+        "source": "hiring"
+      },
+      {
+        "company": "Affiliate Group",
+        "score": 21,
+        "source": "hiring"
+      },
+      {
+        "company": "aboutGolf",
+        "score": 44,
+        "source": "hiring"
+      },
+      {
+        "company": "InstaSupply",
+        "score": 40,
+        "source": "hiring"
+      }
+    ],
+    "updated": []
+  }
+}
