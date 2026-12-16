@@ -1,497 +1,85 @@
 {
-  "generated_at": "2026-12-16T02:05:32+00:00",
+  "generated_at": "2026-12-16T16:53:34+00:00",
   "findings": [
     {
-      "company_name": "Freebuff",
-      "core_product": "An ad-supported AI assistant and coding agent that provides unlimited AI usage via ads.",
+      "company_name": "Tinfoil, Inc.",
+      "core_product": "An AI cloud platform that provides private, verifiable computation for chat, inference, containers, and agent workloads.",
       "tech_stack": [
-        "DeepSeek V4",
-        "open source models",
-        "Vercel"
+        "Docker",
+        "OpenAI‑compatible API",
+        "secure enclaves"
       ],
-      "likely_bottleneck": "Scaling ad targeting and model inference cost while maintaining low latency.",
-      "value_prop_pitch": "You can offload ad targeting and personalization to a Next.js edge runtime backed by vector semantic search, dramatically reducing latency and server load. This lets you serve relevant ads instantly while keeping inference costs low.",
+      "likely_bottleneck": "Scaling secure‑enclave compute while maintaining low latency for interactive AI workloads",
+      "value_prop_pitch": "You could offload the enclave orchestration to a Next.js front‑end that pre‑fetches and caches vector embeddings, dramatically cutting round‑trip latency. Then a semantic search layer would let you route each request to the smallest possible enclave, saving compute and cost.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$15M",
-      "hq": "San Francisco",
-      "website": "https://freebuff.com",
-      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "rss",
-      "score": 92,
+      "funding_stage": "seed",
+      "funding_amount": "$12.48M",
+      "hq": "San Francisco, California",
+      "website": "https://tinfoil.sh",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
+      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "source": "edgar",
+      "score": 80,
       "gaps": [
-        "phone"
+        "investors"
       ],
       "contact": {
-        "website": "https://freebuff.com",
+        "website": "https://tinfoil.sh",
         "emails": [
           {
-            "value": "team@freebuff.com",
+            "value": "contact@tinfoil.sh",
             "kind": "general",
-            "source_url": "https://freebuff.com/web/contact"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "twitter": "https://x.com/FreebuffHQ"
-        },
-        "contact_page": "https://freebuff.com/web/contact",
-        "product_access": [
-          {
-            "label": "Docs How every part works",
-            "url": "https://freebuff.com/docs"
-          }
-        ],
-        "pages_crawled": [
-          "https://freebuff.com/",
-          "https://freebuff.com/team",
-          "https://freebuff.com/about",
-          "https://freebuff.com/web/contact"
-        ],
-        "enriched_at": "2026-12-16T02:04:18+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
+            "source_url": "https://tinfoil.sh/"
           },
           {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Tue, 15 Dec 2026 14:00:00 +0000",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "James Grugett",
-          "role": "Co-founder & CEO",
-          "org": "Freebuff",
-          "evidence": "Freebuff co‑founder and CEO James Grugett says",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Dawson Chen",
-          "role": "Co-founder",
-          "org": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park",
-          "linkedin": "https://www.linkedin.com/in/dawson-chen-letterbook",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Josh Park",
-          "role": "Co-founder & CTO",
-          "org": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Sam Park",
-          "role": "Co-founder",
-          "org": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park",
-          "linkedin": "https://www.linkedin.com/in/samuelkpark",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "James Grugett",
-          "rel": "founded",
-          "dst": "Freebuff",
-          "evidence": "Freebuff co‑founder and CEO James Grugett says"
-        },
-        {
-          "src": "Dawson Chen",
-          "rel": "founded",
-          "dst": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park"
-        },
-        {
-          "src": "Josh Park",
-          "rel": "founded",
-          "dst": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park"
-        },
-        {
-          "src": "Sam Park",
-          "rel": "founded",
-          "dst": "Freebuff",
-          "evidence": "Grugett is joined by co‑founders Dawson Chen, Josh Park (CTO), and Sam Park"
-        },
-        {
-          "src": "Standard Capital",
-          "rel": "invested_in",
-          "dst": "Freebuff",
-          "evidence": "backed by Standard Capital, Y Combinator, and Vercel"
-        },
-        {
-          "src": "Y Combinator",
-          "rel": "invested_in",
-          "dst": "Freebuff",
-          "evidence": "backed by Standard Capital, Y Combinator, and Vercel"
-        },
-        {
-          "src": "Vercel",
-          "rel": "invested_in",
-          "dst": "Freebuff",
-          "evidence": "backed by Standard Capital, Y Combinator, and Vercel"
-        }
-      ]
-    },
-    {
-      "company_name": "Waatr",
-      "core_product": "An AI‑powered platform that helps enterprise sales teams identify and prioritize the right buyers with a human‑touch outreach process.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the proprietary AI matching and data enrichment pipeline to serve large B2B accounts in real‑time.",
-      "value_prop_pitch": "You should offload your prospect‑matching pipeline to a Next.js front‑end backed by a vector semantic search layer, which will let you serve personalized buyer recommendations at millisecond latency. This will eliminate the data‑retrieval bottleneck and let your revenue engineers focus on high‑value outreach.",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Toronto, Canada",
-      "website": "https://waatr.ai",
-      "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "rss",
-      "score": 44,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://waatr.ai",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://waatr.ai/",
-          "https://waatr.ai/team/"
-        ],
-        "enriched_at": "2026-12-16T02:04:33+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "WordPress",
-            "category": "cms"
+            "value": "work@tinfoil.sh",
+            "kind": "person",
+            "source_url": "https://tinfoil.sh/contact"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "rss",
-          "url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Tue, 15 Dec 2026 11:00:00 +0000",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Josh Mal",
-          "role": "CEO & Co‑founder",
-          "org": "Waatr",
-          "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-          "linkedin": "https://www.linkedin.com/in/josh-mal",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "James Baskin",
-          "role": "Co‑founder",
-          "org": "Waatr",
-          "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Sarah Karsh",
-          "role": "",
-          "org": "Waatr",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://waatr.ai/team/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Josh Mal",
-          "rel": "founded",
-          "dst": "Waatr",
-          "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin."
-        },
-        {
-          "src": "James Baskin",
-          "rel": "cofounded",
-          "dst": "Waatr",
-          "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin."
-        }
-      ]
-    },
-    {
-      "company_name": "ChatFeatured",
-      "core_product": "An AI-powered Answer Engine Optimisation (AEO) platform that helps brands improve visibility across AI search platforms by identifying citation gaps and automating content creation.",
-      "tech_stack": [
-        "Python",
-        "LLM",
-        "vector search"
-      ],
-      "likely_bottleneck": "Scaling autonomous AI agents that continuously monitor and optimise AI search visibility for many brands.",
-      "value_prop_pitch": "I can build a Next.js front‑end that surfaces real‑time AEO insights while leveraging a vector‑based semantic search layer to instantly match content gaps. This will let your autonomous agents focus on optimisation logic instead of building custom retrieval infrastructure.",
-      "is_relevant": true,
-      "funding_stage": "pre-Seed",
-      "funding_amount": "$2 million",
-      "hq": "Canada",
-      "website": "https://chatfeatured.com",
-      "source_url": "https://www.wamda.com/2026/07/venture-partners-backs-chatfeatured-2-million-pre-seed-round",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "web",
-      "score": 88,
-      "gaps": [
-        "phone"
-      ],
-      "contact": {
-        "website": "https://chatfeatured.com",
-        "emails": [
-          {
-            "value": "sales@chatfeatured.com",
-            "kind": "sales",
-            "source_url": "https://chatfeatured.com/"
-          },
-          {
-            "value": "careers@chatfeatured.com",
+            "value": "legal@tinfoil.sh",
             "kind": "other",
-            "source_url": "https://chatfeatured.com/about"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/chatfeatured"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://chatfeatured.com/pricing"
+            "source_url": "https://tinfoil.sh/contact"
           },
           {
-            "label": "Start Free Trial",
-            "url": "https://chatfeatured.com/login?signup=true"
-          },
-          {
-            "label": "Documentation",
-            "url": "https://docs.chatfeatured.com/"
+            "value": "security@tinfoil.sh",
+            "kind": "other",
+            "source_url": "https://tinfoil.sh/contact"
           }
         ],
-        "pages_crawled": [
-          "https://chatfeatured.com/",
-          "https://chatfeatured.com/about"
-        ],
-        "enriched_at": "2026-12-16T02:04:44+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
+        "phones": [
           {
-            "name": "React",
-            "category": "framework"
+            "value": "+17076562728",
+            "kind": "main",
+            "source_url": "https://tinfoil.sh/contact"
           }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://www.wamda.com/2026/07/venture-partners-backs-chatfeatured-2-million-pre-seed-round",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Farris Nasr",
-          "role": "Founder",
-          "org": "ChatFeatured",
-          "evidence": "Founded in 2026 by Farris Nasr and Nithiiyan Skhanthan, ChatFeatured develops an AI search optimisation...",
-          "linkedin": "https://www.linkedin.com/in/farrisnasr",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Nithiiyan Skhanthan",
-          "role": "Co‑founder",
-          "org": "ChatFeatured",
-          "evidence": "Founded in 2026 by Farris Nasr and Nithiiyan Skhanthan, ChatFeatured develops an AI search optimisation...",
-          "linkedin": "https://www.linkedin.com/in/nithiiyan-skhanthan",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Ryan Nahas",
-          "role": "Founding Head of Growth",
-          "org": "ChatFeatured",
-          "evidence": "Ryan Nahas\nFounding Head of Growth",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Farris Nasr",
-          "rel": "founded",
-          "dst": "ChatFeatured",
-          "evidence": "Founded in 2026 by Farris Nasr and Nithiiyan Skhanthan, ChatFeatured develops..."
-        },
-        {
-          "src": "Nithiiyan Skhanthan",
-          "rel": "cofounded",
-          "dst": "ChatFeatured",
-          "evidence": "Founded in 2026 by Farris Nasr and Nithiiyan Skhanthan, ChatFeatured develops..."
-        },
-        {
-          "src": "Storytime Capital",
-          "rel": "invested_in",
-          "dst": "ChatFeatured",
-          "evidence": "The round was led by Storytime Capital, with participation from Garage Capital and BY Venture Partners..."
-        },
-        {
-          "src": "Garage Capital",
-          "rel": "invested_in",
-          "dst": "ChatFeatured",
-          "evidence": "The round was led by Storytime Capital, with participation from Garage Capital and BY Venture Partners..."
-        },
-        {
-          "src": "BY Venture Partners",
-          "rel": "invested_in",
-          "dst": "ChatFeatured",
-          "evidence": "BY Venture Partners has participated in an oversubscribed $2 million pre‑Seed round..."
-        },
-        {
-          "src": "Ryan Nahas",
-          "rel": "works_at",
-          "dst": "ChatFeatured",
-          "evidence": "Ryan Nahas\nFounding Head of Growth"
-        }
-      ]
-    },
-    {
-      "company_name": "HarnessRouter",
-      "core_product": "MeMoon provides a long‑term memory service that lets AI agents recall and update factual context across multiple harnesses.",
-      "tech_stack": [
-        "Gremlin++",
-        "Apache-2.0",
-        "vector search"
-      ],
-      "likely_bottleneck": "efficiently scaling vector‑semantic search over ever‑growing, multi‑tenant graph histories",
-      "value_prop_pitch": "I can refactor your memory API with a Next.js front‑end that streams vector embeddings directly to a managed vector store, eliminating latency spikes as history grows. Then I’ll add a semantic search layer that pre‑filters graph hops, so your agents get the right facts instantly without overloading the backend.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://harnessrouter.ai",
-      "source_url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "yc",
-      "score": 72,
-      "gaps": [
-        "location",
-        "funding amount",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://harnessrouter.ai",
-        "emails": [],
-        "phones": [],
+        ],
         "socials": {
-          "github": "https://github.com/HarnessRouter",
-          "linkedin": "https://www.linkedin.com/company/harnessrouter",
-          "twitter": "https://x.com/HARNESSROUTER"
+          "github": "https://github.com/tinfoilsh",
+          "twitter": "https://x.com/TinfoilAI",
+          "linkedin": "https://www.linkedin.com/company/94894201"
         },
-        "contact_page": "https://harnessrouter.ai/contact",
+        "contact_page": "https://tinfoil.sh/contact",
         "product_access": [
           {
-            "label": "Pricing",
-            "url": "https://harnessrouter.ai/pricing"
+            "label": "Get Started",
+            "url": "https://dash.tinfoil.sh"
           },
           {
             "label": "Docs",
-            "url": "https://harnessrouter.ai/docs"
+            "url": "https://docs.tinfoil.sh"
           },
           {
-            "label": "Start building",
-            "url": "https://app.harnessrouter.ai/start"
+            "label": "Pricing",
+            "url": "https://tinfoil.sh/pricing"
           }
         ],
         "pages_crawled": [
-          "https://harnessrouter.ai/",
-          "https://harnessrouter.ai/about",
-          "https://harnessrouter.ai/team",
-          "https://harnessrouter.ai/contact"
+          "https://tinfoil.sh/",
+          "https://tinfoil.sh/contact",
+          "https://tinfoil.sh/company"
         ],
-        "enriched_at": "2026-12-16T02:04:54+00:00",
+        "enriched_at": "2026-12-16T16:52:51+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -501,12 +89,12 @@
             "category": "framework"
           },
           {
-            "name": "Google Analytics",
+            "name": "Plausible",
             "category": "analytics"
           },
           {
-            "name": "Calendly",
-            "category": "scheduling"
+            "name": "Vercel",
+            "category": "hosting"
           },
           {
             "name": "React",
@@ -516,454 +104,116 @@
       },
       "signals": [
         {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Kuanze Ma",
-          "role": "Co‑founder",
-          "org": "HarnessRouter",
-          "evidence": "**Kuanze Ma, Co-founder** Kuanze is a four‑time founder focused on human–AI systems…",
-          "linkedin": "https://www.linkedin.com/in/kuanzema",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Richard Song",
-          "role": "Co‑founder",
-          "org": "HarnessRouter",
-          "evidence": "**Richard Song, Co-founder** Richard has over a decade of experience building large‑scale systems…",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Kuanze Ma",
-          "rel": "cofounded",
-          "dst": "HarnessRouter",
-          "evidence": "**Kuanze Ma, Co‑founder**"
-        },
-        {
-          "src": "Richard Song",
-          "rel": "cofounded",
-          "dst": "HarnessRouter",
-          "evidence": "**Richard Song, Co‑founder**"
-        },
-        {
-          "src": "Richard Song",
-          "rel": "previously_at",
-          "dst": "TigerGraph",
-          "evidence": "Previously, he was a Senior Director at TigerGraph"
-        },
-        {
-          "src": "Richard Song",
-          "rel": "previously_at",
-          "dst": "Meta",
-          "evidence": "Senior Software Engineer at Meta"
-        }
-      ]
-    },
-    {
-      "company_name": "Halter",
-      "core_product": "Solar‑powered, satellite‑connected smart collars that let ranchers virtually fence, track and move their herds from a smartphone",
-      "tech_stack": [
-        "IoT",
-        "satellite communication",
-        "mobile app",
-        "AI"
-      ],
-      "likely_bottleneck": "scaling real‑time data ingestion and analytics from millions of collars",
-      "value_prop_pitch": "I can help you build a scalable Next.js dashboard that aggregates real‑time collar data with low latency. Coupled with vector semantic search, you’ll instantly surface insights across millions of animals.",
-      "is_relevant": true,
-      "funding_stage": "Series F",
-      "funding_amount": "$255M",
-      "hq": "New Zealand",
-      "website": "https://www.halterhq.com",
-      "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "rss",
-      "score": 65,
-      "gaps": [
-        "funding stage",
-        "founder",
-        "people profiles",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.halterhq.com",
-        "emails": [
-          {
-            "value": "media@halter.co.nz",
-            "kind": "press",
-            "source_url": "https://www.halterhq.com/contact"
-          },
-          {
-            "value": "recruitment@halter.co.nz",
-            "kind": "person",
-            "source_url": "https://www.halterhq.com/contact"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/halter-limited"
-        },
-        "contact_page": "https://www.halterhq.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.halterhq.com/",
-          "https://www.halterhq.com/about",
-          "https://www.halterhq.com/contact"
-        ],
-        "enriched_at": "2026-12-16T02:05:03+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Webflow",
-            "category": "cms"
-          },
-          {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
           "type": "funding",
-          "source": "rss",
-          "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 15 Dec 2026 19:09:00 +0000",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [],
-      "edges": [
-        {
-          "src": "Blackbird",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "ICONIQ",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "DST Global",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "Skip Capital",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "BOND",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "Founders Fund",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        },
-        {
-          "src": "Icehouse Ventures",
-          "rel": "invested_in",
-          "dst": "Halter",
-          "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures"
-        }
-      ]
-    },
-    {
-      "company_name": "Trellus",
-      "core_product": "A parallel dialer SDK and Chrome extension that adds context to phone links and enables power/parallel dialing for custom CRMs.",
-      "tech_stack": [
-        "JavaScript",
-        "Chrome Extension",
-        "HTML",
-        "JSON"
-      ],
-      "likely_bottleneck": "Scaling real‑time call handling and queue management in the JavaScript SDK.",
-      "value_prop_pitch": "I can build a Next.js dashboard that indexes call metadata with vector semantic search to instantly surface the right contact context, reducing latency in your parallel dialing queue. This will let your SDK retrieve enriched information in milliseconds, eliminating bottlenecks in real‑time call routing.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.trellus.ai",
-      "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
-      "discovered_at": "2026-12-16T02:03:08+00:00",
-      "source": "yc",
-      "score": 62,
-      "gaps": [
-        "location",
-        "funding amount",
-        "investors",
-        "email"
-      ],
-      "contact": {
-        "website": "https://www.trellus.ai",
-        "emails": [],
-        "phones": [
-          {
-            "value": "+17815162324",
-            "kind": "main",
-            "source_url": "https://www.trellus.ai/"
-          }
-        ],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/trytrellus",
-          "twitter": "https://x.com/trellusai"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.trellus.ai/pricing"
-          },
-          {
-            "label": "Try the interactive tour",
-            "url": "https://www.trellus.ai/"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.trellus.ai/",
-          "https://www.trellus.ai/about-us",
-          "https://www.trellus.ai/founders"
-        ],
-        "enriched_at": "2026-12-16T02:05:07+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Webflow",
-            "category": "cms"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-16T02:04:14+00:00"
+          "posted_at": "2026-12-16T10:14:39-05:00",
+          "seen_at": "2026-12-16T16:52:48+00:00"
         }
       ],
       "people": [
         {
-          "name": "Ajinkya Nene",
-          "role": "co‑founder",
-          "org": "Trellus",
-          "evidence": "Hey YC! I’m Ajinkya, co‑founder of Trellus (W22).",
-          "linkedin": "https://www.linkedin.com/in/ajinkya-nene-6200b871",
+          "name": "Tanya Verma",
+          "role": "CEO, Executive Officer, Director",
+          "org": "Tinfoil, Inc.",
+          "evidence": "Signed by Tanya Verma, CEO.",
+          "linkedin": "https://www.linkedin.com/in/tanya-verma-130a23124",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://www.trellus.ai/about-us"
+          "link_source": "https://tinfoil.sh/company"
         },
         {
-          "name": "Craig Bonnoit",
+          "name": "Alexandre Servan‑Schreiber",
+          "role": "Executive Officer, Director",
+          "org": "Tinfoil, Inc.",
+          "evidence": "Alexandre Servan‑Schreiber — Executive Officer, Director",
+          "linkedin": "https://www.linkedin.com/in/sacha-servan-schreiber-308341305",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://tinfoil.sh/company"
+        },
+        {
+          "name": "Jules Drean",
+          "role": "Executive Officer, Director",
+          "org": "Tinfoil, Inc.",
+          "evidence": "Jules Drean — Executive Officer, Director",
+          "linkedin": "https://www.linkedin.com/in/jdrean",
+          "twitter": "https://x.com/julesdrean",
+          "github": "https://github.com/jdrean",
+          "homepage": "https://tinfoil.sh",
+          "link_source": "https://tinfoil.sh/company"
+        },
+        {
+          "name": "Sacha Servan-Schreiber",
           "role": "",
-          "org": "Trellus",
+          "org": "Tinfoil, Inc.",
           "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/craig-bonnoit",
+          "linkedin": "https://www.linkedin.com/in/sacha-servan-schreiber-308341305",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://www.trellus.ai/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Ajinkya Nene",
-          "rel": "founded",
-          "dst": "Trellus",
-          "evidence": "Hey YC! I’m Ajinkya, co‑founder of Trellus (W22)."
-        }
-      ]
-    },
-    {
-      "company_name": "New Lantern",
-      "core_product": "New Lantern is a Series B company building software for radiologists, the doctors who read X-rays, CT scans and MRIs. We replace their old, separate tools with one fast workspace, with AI that helps write reports. We just announced our $55M",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://newlantern.ai",
-      "source_url": "https://news.ycombinator.com/item?id=50911461",
-      "discovered_at": "2026-12-16T02:04:14+00:00",
-      "source": "hiring",
-      "score": 44,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://newlantern.ai",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/new-lantern"
-        },
-        "contact_page": "https://newlantern.ai/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://newlantern.ai/",
-          "https://newlantern.ai/about",
-          "https://newlantern.ai/team",
-          "https://newlantern.ai/contact"
-        ],
-        "enriched_at": "2026-12-16T02:05:10+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Framer",
-            "category": "cms"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50911461",
-          "roles": [
-            "Infrastructure",
-            "Platform Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-15T22:05:31Z",
-          "seen_at": "2026-12-16T02:04:14+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Dr. David Shulman, M.D.",
-          "role": "President, Radiologist at Southern Radiology Ventures",
-          "org": "New Lantern",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://newlantern.ai/"
-        },
-        {
-          "name": "Dr. Varun Chowdhary, MD., MBA",
-          "role": "Radiologist at Main Street Radiology",
-          "org": "New Lantern",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://newlantern.ai/"
-        },
-        {
-          "name": "Dr. Alexander J. Craft, D.O., M.S.",
-          "role": "Musculoskeletal Radiologist and Executive Board Partner at Radiology Associates, LLP",
-          "org": "New Lantern",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://newlantern.ai/"
+          "link_source": "https://tinfoil.sh/"
         }
       ],
       "edges": []
     },
     {
-      "company_name": "Starloom AI",
-      "core_product": "Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration breaks silently: records go missing, get written twice, or land wrong in",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "company_name": "Edelbyte",
+      "core_product": "A unified data platform that consolidates search, analytics, vector, graph and geospatial workloads into a single service for AI agents and enterprise applications.",
+      "tech_stack": [
+        "Apache Iceberg",
+        "Parquet",
+        "S3",
+        "Kafka",
+        "PostgreSQL",
+        "MySQL",
+        "Claude",
+        "Codex",
+        "Grafana",
+        "Tableau",
+        "Jupyter"
+      ],
+      "likely_bottleneck": "efficiently scaling vector‑semantic search and query latency across petabyte‑scale datasets while maintaining low‑cost usage‑based pricing",
+      "value_prop_pitch": "We can build a Next.js front‑end that surfaces your vector‑semantic search results instantly, letting developers prototype agent‑driven queries without waiting on backend latency. Coupled with a managed vector index layer, you’ll eliminate the scaling bottleneck and keep millisecond response times even at petabyte scale.",
       "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
+      "funding_stage": "Series A",
+      "funding_amount": "$70M",
       "hq": "",
-      "website": "https://starloomai.com",
-      "source_url": "https://news.ycombinator.com/item?id=50905278",
-      "discovered_at": "2026-12-16T02:04:14+00:00",
-      "source": "hiring",
-      "score": 30,
+      "website": "https://edelbyte.io",
+      "source_url": "https://www.unite.ai/edelbyte-raises-70m-to-build-data-infrastructure-for-ai-agents/",
+      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "source": "web",
+      "score": 85,
       "gaps": [
-        "funding stage",
         "location",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://starloomai.com",
-        "emails": [
+        "website": "https://edelbyte.io",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/edelbyte-io",
+          "twitter": "https://x.com/edelbyte_io"
+        },
+        "contact_page": "https://edelbyte.io/contact",
+        "product_access": [
           {
-            "value": "hello@starloomai.com",
-            "kind": "general",
-            "source_url": "https://starloomai.com/"
+            "label": "Pricing",
+            "url": "https://edelbyte.io/pricing"
           }
         ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
         "pages_crawled": [
-          "https://starloomai.com/"
+          "https://edelbyte.io/",
+          "https://edelbyte.io/contact",
+          "https://edelbyte.io/about"
         ],
-        "enriched_at": "2026-12-16T02:05:17+00:00",
+        "enriched_at": "2026-12-16T16:52:56+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -971,42 +221,157 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50905278",
-          "roles": [
-            "Founding Backend Engineer (Go)",
-            "Founding AI Engineer"
-          ],
-          "role_kinds": [
-            "founding"
-          ],
-          "posted_at": "2026-12-15T14:24:12Z",
-          "seen_at": "2026-12-16T02:04:14+00:00"
+          "type": "funding",
+          "source": "web",
+          "url": "https://www.unite.ai/edelbyte-raises-70m-to-build-data-infrastructure-for-ai-agents/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-16T16:52:48+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Avner Aharoni",
+          "role": "CEO",
+          "org": "Edelbyte",
+          "evidence": "CEO Avner Aharoni",
+          "linkedin": "https://www.linkedin.com/in/avner-aharoni",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Evgeney Ryzhyk",
+          "role": "CTO",
+          "org": "Edelbyte",
+          "evidence": "CTO Evgeney Ryzhyk",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Alexander Sloutsky",
+          "role": "VP Engineering",
+          "org": "Edelbyte",
+          "evidence": "VP Engineering Alexander Sloutsky",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Yoni Leibowitz",
+          "role": "VP Platform Engineering",
+          "org": "Edelbyte",
+          "evidence": "VP Platform Engineering Yoni Leibowitz",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Bogomil Balkansky",
+          "role": "Partner",
+          "org": "Sequoia",
+          "evidence": "Sequoia partner Bogomil Balkansky described the demand Edelbyte is targeting",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Avner Aharoni",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "CEO Avner Aharoni"
+        },
+        {
+          "src": "Evgeney Ryzhyk",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "CTO Evgeney Ryzhyk"
+        },
+        {
+          "src": "Alexander Sloutsky",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "VP Engineering Alexander Sloutsky"
+        },
+        {
+          "src": "Yoni Leibowitz",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "VP Platform Engineering Yoni Leibowitz"
+        },
+        {
+          "src": "Avner Aharoni",
+          "rel": "previously_at",
+          "dst": "Microsoft",
+          "evidence": "All four are former Microsoft data‑infrastructure experts"
+        },
+        {
+          "src": "Evgeney Ryzhyk",
+          "rel": "previously_at",
+          "dst": "Microsoft",
+          "evidence": "All four are former Microsoft data‑infrastructure experts"
+        },
+        {
+          "src": "Alexander Sloutsky",
+          "rel": "previously_at",
+          "dst": "Microsoft",
+          "evidence": "All four are former Microsoft data‑infrastructure experts"
+        },
+        {
+          "src": "Yoni Leibowitz",
+          "rel": "previously_at",
+          "dst": "Microsoft",
+          "evidence": "All four are former Microsoft data‑infrastructure experts"
+        },
+        {
+          "src": "Sequoia",
+          "rel": "invested_in",
+          "dst": "Edelbyte",
+          "evidence": "$70 million in funding led by Sequoia"
+        },
+        {
+          "src": "Quiet Capital",
+          "rel": "invested_in",
+          "dst": "Edelbyte",
+          "evidence": "$70 million in funding led by Sequoia and Quiet Capital"
+        },
+        {
+          "src": "Greenoaks",
+          "rel": "invested_in",
+          "dst": "Edelbyte",
+          "evidence": "The wider investor roster includes Greenoaks"
+        }
+      ]
     },
     {
-      "company_name": "Affiliate Group",
-      "core_product": "We’re hiring for two roles: a strong generalist Software Engineer and a Data Analyst.",
+      "company_name": "Yonder",
+      "core_product": "A digital credit‑card fintech platform for consumers expanding across Europe.",
       "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "likely_bottleneck": "Scaling the payments and transaction processing infrastructure to handle rapid international growth.",
+      "value_prop_pitch": "We can rebuild your front‑end with Next.js to deliver ultra‑fast, SEO‑friendly user experiences that keep latency low even as traffic spikes. Then we’ll add a vector‑based semantic search layer so you can instantly surface relevant transaction data and insights for your users, reducing backend load and improving reliability.",
       "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "",
-      "source_url": "https://news.ycombinator.com/item?id=50904562",
-      "discovered_at": "2026-12-16T02:04:14+00:00",
-      "source": "hiring",
-      "score": 21,
+      "funding_stage": "Series A",
+      "funding_amount": "£38m",
+      "hq": "London",
+      "website": "https://www.yonder.com",
+      "source_url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "source": "rss",
+      "score": 45,
       "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
         "tech stack",
         "founder",
         "people profiles",
@@ -1015,164 +380,265 @@
         "phone"
       ],
       "contact": {
-        "website": "http://www.affiliategroup.com",
+        "website": "https://www.yonder.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/yondercard",
+          "twitter": "https://x.com/yondercard"
+        },
+        "contact_page": "https://www.yonder.com/contact",
+        "product_access": [
+          {
+            "label": "Sign up",
+            "url": "https://www.yonder.com/download"
+          },
+          {
+            "label": "Sign up",
+            "url": "https://web.yonder.com/eligibility?step=GettingToKnowYou"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.yonder.com/",
+          "https://www.yonder.com/contact",
+          "https://www.yonder.com/about",
+          "https://www.yonder.com/team"
+        ],
+        "enriched_at": "2026-12-16T16:53:10+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Webflow",
+            "category": "cms"
+          },
+          {
+            "name": "Segment",
+            "category": "analytics"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Wed, 16 Dec 2026 14:25:09 GMT",
+          "seen_at": "2026-12-16T16:52:48+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Enabled Talent",
+      "core_product": "An employment platform that provides a talent passport for people with disabilities, matching them with inclusive employers and supporting onboarding.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the matching algorithm and maintaining data privacy as the platform expands to multiple international markets with diverse language and regulatory requirements.",
+      "value_prop_pitch": "We can rebuild your front‑end with Next.js to deliver fast, localized experiences across all new markets, while a vector‑based semantic search layer will instantly surface the most relevant job matches for each candidate’s unique accessibility needs. This combination will reduce latency, improve relevance, and let your engineering team focus on core product features rather than scaling search infrastructure.",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "Sudbury, Canada",
+      "website": "",
+      "source_url": "https://betakit.com/enabled-talent-rolls-out-its-inclusive-employment-platform-to-international-markets/",
+      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "source": "rss",
+      "score": 28,
+      "gaps": [
+        "funding stage",
+        "website",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
         "emails": [],
         "phones": [],
         "socials": {},
         "contact_page": "",
         "product_access": [],
         "pages_crawled": [],
-        "enriched_at": "2026-12-16T02:05:20+00:00",
-        "status": "crawl_failed",
+        "enriched_at": "2026-12-16T16:53:19+00:00",
+        "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": []
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50904562",
-          "roles": [
-            "Software Engineer",
-            "Data Analyst"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-15T13:29:09Z",
-          "seen_at": "2026-12-16T02:04:14+00:00"
+          "type": "launch",
+          "source": "rss",
+          "url": "https://betakit.com/enabled-talent-rolls-out-its-inclusive-employment-platform-to-international-markets/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Fri, 04 Dec 2026 20:48:34 +0000",
+          "seen_at": "2026-12-16T16:52:48+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Amandipp Singh",
+          "role": "Founder",
+          "org": "Enabled Talent",
+          "evidence": "founder Amandipp Singh announced plans to roll out an international version of Enabled Talent’s Enable Canada initiative",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Amandipp Singh",
+          "rel": "founded",
+          "dst": "Enabled Talent",
+          "evidence": "founder Amandipp Singh announced plans to roll out an international version of Enabled Talent’s Enable Canada initiative"
+        }
+      ]
     },
     {
-      "company_name": "aboutGolf",
-      "core_product": "I'm the Senior Director of Engineering at aboutGolf, and we're looking to add another strong engineering generalist to our team.",
+      "company_name": "GoLinks",
+      "core_product": "GoAI Proactive Intelligence, an agentic enterprise search platform that monitors work apps and provides context, reminders, and suggested next steps before users ask.",
       "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "likely_bottleneck": "real‑time ingestion and indexing of heterogeneous enterprise data for low‑latency semantic search",
+      "value_prop_pitch": "I can build a Next.js front‑end that streams updates from your data pipelines directly into a vector‑based semantic index, giving you instant, context‑aware results. Then I’ll add a lightweight retrieval layer that scales with your workload, eliminating latency spikes as your knowledge base grows.",
       "is_relevant": true,
-      "funding_stage": "",
+      "funding_stage": "YC",
       "funding_amount": "",
-      "hq": "Maumee, US",
-      "website": "https://www.aboutgolf.com",
-      "source_url": "https://news.ycombinator.com/item?id=50904448",
-      "discovered_at": "2026-12-16T02:04:14+00:00",
-      "source": "hiring",
-      "score": 44,
+      "hq": "San Jose, US",
+      "website": "https://www.golinks.io",
+      "source_url": "https://www.ycombinator.com/launches/Zyv-your-always-on-proactive-assistant-meet-goai",
+      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "source": "yc",
+      "score": 52,
       "gaps": [
-        "funding stage",
         "funding amount",
         "tech stack",
-        "founder",
         "people profiles",
-        "investors"
+        "investors",
+        "email",
+        "phone"
       ],
       "contact": {
-        "website": "https://www.aboutgolf.com",
-        "emails": [
-          {
-            "value": "sales@aboutgolf.com",
-            "kind": "sales",
-            "source_url": "https://www.aboutgolf.com/contact"
-          },
-          {
-            "value": "sales@aboutgolf.com.au",
-            "kind": "sales",
-            "source_url": "https://www.aboutgolf.com/contact"
-          },
-          {
-            "value": "support@aboutgolf.com",
-            "kind": "support",
-            "source_url": "https://www.aboutgolf.com/"
-          },
-          {
-            "value": "blake.padasak@aboutgolf.com",
-            "kind": "person",
-            "source_url": "https://www.aboutgolf.com/contact"
-          },
-          {
-            "value": "collin.burgess@aboutgolf.com",
-            "kind": "person",
-            "source_url": "https://www.aboutgolf.com/contact"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+18004454653",
-            "kind": "main",
-            "source_url": "https://www.aboutgolf.com/"
-          }
-        ],
+        "website": "https://www.golinks.io",
+        "emails": [],
+        "phones": [],
         "socials": {
-          "twitter": "https://x.com/aboutGolfsims",
-          "linkedin": "https://www.linkedin.com/company/aboutgolf-limited"
+          "twitter": "https://x.com/golinks",
+          "linkedin": "https://www.linkedin.com/company/golinks"
         },
-        "contact_page": "https://www.aboutgolf.com/contact",
+        "contact_page": "https://www.golinks.io/contact",
         "product_access": [
           {
-            "label": "Get Started",
-            "url": "https://www.aboutgolf.com/contact"
+            "label": "Get started",
+            "url": "https://www.golinks.io/signup.php"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://www.golinks.io/pricing.php"
           }
         ],
         "pages_crawled": [
-          "https://www.aboutgolf.com/",
-          "https://www.aboutgolf.com/about-us",
-          "https://www.aboutgolf.com/contact"
+          "https://www.golinks.io/",
+          "https://www.golinks.io/team",
+          "https://www.golinks.io/about",
+          "https://www.golinks.io/contact"
         ],
-        "enriched_at": "2026-12-16T02:05:25+00:00",
+        "enriched_at": "2026-12-16T16:53:25+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Webflow",
-            "category": "cms"
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "Intercom",
+            "category": "support"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
           },
           {
             "name": "Google Analytics",
             "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
           }
         ]
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50904448",
-          "roles": [
-            "Senior Software",
-            "Systems Engineer"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-15T13:17:07Z",
-          "seen_at": "2026-12-16T02:04:14+00:00"
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/Zyv-your-always-on-proactive-assistant-meet-goai",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-16T16:52:48+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Jorge Zamora",
+          "role": "Founder",
+          "org": "GoLinks",
+          "evidence": "Jorge Zamora",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Jorge Zamora",
+          "rel": "founded",
+          "dst": "GoLinks",
+          "evidence": "Jorge Zamora"
+        }
+      ]
     },
     {
-      "company_name": "InstaSupply",
-      "core_product": "We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
+      "company_name": "Osean Labs K.K.",
+      "core_product": "Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities.",
       "tech_stack": [],
       "likely_bottleneck": "",
       "value_prop_pitch": "",
       "is_relevant": true,
       "funding_stage": "",
       "funding_amount": "",
-      "hq": "Toronto, CA",
-      "website": "https://instasupply.ca",
-      "source_url": "https://news.ycombinator.com/item?id=50899659",
-      "discovered_at": "2026-12-16T02:04:14+00:00",
+      "hq": "",
+      "website": "https://www.oseanlabs.com",
+      "source_url": "https://news.ycombinator.com/item?id=50916734",
+      "discovered_at": "2026-12-16T16:52:48+00:00",
       "source": "hiring",
-      "score": 40,
+      "score": 34,
       "gaps": [
         "funding stage",
+        "location",
         "funding amount",
         "tech stack",
         "founder",
@@ -1181,34 +647,25 @@
         "phone"
       ],
       "contact": {
-        "website": "https://instasupply.ca",
+        "website": "https://www.oseanlabs.com",
         "emails": [
           {
-            "value": "support@instasupply.ca",
-            "kind": "support",
-            "source_url": "https://instasupply.ca/"
-          },
-          {
-            "value": "hiring@instasupply.ca",
-            "kind": "person",
-            "source_url": "https://news.ycombinator.com/item?id=50899659"
+            "value": "contact@oseanlabs.com",
+            "kind": "general",
+            "source_url": "https://www.oseanlabs.com/"
           }
         ],
         "phones": [],
         "socials": {},
-        "contact_page": "https://instasupply.ca/contact/",
-        "product_access": [
-          {
-            "label": "Sign up",
-            "url": "https://instasupply.ca/signup/"
-          }
-        ],
+        "contact_page": "https://www.oseanlabs.com/contact",
+        "product_access": [],
         "pages_crawled": [
-          "https://instasupply.ca/",
-          "https://instasupply.ca/about/",
-          "https://instasupply.ca/contact/"
+          "https://www.oseanlabs.com/",
+          "https://www.oseanlabs.com/about",
+          "https://www.oseanlabs.com/team",
+          "https://www.oseanlabs.com/contact"
         ],
-        "enriched_at": "2026-12-16T02:05:31+00:00",
+        "enriched_at": "2026-12-16T16:53:34+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -1216,10 +673,6 @@
           {
             "name": "Next.js",
             "category": "framework"
-          },
-          {
-            "name": "Supabase",
-            "category": "backend"
           },
           {
             "name": "React",
@@ -1231,15 +684,15 @@
         {
           "type": "hiring",
           "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50899659",
+          "url": "https://news.ycombinator.com/item?id=50916734",
           "roles": [
-            "Senior Full-Stack Engineer (Backend-Focused)"
+            "Software Engineer – AI Projects"
           ],
           "role_kinds": [
             "eng"
           ],
-          "posted_at": "2026-12-15T01:12:46Z",
-          "seen_at": "2026-12-16T02:04:14+00:00"
+          "posted_at": "2026-12-16T08:54:22Z",
+          "seen_at": "2026-12-16T16:52:48+00:00"
         }
       ],
       "people": [],
@@ -1249,75 +702,37 @@
   "diff": {
     "added": [
       {
-        "company": "Freebuff",
-        "score": 92,
-        "source": "rss"
+        "company": "Tinfoil, Inc.",
+        "score": 80,
+        "source": "edgar"
       },
       {
-        "company": "Waatr",
-        "score": 44,
-        "source": "rss"
-      },
-      {
-        "company": "ChatFeatured",
-        "score": 88,
+        "company": "Edelbyte",
+        "score": 85,
         "source": "web"
       },
       {
-        "company": "HarnessRouter",
-        "score": 72,
-        "source": "yc"
-      },
-      {
-        "company": "Halter",
-        "score": 65,
+        "company": "Yonder",
+        "score": 45,
         "source": "rss"
       },
       {
-        "company": "Trellus",
-        "score": 62,
+        "company": "Enabled Talent",
+        "score": 28,
+        "source": "rss"
+      },
+      {
+        "company": "GoLinks",
+        "score": 52,
         "source": "yc"
       },
       {
-        "company": "New Lantern",
-        "score": 44,
-        "source": "hiring"
-      },
-      {
-        "company": "Starloom AI",
-        "score": 30,
-        "source": "hiring"
-      },
-      {
-        "company": "Affiliate Group",
-        "score": 21,
-        "source": "hiring"
-      },
-      {
-        "company": "aboutGolf",
-        "score": 44,
-        "source": "hiring"
-      },
-      {
-        "company": "InstaSupply",
-        "score": 40,
+        "company": "Osean Labs K.K.",
+        "score": 34,
         "source": "hiring"
       }
     ],
     "updated": []
   },
-  "watchlist_hits": [
-    {
-      "company": "ChatFeatured",
-      "why": [
-        "keyword: vector search"
-      ]
-    },
-    {
-      "company": "HarnessRouter",
-      "why": [
-        "keyword: vector search"
-      ]
-    }
-  ]
+  "watchlist_hits": []
 }
