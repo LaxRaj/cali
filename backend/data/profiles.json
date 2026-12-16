@@ -544,7 +544,7 @@
       {
         "company_name": "ObsessionDB",
         "slug": "obsessiondb",
-        "similarity": 0.587
+        "similarity": 0.588
       },
       {
         "company_name": "Seltz",
@@ -17222,7 +17222,7 @@
       {
         "company_name": "Vasona / HiringCafe",
         "slug": "vasona-hiringcafe",
-        "similarity": 0.445
+        "similarity": 0.444
       },
       {
         "company_name": "AetherGrid",
@@ -34874,6 +34874,726 @@
     "outreach": []
   },
   {
+    "company_name": "Miracly.ai",
+    "core_product": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+    "tech_stack": [
+      "ChatGPT",
+      "Claude",
+      "Copilot",
+      "LLMs",
+      "vector embeddings"
+    ],
+    "likely_bottleneck": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+    "value_prop_pitch": "You could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service. This lets you focus on the AI content generation while we take care of the scaling and relevance tuning of the semantic index.",
+    "is_relevant": true,
+    "funding_stage": "pre-seed",
+    "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+    "discovered_at": "2026-10-24T01:54:29+00:00",
+    "funding_amount": "$2M",
+    "hq": "Stockholm",
+    "website": "https://www.miracly.ai",
+    "score": 87,
+    "last_seen": "2026-10-24T01:57:30+00:00",
+    "slug": "miracly-ai",
+    "score_parts": {
+      "fit": 25,
+      "identity": 15,
+      "people": 15,
+      "connections": 15,
+      "contact": 17
+    },
+    "gaps": [
+      "people profiles",
+      "phone"
+    ],
+    "axes": {
+      "fit": 100,
+      "reach": 100,
+      "evidence": 82
+    },
+    "qualified": true,
+    "contact": {
+      "website": "https://www.miracly.ai",
+      "emails": [
+        {
+          "value": "hello@miracly.ai",
+          "kind": "general",
+          "source_url": "https://www.miracly.ai/contact"
+        }
+      ],
+      "phones": [],
+      "socials": {
+        "linkedin": "https://www.linkedin.com/company/miracly",
+        "twitter": "https://x.com/miraclyai"
+      },
+      "contact_page": "https://www.miracly.ai/contact",
+      "product_access": [
+        {
+          "label": "Pricing",
+          "url": "https://www.miracly.ai/pricing"
+        },
+        {
+          "label": "Get started",
+          "url": "https://www.miracly.ai/sign-up"
+        }
+      ],
+      "pages_crawled": [
+        "https://www.miracly.ai/",
+        "https://www.miracly.ai/contact",
+        "https://www.miracly.ai/about"
+      ],
+      "enriched_at": "2026-12-16T03:38:31+00:00",
+      "status": "ok",
+      "attempts": 0,
+      "last_attempt": "",
+      "site_tech": [
+        {
+          "name": "Next.js",
+          "category": "framework"
+        },
+        {
+          "name": "Google Analytics",
+          "category": "analytics"
+        },
+        {
+          "name": "Plausible",
+          "category": "analytics"
+        },
+        {
+          "name": "React",
+          "category": "framework"
+        }
+      ]
+    },
+    "signals": [
+      {
+        "type": "funding",
+        "source": "web",
+        "url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "roles": [],
+        "role_kinds": [],
+        "posted_at": "",
+        "seen_at": "2026-10-24T01:55:31+00:00"
+      }
+    ],
+    "people": [],
+    "edges": [
+      {
+        "src": "Beenext Ventures",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
+      },
+      {
+        "src": "Lotus",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
+      },
+      {
+        "src": "Stefan Lindeberg",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Alex Bouaziz",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Thomas Ekman",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Hedda Båverud Olsson",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      }
+    ],
+    "outcome": null,
+    "decision": {
+      "action": "watch",
+      "urgency": "cold",
+      "priority": 63.4,
+      "reasons": [
+        "lead score 87",
+        "signal strength 0.7/10: funding",
+        "found 53 day(s) ago (cold)",
+        "good fit but the news is old"
+      ],
+      "next_step": "Revisit when there is fresh news",
+      "provider": "policy",
+      "score": 89
+    },
+    "trackbacks": [
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "funding_stage",
+        "label": "funding_stage: pre-seed",
+        "value": "pre-seed",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "funding_amount",
+        "label": "funding_amount: $2M",
+        "value": "$2M",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "hq",
+        "label": "hq: Stockholm",
+        "value": "Stockholm",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "website",
+        "label": "website: https://www.miracly.ai",
+        "value": "https://www.miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "core_product",
+        "label": "core_product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+        "value": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "likely_bottleneck",
+        "label": "likely_bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+        "value": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "arvid lithander|miracly",
+        "field": "role",
+        "label": "Arvid Lithander · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Arvid Lithander\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "bjorn bergstrom|miracly",
+        "field": "role",
+        "label": "Bjorn Bergstrom · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "shannon cullum|miracly",
+        "field": "role",
+        "label": "Shannon Cullum · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "beenext ventures|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Beenext Ventures invested in Miracly.ai",
+        "value": "Beenext Ventures invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "lotus|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Lotus invested in Miracly.ai",
+        "value": "Lotus invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "stefan lindeberg|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Stefan Lindeberg invested in Miracly.ai",
+        "value": "Stefan Lindeberg invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "alex bouaziz|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Alex Bouaziz invested in Miracly.ai",
+        "value": "Alex Bouaziz invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "thomas ekman|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Thomas Ekman invested in Miracly.ai",
+        "value": "Thomas Ekman invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "hedda båverud olsson|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Hedda Båverud Olsson invested in Miracly.ai",
+        "value": "Hedda Båverud Olsson invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 37,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "arvid lithander|founded|miracly",
+        "field": "founded",
+        "label": "Arvid Lithander founded Miracly",
+        "value": "Arvid Lithander founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Arvid Lithander\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 36,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "bjorn bergstrom|founded|miracly",
+        "field": "founded",
+        "label": "Bjorn Bergstrom founded Miracly",
+        "value": "Bjorn Bergstrom founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 36,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "shannon cullum|founded|miracly",
+        "field": "founded",
+        "label": "Shannon Cullum founded Miracly",
+        "value": "Shannon Cullum founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 36,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 28,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "linkedin",
+        "label": "linkedin: https://www.linkedin.com/company/miracly",
+        "value": "https://www.linkedin.com/company/miracly",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 36,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "twitter",
+        "label": "twitter: https://x.com/miraclyai",
+        "value": "https://x.com/miraclyai",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 36,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/about",
+        "evidence": "",
+        "run_id": "backfill-2026-12-15",
+        "first_seen": "2026-11-16T18:17:32+00:00",
+        "last_seen": "2026-12-15T04:51:41+00:00",
+        "seen_count": 8,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "bjorn bergstrom|miracly",
+        "field": "linkedin",
+        "label": "Bjorn Bergstrom · linkedin",
+        "value": "https://www.linkedin.com/in/bergstrombjorn",
+        "source_url": "search",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-13",
+        "first_seen": "2026-11-12T16:44:50+00:00",
+        "last_seen": "2026-12-13T23:40:47+00:00",
+        "seen_count": 12,
+        "confidence": 0.6
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "shannon cullum|miracly",
+        "field": "linkedin",
+        "label": "Shannon Cullum · linkedin",
+        "value": "https://www.linkedin.com/in/shannoncullum",
+        "source_url": "search",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-06",
+        "first_seen": "2026-12-06T16:57:30+00:00",
+        "last_seen": "2026-12-06T16:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 0.6
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "stefan lindeberg|miracly.ai",
+        "field": "role",
+        "label": "Stefan Lindeberg · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "alex bouaziz|miracly.ai",
+        "field": "role",
+        "label": "Alex Bouaziz · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "thomas ekman|miracly.ai",
+        "field": "role",
+        "label": "Thomas Ekman · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "hedda båverud olsson|miracly.ai",
+        "field": "role",
+        "label": "Hedda Båverud Olsson · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "linkedin",
+        "label": "linkedin: https://www.linkedin.com/company/miracly",
+        "value": "https://www.linkedin.com/company/miracly",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "twitter",
+        "label": "twitter: https://x.com/miraclyai",
+        "value": "https://x.com/miraclyai",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "similar": [
+      {
+        "company_name": "Gushwork",
+        "slug": "gushwork",
+        "similarity": 0.701
+      },
+      {
+        "company_name": "ChatFeatured",
+        "slug": "chatfeatured",
+        "similarity": 0.674
+      },
+      {
+        "company_name": "AgentDesk",
+        "slug": "agentdesk",
+        "similarity": 0.667
+      },
+      {
+        "company_name": "Seltz",
+        "slug": "seltz",
+        "similarity": 0.62
+      },
+      {
+        "company_name": "Runable",
+        "slug": "runable",
+        "similarity": 0.578
+      }
+    ],
+    "timeline": [
+      {
+        "at": "2026-12-06T16:57:30+00:00",
+        "kind": "learned",
+        "items": [
+          "Profile link: https://www.linkedin.com/in/shannoncullum"
+        ],
+        "source_urls": [
+          "search"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-11-16T18:17:32+00:00",
+        "kind": "learned",
+        "items": [
+          "Published email: hello@miracly.ai"
+        ],
+        "source_urls": [
+          "https://www.miracly.ai/about"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-11-12T16:44:50+00:00",
+        "kind": "learned",
+        "items": [
+          "Profile link: https://www.linkedin.com/in/bergstrombjorn"
+        ],
+        "source_urls": [
+          "search"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-10-24T01:57:30+00:00",
+        "kind": "discovered",
+        "items": [
+          "Stage: pre-seed",
+          "Raised: $2M",
+          "HQ: Stockholm",
+          "Website: https://www.miracly.ai",
+          "Product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to i",
+          "Bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections."
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "https://www.miracly.ai/contact"
+        ],
+        "count": 19
+      },
+      {
+        "at": "2026-10-24T01:57:30+00:00",
+        "kind": "learned",
+        "items": [
+          "Person: Investor",
+          "Published email: hello@miracly.ai",
+          "linkedin: https://www.linkedin.com/company/miracly",
+          "twitter: https://x.com/miraclyai"
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "https://www.miracly.ai/contact?__clerk_synced=true"
+        ],
+        "count": 4
+      },
+      {
+        "at": "2026-10-24T01:55:31+00:00",
+        "kind": "funding",
+        "items": [
+          "Funding"
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
+        ],
+        "count": 1
+      }
+    ],
+    "watch": [],
+    "why_now": [
+      {
+        "signal": "funding",
+        "text": "Raised money (53d ago)",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
+      }
+    ],
+    "warm_path": null,
+    "email_draft": {
+      "intent": "build_for",
+      "intent_reason": "a concrete bottleneck on a stack you can work with",
+      "to": "hello@miracly.ai",
+      "to_source_url": "https://www.miracly.ai/contact",
+      "subject": "Miracly.ai: a thought on Scaling and maintaining low‑latency vector semantic search a",
+      "body": "Hi Miracly.ai team,\n\nCongrats on the new funding (https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform).\n\nI came across Miracly.ai: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve.\nOne thing I noticed: scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.\n\nYou could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service.\n\nWould a short trial project to tackle this be useful?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
+      "mailto": "mailto:hello%40miracly.ai?subject=Miracly.ai%3A%20a%20thought%20on%20Scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20a&body=Hi%20Miracly.ai%20team%2C%0A%0ACongrats%20on%20the%20new%20funding%20%28https%3A//www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform%29.%0A%0AI%20came%20across%20Miracly.ai%3A%20An%20AI%20search%20visibility%20and%20marketing%20platform%20that%20shows%20companies%20how%20they%20appear%20in%20AI%20search%20results%20and%20generates%20content%20to%20improve.%0AOne%20thing%20I%20noticed%3A%20scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20across%20rapidly%20growing%20content%20collections.%0A%0AYou%20could%20dramatically%20cut%20down%20on%20latency%20and%20engineering%20overhead%20by%20building%20the%20front%E2%80%91end%20with%20Next.js%20and%20handling%20the%20similarity%20queries%20with%20a%20managed%20vector%20search%20service.%0A%0AWould%20a%20short%20trial%20project%20to%20tackle%20this%20be%20useful%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
+      "needs_human": false,
+      "needs_human_reason": ""
+    },
+    "outreach": []
+  },
+  {
     "company_name": "Gushwork",
     "core_product": "An AI‑powered platform that automatically generates search‑optimized content, builds backlinks, and tracks inbound leads to help businesses surface in traditional and AI‑driven search results.",
     "tech_stack": [],
@@ -43326,7 +44046,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (19d ago): Model Capabilities Engineer, Platform & Infra Engineer, Developer Advocate",
+        "text": "Hiring (20d ago): Model Capabilities Engineer, Platform & Infra Engineer, Developer Advocate",
         "source_url": "https://jobs.ashbyhq.com/typesafe-ai"
       }
     ],
@@ -76723,719 +77443,6 @@
     "outreach": []
   },
   {
-    "company_name": "Miracly.ai",
-    "core_product": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-    "tech_stack": [
-      "ChatGPT",
-      "Claude",
-      "Copilot",
-      "LLMs",
-      "vector embeddings"
-    ],
-    "likely_bottleneck": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-    "value_prop_pitch": "You could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service. This lets you focus on the AI content generation while we take care of the scaling and relevance tuning of the semantic index.",
-    "is_relevant": true,
-    "funding_stage": "pre-seed",
-    "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-    "discovered_at": "2026-10-24T01:54:29+00:00",
-    "funding_amount": "$2M",
-    "hq": "Stockholm",
-    "website": "https://www.miracly.ai",
-    "score": 72,
-    "last_seen": "2026-10-24T01:57:30+00:00",
-    "slug": "miracly-ai",
-    "score_parts": {
-      "fit": 25,
-      "identity": 15,
-      "people": 0,
-      "connections": 15,
-      "contact": 17
-    },
-    "gaps": [
-      "founder",
-      "people profiles",
-      "phone"
-    ],
-    "axes": {
-      "fit": 100,
-      "reach": 100,
-      "evidence": 55
-    },
-    "qualified": false,
-    "contact": {
-      "website": "https://www.miracly.ai",
-      "emails": [
-        {
-          "value": "hello@miracly.ai",
-          "kind": "general",
-          "source_url": "https://www.miracly.ai/about"
-        }
-      ],
-      "phones": [],
-      "socials": {
-        "linkedin": "https://www.linkedin.com/company/miracly",
-        "twitter": "https://x.com/miraclyai"
-      },
-      "contact_page": "https://www.miracly.ai/contact",
-      "product_access": [
-        {
-          "label": "Pricing",
-          "url": "https://www.miracly.ai/pricing"
-        },
-        {
-          "label": "Get started",
-          "url": "https://www.miracly.ai/sign-up"
-        }
-      ],
-      "pages_crawled": [
-        "https://www.miracly.ai/",
-        "https://www.miracly.ai/about",
-        "https://www.miracly.ai/contact"
-      ],
-      "enriched_at": "2026-12-15T04:51:48+00:00",
-      "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
-      "site_tech": [
-        {
-          "name": "Next.js",
-          "category": "framework"
-        },
-        {
-          "name": "Google Analytics",
-          "category": "analytics"
-        },
-        {
-          "name": "Plausible",
-          "category": "analytics"
-        },
-        {
-          "name": "React",
-          "category": "framework"
-        }
-      ]
-    },
-    "signals": [
-      {
-        "type": "funding",
-        "source": "web",
-        "url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "roles": [],
-        "role_kinds": [],
-        "posted_at": "",
-        "seen_at": "2026-10-24T01:55:31+00:00"
-      }
-    ],
-    "people": [],
-    "edges": [
-      {
-        "src": "Beenext Ventures",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
-      },
-      {
-        "src": "Lotus",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
-      },
-      {
-        "src": "Stefan Lindeberg",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Alex Bouaziz",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Thomas Ekman",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Hedda Båverud Olsson",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      }
-    ],
-    "outcome": null,
-    "decision": {
-      "action": "watch",
-      "urgency": "cold",
-      "priority": 54.4,
-      "reasons": [
-        "lead score 72",
-        "signal strength 0.7/10: funding",
-        "found 53 day(s) ago (cold)",
-        "good fit but the news is old"
-      ],
-      "next_step": "Revisit when there is fresh news",
-      "provider": "policy",
-      "score": 74
-    },
-    "trackbacks": [
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "funding_stage",
-        "label": "funding_stage: pre-seed",
-        "value": "pre-seed",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "funding_amount",
-        "label": "funding_amount: $2M",
-        "value": "$2M",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "hq",
-        "label": "hq: Stockholm",
-        "value": "Stockholm",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "website",
-        "label": "website: https://www.miracly.ai",
-        "value": "https://www.miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "core_product",
-        "label": "core_product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-        "value": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "likely_bottleneck",
-        "label": "likely_bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-        "value": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "arvid lithander|miracly",
-        "field": "role",
-        "label": "Arvid Lithander · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Arvid Lithander\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "bjorn bergstrom|miracly",
-        "field": "role",
-        "label": "Bjorn Bergstrom · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "shannon cullum|miracly",
-        "field": "role",
-        "label": "Shannon Cullum · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "beenext ventures|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Beenext Ventures invested in Miracly.ai",
-        "value": "Beenext Ventures invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "lotus|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Lotus invested in Miracly.ai",
-        "value": "Lotus invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "stefan lindeberg|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Stefan Lindeberg invested in Miracly.ai",
-        "value": "Stefan Lindeberg invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "alex bouaziz|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Alex Bouaziz invested in Miracly.ai",
-        "value": "Alex Bouaziz invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "thomas ekman|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Thomas Ekman invested in Miracly.ai",
-        "value": "Thomas Ekman invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "hedda båverud olsson|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Hedda Båverud Olsson invested in Miracly.ai",
-        "value": "Hedda Båverud Olsson invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 36,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "arvid lithander|founded|miracly",
-        "field": "founded",
-        "label": "Arvid Lithander founded Miracly",
-        "value": "Arvid Lithander founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Arvid Lithander\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 35,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "bjorn bergstrom|founded|miracly",
-        "field": "founded",
-        "label": "Bjorn Bergstrom founded Miracly",
-        "value": "Bjorn Bergstrom founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 35,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "shannon cullum|founded|miracly",
-        "field": "founded",
-        "label": "Shannon Cullum founded Miracly",
-        "value": "Shannon Cullum founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 35,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/about",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-11-16T18:17:32+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 8,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "linkedin",
-        "label": "linkedin: https://www.linkedin.com/company/miracly",
-        "value": "https://www.linkedin.com/company/miracly",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 35,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "twitter",
-        "label": "twitter: https://x.com/miraclyai",
-        "value": "https://x.com/miraclyai",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-15",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 35,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "bjorn bergstrom|miracly",
-        "field": "linkedin",
-        "label": "Bjorn Bergstrom · linkedin",
-        "value": "https://www.linkedin.com/in/bergstrombjorn",
-        "source_url": "search",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-13",
-        "first_seen": "2026-11-12T16:44:50+00:00",
-        "last_seen": "2026-12-13T23:40:47+00:00",
-        "seen_count": 12,
-        "confidence": 0.6
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-13",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-13T23:40:47+00:00",
-        "seen_count": 27,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "shannon cullum|miracly",
-        "field": "linkedin",
-        "label": "Shannon Cullum · linkedin",
-        "value": "https://www.linkedin.com/in/shannoncullum",
-        "source_url": "search",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-06",
-        "first_seen": "2026-12-06T16:57:30+00:00",
-        "last_seen": "2026-12-06T16:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 0.6
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "stefan lindeberg|miracly.ai",
-        "field": "role",
-        "label": "Stefan Lindeberg · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "alex bouaziz|miracly.ai",
-        "field": "role",
-        "label": "Alex Bouaziz · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "thomas ekman|miracly.ai",
-        "field": "role",
-        "label": "Thomas Ekman · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "hedda båverud olsson|miracly.ai",
-        "field": "role",
-        "label": "Hedda Båverud Olsson · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "linkedin",
-        "label": "linkedin: https://www.linkedin.com/company/miracly",
-        "value": "https://www.linkedin.com/company/miracly",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "twitter",
-        "label": "twitter: https://x.com/miraclyai",
-        "value": "https://x.com/miraclyai",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      }
-    ],
-    "similar": [
-      {
-        "company_name": "Gushwork",
-        "slug": "gushwork",
-        "similarity": 0.701
-      },
-      {
-        "company_name": "ChatFeatured",
-        "slug": "chatfeatured",
-        "similarity": 0.674
-      },
-      {
-        "company_name": "AgentDesk",
-        "slug": "agentdesk",
-        "similarity": 0.667
-      },
-      {
-        "company_name": "Seltz",
-        "slug": "seltz",
-        "similarity": 0.62
-      },
-      {
-        "company_name": "Runable",
-        "slug": "runable",
-        "similarity": 0.578
-      }
-    ],
-    "timeline": [
-      {
-        "at": "2026-12-06T16:57:30+00:00",
-        "kind": "learned",
-        "items": [
-          "Profile link: https://www.linkedin.com/in/shannoncullum"
-        ],
-        "source_urls": [
-          "search"
-        ],
-        "count": 1
-      },
-      {
-        "at": "2026-11-07T14:51:23+00:00",
-        "kind": "learned",
-        "items": [
-          "Profile link: https://www.linkedin.com/in/bergstrombjorn",
-          "Published email: hello@miracly.ai"
-        ],
-        "source_urls": [
-          "search",
-          "https://www.miracly.ai/contact"
-        ],
-        "count": 2
-      },
-      {
-        "at": "2026-10-24T01:57:30+00:00",
-        "kind": "discovered",
-        "items": [
-          "Stage: pre-seed",
-          "Raised: $2M",
-          "HQ: Stockholm",
-          "Website: https://www.miracly.ai",
-          "Product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to i",
-          "Bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections."
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "https://www.miracly.ai/about",
-          "https://www.miracly.ai/contact"
-        ],
-        "count": 19
-      },
-      {
-        "at": "2026-10-24T01:57:30+00:00",
-        "kind": "learned",
-        "items": [
-          "Person: Investor",
-          "Published email: hello@miracly.ai",
-          "linkedin: https://www.linkedin.com/company/miracly",
-          "twitter: https://x.com/miraclyai"
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "https://www.miracly.ai/contact?__clerk_synced=true"
-        ],
-        "count": 4
-      },
-      {
-        "at": "2026-10-24T01:55:31+00:00",
-        "kind": "funding",
-        "items": [
-          "Funding"
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
-        ],
-        "count": 1
-      }
-    ],
-    "watch": [],
-    "why_now": [
-      {
-        "signal": "funding",
-        "text": "Raised money (53d ago)",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
-      }
-    ],
-    "warm_path": null,
-    "email_draft": {
-      "intent": "build_for",
-      "intent_reason": "a concrete bottleneck on a stack you can work with",
-      "to": "hello@miracly.ai",
-      "to_source_url": "https://www.miracly.ai/about",
-      "subject": "Miracly.ai: a thought on Scaling and maintaining low‑latency vector semantic search a",
-      "body": "Hi Miracly.ai team,\n\nCongrats on the new funding (https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform).\n\nI came across Miracly.ai: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve.\nOne thing I noticed: scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.\n\nYou could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service.\n\nWould a short trial project to tackle this be useful?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
-      "mailto": "mailto:hello%40miracly.ai?subject=Miracly.ai%3A%20a%20thought%20on%20Scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20a&body=Hi%20Miracly.ai%20team%2C%0A%0ACongrats%20on%20the%20new%20funding%20%28https%3A//www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform%29.%0A%0AI%20came%20across%20Miracly.ai%3A%20An%20AI%20search%20visibility%20and%20marketing%20platform%20that%20shows%20companies%20how%20they%20appear%20in%20AI%20search%20results%20and%20generates%20content%20to%20improve.%0AOne%20thing%20I%20noticed%3A%20scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20across%20rapidly%20growing%20content%20collections.%0A%0AYou%20could%20dramatically%20cut%20down%20on%20latency%20and%20engineering%20overhead%20by%20building%20the%20front%E2%80%91end%20with%20Next.js%20and%20handling%20the%20similarity%20queries%20with%20a%20managed%20vector%20search%20service.%0A%0AWould%20a%20short%20trial%20project%20to%20tackle%20this%20be%20useful%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
-      "needs_human": false,
-      "needs_human_reason": ""
-    },
-    "outreach": []
-  },
-  {
     "company_name": "PataBid",
     "core_product": "AI‑powered construction estimating tool called Quantify",
     "tech_stack": [],
@@ -80001,7 +80008,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (12d ago): Software Engineer (all levels)",
+        "text": "Hiring (13d ago): Software Engineer (all levels)",
         "source_url": "https://news.ycombinator.com/item?id=50740032"
       }
     ],
@@ -93220,7 +93227,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (6d ago): 4 roles - Cloud, Frontend, Apps",
+        "text": "Hiring (7d ago): 4 roles - Cloud, Frontend, Apps",
         "source_url": "https://news.ycombinator.com/item?id=50817850"
       }
     ],
@@ -96412,10 +96419,10 @@
         "https://www.halterhq.com/about",
         "https://www.halterhq.com/contact"
       ],
-      "enriched_at": "2026-12-16T02:05:03+00:00",
+      "enriched_at": "2026-12-16T03:38:53+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "Webflow",
@@ -96510,29 +96517,15 @@
       {
         "entity_type": "startup",
         "entity_key": "halter",
-        "field": "funding_stage",
-        "label": "funding_stage: Series F",
-        "value": "Series F",
-        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "halter",
         "field": "funding_amount",
         "label": "funding_amount: $255M",
         "value": "$255M",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -96543,10 +96536,10 @@
         "value": "New Zealand",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -96557,10 +96550,10 @@
         "value": "https://www.halterhq.com",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -96571,10 +96564,10 @@
         "value": "Solar‑powered, satellite‑connected smart collars that let ranchers virtually fence, track and move their herds from a smartphone",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -96585,10 +96578,10 @@
         "value": "scaling real‑time data ingestion and analytics from millions of collars",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -96599,10 +96592,10 @@
         "value": "Blackbird invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96613,10 +96606,10 @@
         "value": "ICONIQ invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96627,10 +96620,10 @@
         "value": "DST Global invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96641,10 +96634,10 @@
         "value": "Skip Capital invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96655,10 +96648,10 @@
         "value": "BOND invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96669,10 +96662,10 @@
         "value": "Founders Fund invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96683,10 +96676,10 @@
         "value": "Icehouse Ventures invested_in Halter",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "evidence": "with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96697,10 +96690,10 @@
         "value": "media@halter.co.nz",
         "source_url": "https://www.halterhq.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96711,10 +96704,10 @@
         "value": "recruitment@halter.co.nz",
         "source_url": "https://www.halterhq.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -96725,11 +96718,39 @@
         "value": "https://www.linkedin.com/company/halter-limited",
         "source_url": "https://www.halterhq.com/contact",
         "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "halter",
+        "field": "funding_stage",
+        "label": "funding_stage: Series C+",
+        "value": "Series C+",
+        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T03:38:25+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 1,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "halter",
+        "field": "funding_stage",
+        "label": "funding_stage: Series F",
+        "value": "Series F",
+        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "evidence": "",
         "run_id": "20261216T020242Z",
         "first_seen": "2026-12-16T02:05:32+00:00",
         "last_seen": "2026-12-16T02:05:32+00:00",
         "seen_count": 1,
-        "confidence": 1.0
+        "confidence": 0.4
       }
     ],
     "similar": [
@@ -96764,18 +96785,29 @@
         "at": "2026-12-16T02:05:32+00:00",
         "kind": "discovered",
         "items": [
-          "Stage: Series F",
           "Raised: $255M",
           "HQ: New Zealand",
           "Website: https://www.halterhq.com",
           "Product: Solar‑powered, satellite‑connected smart collars that let ranchers virtually fence, track and move their herds from a smartphone",
-          "Bottleneck: scaling real‑time data ingestion and analytics from millions of collars"
+          "Bottleneck: scaling real‑time data ingestion and analytics from millions of collars",
+          "Invested in: Blackbird invested_in Halter"
         ],
         "source_urls": [
           "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
           "https://www.halterhq.com/contact"
         ],
         "count": 16
+      },
+      {
+        "at": "2026-12-16T02:05:32+00:00",
+        "kind": "learned",
+        "items": [
+          "Stage: Series F"
+        ],
+        "source_urls": [
+          "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/"
+        ],
+        "count": 1
       },
       {
         "at": "2026-12-15T19:09:00+00:00",
@@ -98673,7 +98705,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (13d ago): Founding ML, computational leads",
+        "text": "Hiring (14d ago): Founding ML, computational leads",
         "source_url": "https://news.ycombinator.com/item?id=50724170"
       }
     ],
@@ -102930,10 +102962,10 @@
         "https://www.trellus.ai/about-us",
         "https://www.trellus.ai/founders"
       ],
-      "enriched_at": "2026-12-16T02:05:07+00:00",
+      "enriched_at": "2026-12-16T03:38:59+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "Webflow",
@@ -103008,10 +103040,10 @@
         "value": "seed",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -103022,10 +103054,10 @@
         "value": "https://www.trellus.ai",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -103036,10 +103068,10 @@
         "value": "A parallel dialer SDK and Chrome extension that adds context to phone links and enables power/parallel dialing for custom CRMs.",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -103050,10 +103082,10 @@
         "value": "Scaling real‑time call handling and queue management in the JavaScript SDK.",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -103064,10 +103096,10 @@
         "value": "co‑founder",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "Hey YC! I’m Ajinkya, co‑founder of Trellus (W22).",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103078,10 +103110,10 @@
         "value": "https://www.linkedin.com/in/ajinkya-nene-6200b871",
         "source_url": "https://www.trellus.ai/about-us",
         "evidence": "Hey YC! I’m Ajinkya, co‑founder of Trellus (W22).",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103092,10 +103124,10 @@
         "value": "",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103106,10 +103138,10 @@
         "value": "https://www.linkedin.com/in/craig-bonnoit",
         "source_url": "https://www.trellus.ai/",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103120,10 +103152,10 @@
         "value": "Ajinkya Nene founded Trellus",
         "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
         "evidence": "Hey YC! I’m Ajinkya, co‑founder of Trellus (W22).",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103134,10 +103166,10 @@
         "value": "+17815162324",
         "source_url": "https://www.trellus.ai/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103148,10 +103180,10 @@
         "value": "https://www.linkedin.com/company/trytrellus",
         "source_url": "https://www.trellus.ai",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -103162,10 +103194,10 @@
         "value": "https://x.com/trellusai",
         "source_url": "https://www.trellus.ai",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       }
     ],
@@ -105710,7 +105742,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (3d ago): Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
+        "text": "Hiring (4d ago): Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
         "source_url": "https://news.ycombinator.com/item?id=50862074"
       }
     ],
@@ -107101,7 +107133,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (25d ago)",
+        "text": "Raised money (26d ago)",
         "source_url": "https://www.sec.gov/Archives/edgar/data/2165091/000216509126000001/"
       }
     ],
@@ -109444,10 +109476,10 @@
         "https://www.sunflowerbank.com/about-us/who-we-are",
         "https://www.sunflowerbank.com/about-us/contact-us"
       ],
-      "enriched_at": "2026-12-11T01:23:46+00:00",
+      "enriched_at": "2026-12-16T03:40:23+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-11T01:23:26+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "Hotjar",
@@ -109496,10 +109528,10 @@
         "value": "seed",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109510,10 +109542,10 @@
         "value": "$4.2 million",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109524,10 +109556,10 @@
         "value": "San Francisco",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109538,10 +109570,10 @@
         "value": "https://www.sunflowerbank.com",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109552,10 +109584,10 @@
         "value": "An AI‑enhanced email app that curates a calm inbox with features like Magic Reply and an in‑app assistant named Sunny.",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109566,10 +109598,10 @@
         "value": "efficient on‑device semantic search and reply generation at scale while preserving user privacy",
         "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -109580,10 +109612,10 @@
         "value": "%20mortgagesupport@sunflowerbank.com",
         "source_url": "https://www.sunflowerbank.com/about-us/contact-us",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109594,10 +109626,10 @@
         "value": "brian.walsh@sunflowerbank.com",
         "source_url": "https://www.sunflowerbank.com/about-us/leadership",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109608,10 +109640,10 @@
         "value": "customerservice@sunflowerbank.com",
         "source_url": "https://www.sunflowerbank.com/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109622,10 +109654,10 @@
         "value": "mortgagesupport@sunflowerbank.com",
         "source_url": "https://www.sunflowerbank.com/about-us/contact-us",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109636,10 +109668,10 @@
         "value": "tmclientsupport@sunflowerbank.com",
         "source_url": "https://www.sunflowerbank.com/about-us/contact-us",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109650,10 +109682,10 @@
         "value": "+18888275564",
         "source_url": "https://www.sunflowerbank.com/",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109664,10 +109696,10 @@
         "value": "+19728069504",
         "source_url": "https://www.sunflowerbank.com/about-us/leadership",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109678,10 +109710,10 @@
         "value": "+18003314799",
         "source_url": "https://www.sunflowerbank.com/about-us/contact-us",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -109692,10 +109724,10 @@
         "value": "https://www.linkedin.com/company/sunflower-bank",
         "source_url": "https://www.sunflowerbank.com/about-us/contact-us",
         "evidence": "",
-        "run_id": "backfill-2026-12-11",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-10T22:12:02+00:00",
-        "last_seen": "2026-12-11T01:23:26+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       }
     ],
@@ -111608,13 +111640,13 @@
         "similarity": 0.658
       },
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.594
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.594
       },
       {
@@ -119858,13 +119890,13 @@
         "similarity": 0.545
       },
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.543
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.543
       },
       {
@@ -140322,7 +140354,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (12d ago)",
+        "text": "Hiring (13d ago)",
         "source_url": "https://news.ycombinator.com/item?id=50739801"
       }
     ],
@@ -141680,13 +141712,13 @@
       "pages_crawled": [
         "https://newlantern.ai/",
         "https://newlantern.ai/about",
-        "https://newlantern.ai/team",
-        "https://newlantern.ai/contact"
+        "https://newlantern.ai/contact",
+        "https://newlantern.ai/team"
       ],
-      "enriched_at": "2026-12-16T02:05:10+00:00",
+      "enriched_at": "2026-12-16T03:39:09+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "Framer",
@@ -141770,10 +141802,10 @@
         "value": "https://newlantern.ai",
         "source_url": "https://news.ycombinator.com/item?id=50911461",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -141784,10 +141816,10 @@
         "value": "New Lantern is a Series B company building software for radiologists, the doctors who read X-rays, CT scans and MRIs. We replace their old, separate tools with one fast workspace, with AI that helps write reports. We just announced our $55M",
         "source_url": "https://news.ycombinator.com/item?id=50911461",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -141798,10 +141830,10 @@
         "value": "President, Radiologist at Southern Radiology Ventures",
         "source_url": "https://news.ycombinator.com/item?id=50911461",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -141812,10 +141844,10 @@
         "value": "Radiologist at Main Street Radiology",
         "source_url": "https://news.ycombinator.com/item?id=50911461",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -141826,10 +141858,10 @@
         "value": "Musculoskeletal Radiologist and Executive Board Partner at Radiology Associates, LLP",
         "source_url": "https://news.ycombinator.com/item?id=50911461",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -141840,10 +141872,10 @@
         "value": "https://www.linkedin.com/company/new-lantern",
         "source_url": "https://newlantern.ai/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       }
     ],
@@ -142017,13 +142049,13 @@
       ],
       "pages_crawled": [
         "https://www.aboutgolf.com/",
-        "https://www.aboutgolf.com/about-us",
-        "https://www.aboutgolf.com/contact"
+        "https://www.aboutgolf.com/contact",
+        "https://www.aboutgolf.com/about-us"
       ],
-      "enriched_at": "2026-12-16T02:05:25+00:00",
+      "enriched_at": "2026-12-16T03:39:37+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "Webflow",
@@ -142077,10 +142109,10 @@
         "value": "Maumee, US",
         "source_url": "https://news.ycombinator.com/item?id=50904448",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142091,10 +142123,10 @@
         "value": "https://www.aboutgolf.com",
         "source_url": "https://news.ycombinator.com/item?id=50904448",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142105,10 +142137,10 @@
         "value": "I'm the Senior Director of Engineering at aboutGolf, and we're looking to add another strong engineering generalist to our team.",
         "source_url": "https://news.ycombinator.com/item?id=50904448",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142119,10 +142151,10 @@
         "value": "sales@aboutgolf.com",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142133,10 +142165,10 @@
         "value": "sales@aboutgolf.com.au",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142147,10 +142179,10 @@
         "value": "support@aboutgolf.com",
         "source_url": "https://www.aboutgolf.com/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142161,10 +142193,10 @@
         "value": "blake.padasak@aboutgolf.com",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142175,10 +142207,10 @@
         "value": "collin.burgess@aboutgolf.com",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142189,10 +142221,10 @@
         "value": "+18004454653",
         "source_url": "https://www.aboutgolf.com/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142203,10 +142235,10 @@
         "value": "https://x.com/aboutGolfsims",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142217,10 +142249,10 @@
         "value": "https://www.linkedin.com/company/aboutgolf-limited",
         "source_url": "https://www.aboutgolf.com/contact",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       }
     ],
@@ -142357,10 +142389,10 @@
         "https://waatr.ai/",
         "https://waatr.ai/team/"
       ],
-      "enriched_at": "2026-12-16T02:04:33+00:00",
+      "enriched_at": "2026-12-16T03:39:45+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": [
         {
           "name": "WordPress",
@@ -142404,11 +142436,11 @@
         "role": "Co‑founder",
         "org": "Waatr",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/jamesbaskin",
         "twitter": "",
         "github": "",
         "homepage": "",
-        "link_source": ""
+        "link_source": "search"
       },
       {
         "name": "Sarah Karsh",
@@ -142460,10 +142492,10 @@
         "value": "Toronto, Canada",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142474,10 +142506,10 @@
         "value": "https://waatr.ai",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142488,10 +142520,10 @@
         "value": "An AI‑powered platform that helps enterprise sales teams identify and prioritize the right buyers with a human‑touch outreach process.",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142502,10 +142534,10 @@
         "value": "Scaling the proprietary AI matching and data enrichment pipeline to serve large B2B accounts in real‑time.",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -142516,10 +142548,10 @@
         "value": "CEO & Co‑founder",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142530,10 +142562,10 @@
         "value": "https://www.linkedin.com/in/josh-mal",
         "source_url": "search",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.6
       },
       {
@@ -142544,10 +142576,10 @@
         "value": "Co‑founder",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142558,10 +142590,10 @@
         "value": "",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "schema.org Person markup",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142572,10 +142604,10 @@
         "value": "Josh Mal founded Waatr",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       },
       {
@@ -142586,11 +142618,25 @@
         "value": "James Baskin cofounded Waatr",
         "source_url": "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
         "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "james baskin|waatr",
+        "field": "linkedin",
+        "label": "James Baskin · linkedin",
+        "value": "https://www.linkedin.com/in/jamesbaskin",
+        "source_url": "search",
+        "evidence": "Waatr co-founders, CEO Josh Mal and James Baskin.",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T03:38:25+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 1,
+        "confidence": 0.6
       }
     ],
     "similar": [
@@ -142636,7 +142682,7 @@
           "https://betakit.com/waatr-launches-to-help-large-orgs-cut-through-ai-sales-slop-grenades/",
           "search"
         ],
-        "count": 10
+        "count": 11
       },
       {
         "at": "2026-12-15T11:00:00+00:00",
@@ -157379,278 +157425,6 @@
     "outreach": []
   },
   {
-    "company_name": "InstaSupply",
-    "core_product": "We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
-    "tech_stack": [],
-    "likely_bottleneck": "",
-    "value_prop_pitch": "",
-    "is_relevant": true,
-    "funding_stage": "",
-    "source_url": "https://news.ycombinator.com/item?id=50899659",
-    "discovered_at": "2026-12-16T02:04:14+00:00",
-    "funding_amount": "",
-    "hq": "Toronto, CA",
-    "website": "https://instasupply.ca",
-    "score": 40,
-    "last_seen": "2026-12-16T02:05:32+00:00",
-    "slug": "instasupply",
-    "score_parts": {
-      "fit": 15,
-      "identity": 9,
-      "people": 0,
-      "connections": 0,
-      "contact": 16
-    },
-    "gaps": [
-      "funding stage",
-      "funding amount",
-      "tech stack",
-      "founder",
-      "people profiles",
-      "investors",
-      "phone"
-    ],
-    "axes": {
-      "fit": 60,
-      "reach": 100,
-      "evidence": 16
-    },
-    "qualified": false,
-    "contact": {
-      "website": "https://instasupply.ca",
-      "emails": [
-        {
-          "value": "support@instasupply.ca",
-          "kind": "support",
-          "source_url": "https://instasupply.ca/"
-        },
-        {
-          "value": "hiring@instasupply.ca",
-          "kind": "person",
-          "source_url": "https://news.ycombinator.com/item?id=50899659"
-        }
-      ],
-      "phones": [],
-      "socials": {},
-      "contact_page": "https://instasupply.ca/contact/",
-      "product_access": [
-        {
-          "label": "Sign up",
-          "url": "https://instasupply.ca/signup/"
-        }
-      ],
-      "pages_crawled": [
-        "https://instasupply.ca/",
-        "https://instasupply.ca/about/",
-        "https://instasupply.ca/contact/"
-      ],
-      "enriched_at": "2026-12-16T02:05:31+00:00",
-      "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
-      "site_tech": [
-        {
-          "name": "Next.js",
-          "category": "framework"
-        },
-        {
-          "name": "Supabase",
-          "category": "backend"
-        },
-        {
-          "name": "React",
-          "category": "framework"
-        }
-      ]
-    },
-    "signals": [
-      {
-        "type": "hiring",
-        "source": "hn_who_is_hiring",
-        "url": "https://news.ycombinator.com/item?id=50899659",
-        "roles": [
-          "Senior Full-Stack Engineer (Backend-Focused)"
-        ],
-        "role_kinds": [
-          "eng"
-        ],
-        "posted_at": "2026-12-15T01:12:46Z",
-        "seen_at": "2026-12-16T02:04:14+00:00"
-      }
-    ],
-    "people": [],
-    "edges": [],
-    "outcome": null,
-    "decision": {
-      "action": "review",
-      "urgency": "warm",
-      "priority": 76.0,
-      "reasons": [
-        "lead score 40",
-        "signal strength 6.6/10: hiring",
-        "found 0 day(s) ago (hot)",
-        "good fit, below the 70 bar for unattended sending"
-      ],
-      "next_step": "Review the draft, then email hiring@instasupply.ca yourself",
-      "provider": "policy",
-      "score": 60
-    },
-    "trackbacks": [
-      {
-        "entity_type": "startup",
-        "entity_key": "instasupply",
-        "field": "hq",
-        "label": "hq: Toronto, CA",
-        "value": "Toronto, CA",
-        "source_url": "https://news.ycombinator.com/item?id=50899659",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "instasupply",
-        "field": "website",
-        "label": "website: https://instasupply.ca",
-        "value": "https://instasupply.ca",
-        "source_url": "https://news.ycombinator.com/item?id=50899659",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "instasupply",
-        "field": "core_product",
-        "label": "core_product: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
-        "value": "We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
-        "source_url": "https://news.ycombinator.com/item?id=50899659",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "instasupply",
-        "field": "email",
-        "label": "email: support@instasupply.ca",
-        "value": "support@instasupply.ca",
-        "source_url": "https://instasupply.ca/",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "instasupply",
-        "field": "email",
-        "label": "email: hiring@instasupply.ca",
-        "value": "hiring@instasupply.ca",
-        "source_url": "https://news.ycombinator.com/item?id=50899659",
-        "evidence": "",
-        "run_id": "20261216T020242Z",
-        "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      }
-    ],
-    "similar": [
-      {
-        "company_name": "Hercules",
-        "slug": "hercules",
-        "similarity": 0.587
-      },
-      {
-        "company_name": "Gaiia",
-        "slug": "gaiia",
-        "similarity": 0.541
-      },
-      {
-        "company_name": "Ace Waves",
-        "slug": "ace-waves",
-        "similarity": 0.536
-      },
-      {
-        "company_name": "Ora",
-        "slug": "ora",
-        "similarity": 0.522
-      },
-      {
-        "company_name": "StaysUp",
-        "slug": "staysup",
-        "similarity": 0.514
-      }
-    ],
-    "timeline": [
-      {
-        "at": "2026-12-16T02:05:32+00:00",
-        "kind": "discovered",
-        "items": [
-          "HQ: Toronto, CA",
-          "Website: https://instasupply.ca",
-          "Product: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time d",
-          "Published email: support@instasupply.ca",
-          "Published email: hiring@instasupply.ca"
-        ],
-        "source_urls": [
-          "https://news.ycombinator.com/item?id=50899659",
-          "https://instasupply.ca/"
-        ],
-        "count": 5
-      },
-      {
-        "at": "2026-12-15T01:12:46+00:00",
-        "kind": "hiring",
-        "items": [
-          "Hiring: Senior Full-Stack Engineer (Backend-Focused)"
-        ],
-        "source_urls": [
-          "https://news.ycombinator.com/item?id=50899659"
-        ],
-        "count": 1
-      }
-    ],
-    "watch": [],
-    "why_now": [
-      {
-        "signal": "hn",
-        "text": "Posted on Hacker News 0d ago (hiring or launch)",
-        "source_url": "https://news.ycombinator.com/item?id=50899659"
-      },
-      {
-        "signal": "hiring",
-        "text": "Hiring (1d ago): Senior Full-Stack Engineer (Backend-Focused)",
-        "source_url": "https://news.ycombinator.com/item?id=50899659"
-      }
-    ],
-    "warm_path": null,
-    "email_draft": {
-      "intent": "work_for",
-      "intent_reason": "found on a Hacker News hiring/launch post",
-      "to": "hiring@instasupply.ca",
-      "to_source_url": "https://news.ycombinator.com/item?id=50899659",
-      "subject": "InstaSupply: a thought on your stack",
-      "body": "Hi InstaSupply team,\n\nI saw you're hiring (Senior Full-Stack Engineer (Backend-Focused)) (https://news.ycombinator.com/item?id=50899659).\nI'd like to help on the engineering side.\n\nI came across InstaSupply: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel.\nI'm looking to join a team like yours.\n\nIs there a role, or a small project, where I could contribute?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
-      "mailto": "mailto:hiring%40instasupply.ca?subject=InstaSupply%3A%20a%20thought%20on%20your%20stack&body=Hi%20InstaSupply%20team%2C%0A%0AI%20saw%20you%27re%20hiring%20%28Senior%20Full-Stack%20Engineer%20%28Backend-Focused%29%29%20%28https%3A//news.ycombinator.com/item%3Fid%3D50899659%29.%0AI%27d%20like%20to%20help%20on%20the%20engineering%20side.%0A%0AI%20came%20across%20InstaSupply%3A%20We%20run%20a%20live%20marketplace%20platform%20with%20customer%2C%20partner%20and%20driver%20apps%2C%20a%20web%20app%2C%20an%20admin%20panel.%0AI%27m%20looking%20to%20join%20a%20team%20like%20yours.%0A%0AIs%20there%20a%20role%2C%20or%20a%20small%20project%2C%20where%20I%20could%20contribute%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
-      "needs_human": false,
-      "needs_human_reason": ""
-    },
-    "outreach": []
-  },
-  {
     "company_name": "Mokarran Industries",
     "core_product": "Mokarran Industries is a small defense research and development company in Charleston, South Carolina. We're lining up a part-time developer for a research project of several months, starting around mid-2027 if it's funded.",
     "tech_stack": [],
@@ -164028,13 +163802,13 @@
     ],
     "similar": [
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.726
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.726
       },
       {
@@ -167471,13 +167245,13 @@
         "similarity": 0.522
       },
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.506
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.506
       },
       {
@@ -168426,7 +168200,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (12d ago): Full Stack, Member of Technical Staff, Forward Deployed Engineer",
+        "text": "Hiring (13d ago): Full Stack, Member of Technical Staff, Forward Deployed Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50740289"
       }
     ],
@@ -169652,6 +169426,283 @@
       "to_source_url": "",
       "subject": "SEEKING FREELANCER: a thought on your stack",
       "body": "Hi SEEKING FREELANCER team,\n\nI saw you're hiring (Devops Engineer) (https://news.ycombinator.com/item?id=50352957).\nI'd like to help on the engineering side.\n\nI came across SEEKING FREELANCER: We're looking for an experienced devops freelancer to help manage and enhance our GCP + Terraform + GitLab based stack in our SOC2 / PCI.\nI'm looking to join a team like yours.\n\nIs there a role, or a small project, where I could contribute?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
+      "mailto": "",
+      "needs_human": false,
+      "needs_human_reason": ""
+    },
+    "outreach": []
+  },
+  {
+    "company_name": "InstaSupply",
+    "core_product": "We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
+    "tech_stack": [],
+    "likely_bottleneck": "",
+    "value_prop_pitch": "",
+    "is_relevant": true,
+    "funding_stage": "",
+    "source_url": "https://news.ycombinator.com/item?id=50899659",
+    "discovered_at": "2026-12-16T02:04:14+00:00",
+    "funding_amount": "",
+    "hq": "Toronto, CA",
+    "website": "https://instasupply.ca",
+    "score": 34,
+    "last_seen": "2026-12-16T02:05:32+00:00",
+    "slug": "instasupply",
+    "score_parts": {
+      "fit": 15,
+      "identity": 9,
+      "people": 0,
+      "connections": 0,
+      "contact": 10
+    },
+    "gaps": [
+      "funding stage",
+      "funding amount",
+      "tech stack",
+      "founder",
+      "people profiles",
+      "investors",
+      "phone"
+    ],
+    "axes": {
+      "fit": 60,
+      "reach": 83,
+      "evidence": 16
+    },
+    "qualified": false,
+    "contact": {
+      "website": "https://instasupply.ca",
+      "emails": [
+        {
+          "value": "support@instasupply.ca",
+          "kind": "support",
+          "source_url": "https://instasupply.ca/"
+        }
+      ],
+      "phones": [],
+      "socials": {},
+      "contact_page": "https://instasupply.ca/contact/",
+      "product_access": [
+        {
+          "label": "Sign up",
+          "url": "https://instasupply.ca/signup/"
+        }
+      ],
+      "pages_crawled": [
+        "https://instasupply.ca/",
+        "https://instasupply.ca/about/",
+        "https://instasupply.ca/contact/"
+      ],
+      "enriched_at": "2026-12-16T03:40:04+00:00",
+      "status": "ok",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
+      "site_tech": [
+        {
+          "name": "Next.js",
+          "category": "framework"
+        },
+        {
+          "name": "Supabase",
+          "category": "backend"
+        },
+        {
+          "name": "React",
+          "category": "framework"
+        }
+      ]
+    },
+    "signals": [
+      {
+        "type": "hiring",
+        "source": "hn_who_is_hiring",
+        "url": "https://news.ycombinator.com/item?id=50899659",
+        "roles": [
+          "Senior Full-Stack Engineer (Backend-Focused)"
+        ],
+        "role_kinds": [
+          "eng"
+        ],
+        "posted_at": "2026-12-15T01:12:46Z",
+        "seen_at": "2026-12-16T02:04:14+00:00"
+      }
+    ],
+    "people": [],
+    "edges": [],
+    "outcome": null,
+    "decision": {
+      "action": "watch",
+      "urgency": "cold",
+      "priority": 62.4,
+      "reasons": [
+        "lead score 34",
+        "signal strength 6.6/10: hiring",
+        "found 0 day(s) ago (hot)",
+        "not enough signal yet"
+      ],
+      "next_step": "Wait for more data",
+      "provider": "policy",
+      "score": 54
+    },
+    "trackbacks": [
+      {
+        "entity_type": "startup",
+        "entity_key": "instasupply",
+        "field": "hq",
+        "label": "hq: Toronto, CA",
+        "value": "Toronto, CA",
+        "source_url": "https://news.ycombinator.com/item?id=50899659",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "instasupply",
+        "field": "website",
+        "label": "website: https://instasupply.ca",
+        "value": "https://instasupply.ca",
+        "source_url": "https://news.ycombinator.com/item?id=50899659",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "instasupply",
+        "field": "core_product",
+        "label": "core_product: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
+        "value": "We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries.",
+        "source_url": "https://news.ycombinator.com/item?id=50899659",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "instasupply",
+        "field": "email",
+        "label": "email: support@instasupply.ca",
+        "value": "support@instasupply.ca",
+        "source_url": "https://instasupply.ca/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-16",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "instasupply",
+        "field": "email",
+        "label": "email: hiring@instasupply.ca",
+        "value": "hiring@instasupply.ca",
+        "source_url": "https://news.ycombinator.com/item?id=50899659",
+        "evidence": "",
+        "run_id": "20261216T020242Z",
+        "first_seen": "2026-12-16T02:05:32+00:00",
+        "last_seen": "2026-12-16T02:05:32+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "similar": [
+      {
+        "company_name": "Hercules",
+        "slug": "hercules",
+        "similarity": 0.587
+      },
+      {
+        "company_name": "Gaiia",
+        "slug": "gaiia",
+        "similarity": 0.541
+      },
+      {
+        "company_name": "Ace Waves",
+        "slug": "ace-waves",
+        "similarity": 0.536
+      },
+      {
+        "company_name": "Ora",
+        "slug": "ora",
+        "similarity": 0.522
+      },
+      {
+        "company_name": "StaysUp",
+        "slug": "staysup",
+        "similarity": 0.514
+      }
+    ],
+    "timeline": [
+      {
+        "at": "2026-12-16T02:05:32+00:00",
+        "kind": "discovered",
+        "items": [
+          "HQ: Toronto, CA",
+          "Website: https://instasupply.ca",
+          "Product: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time d",
+          "Published email: support@instasupply.ca"
+        ],
+        "source_urls": [
+          "https://news.ycombinator.com/item?id=50899659",
+          "https://instasupply.ca/"
+        ],
+        "count": 4
+      },
+      {
+        "at": "2026-12-16T02:05:32+00:00",
+        "kind": "learned",
+        "items": [
+          "Published email: hiring@instasupply.ca"
+        ],
+        "source_urls": [
+          "https://news.ycombinator.com/item?id=50899659"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-12-15T01:12:46+00:00",
+        "kind": "hiring",
+        "items": [
+          "Hiring: Senior Full-Stack Engineer (Backend-Focused)"
+        ],
+        "source_urls": [
+          "https://news.ycombinator.com/item?id=50899659"
+        ],
+        "count": 1
+      }
+    ],
+    "watch": [],
+    "why_now": [
+      {
+        "signal": "hn",
+        "text": "Posted on Hacker News 0d ago (hiring or launch)",
+        "source_url": "https://news.ycombinator.com/item?id=50899659"
+      },
+      {
+        "signal": "hiring",
+        "text": "Hiring (1d ago): Senior Full-Stack Engineer (Backend-Focused)",
+        "source_url": "https://news.ycombinator.com/item?id=50899659"
+      }
+    ],
+    "warm_path": null,
+    "email_draft": {
+      "intent": "work_for",
+      "intent_reason": "found on a Hacker News hiring/launch post",
+      "to": "",
+      "to_source_url": "",
+      "subject": "InstaSupply: a thought on your stack",
+      "body": "Hi InstaSupply team,\n\nI saw you're hiring (Senior Full-Stack Engineer (Backend-Focused)) (https://news.ycombinator.com/item?id=50899659).\nI'd like to help on the engineering side.\n\nI came across InstaSupply: We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel.\nI'm looking to join a team like yours.\n\nIs there a role, or a small project, where I could contribute?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
       "mailto": "",
       "needs_human": false,
       "needs_human_reason": ""
@@ -171188,7 +171239,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (41d ago): Robotics, Hardware Engineer, Simulation Engineer",
+        "text": "Hiring (42d ago): Robotics, Hardware Engineer, Simulation Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50361229"
       }
     ],
@@ -172260,7 +172311,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (12d ago): AI Engineer (Forward Deployed)",
+        "text": "Hiring (13d ago): AI Engineer (Forward Deployed)",
         "source_url": "https://news.ycombinator.com/item?id=50740373"
       }
     ],
@@ -173013,7 +173064,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (34d ago): Research Partner Program",
+        "text": "Hiring (35d ago): Research Partner Program",
         "source_url": "https://news.ycombinator.com/item?id=50449027"
       }
     ],
@@ -176237,10 +176288,10 @@
       "pages_crawled": [
         "https://starloomai.com/"
       ],
-      "enriched_at": "2026-12-16T02:05:17+00:00",
+      "enriched_at": "2026-12-16T03:40:09+00:00",
       "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": []
     },
     "signals": [
@@ -176285,10 +176336,10 @@
         "value": "https://starloomai.com",
         "source_url": "https://news.ycombinator.com/item?id=50905278",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -176299,10 +176350,10 @@
         "value": "Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration breaks silently: records go missing, get written twice, or land wrong in",
         "source_url": "https://news.ycombinator.com/item?id=50905278",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       },
       {
@@ -176313,10 +176364,10 @@
         "value": "hello@starloomai.com",
         "source_url": "https://starloomai.com/",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 1.0
       }
     ],
@@ -182727,7 +182778,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (42d ago): Research Engineer",
+        "text": "Hiring (43d ago): Research Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50347596"
       }
     ],
@@ -188355,7 +188406,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (36d ago): REMOTE (US)",
+        "text": "Hiring (37d ago): REMOTE (US)",
         "source_url": "https://news.ycombinator.com/item?id=50420399"
       }
     ],
@@ -191036,10 +191087,10 @@
       "contact_page": "",
       "product_access": [],
       "pages_crawled": [],
-      "enriched_at": "2026-12-16T02:05:20+00:00",
+      "enriched_at": "2026-12-16T03:40:16+00:00",
       "status": "crawl_failed",
-      "attempts": 0,
-      "last_attempt": "",
+      "attempts": 1,
+      "last_attempt": "2026-12-16T03:38:25+00:00",
       "site_tech": []
     },
     "signals": [
@@ -191084,10 +191135,10 @@
         "value": "We’re hiring for two roles: a strong generalist Software Engineer and a Data Analyst.",
         "source_url": "https://news.ycombinator.com/item?id=50904562",
         "evidence": "",
-        "run_id": "20261216T020242Z",
+        "run_id": "backfill-2026-12-16",
         "first_seen": "2026-12-16T02:05:32+00:00",
-        "last_seen": "2026-12-16T02:05:32+00:00",
-        "seen_count": 1,
+        "last_seen": "2026-12-16T03:38:25+00:00",
+        "seen_count": 2,
         "confidence": 0.4
       }
     ],
@@ -192871,7 +192922,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (32d ago): 2027 Interns",
+        "text": "Hiring (33d ago): 2027 Interns",
         "source_url": "https://news.ycombinator.com/item?id=50477398"
       }
     ],
@@ -199770,7 +199821,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (42d ago): Senior, Staff Full-stack Engineers",
+        "text": "Hiring (43d ago): Senior, Staff Full-stack Engineers",
         "source_url": "https://news.ycombinator.com/item?id=50347217"
       }
     ],
