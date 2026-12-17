@@ -1,0 +1,469 @@
+{
+  "run_id": "20261217T123800Z",
+  "started_at": "2026-12-17T12:38:00+00:00",
+  "duration_s": 151.3,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 252,
+    "selected": 10,
+    "crawled": 8,
+    "extracted": 5,
+    "relevant": 5,
+    "valid": 5
+  },
+  "tokens": 20347,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 120,
+    "rss": 52,
+    "hn": 35,
+    "web": 24,
+    "edgar": 9
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round July 2026",
+      "Series A round for developer tooling startup building vector search API for Next.js apps",
+      "seed funding announced for retrieval-augmented generation startup targeting web app developers",
+      "founder interview with startup creating RAG engine for data-heavy SaaS products July 2026",
+      "venture capital invests in early-stage search infrastructure startup using hybrid vector DB"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG engine",
+      "vector DB",
+      "developer tooling",
+      "search infrastructure"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 34,
+        "accepted": 28,
+        "score_sum": 2120,
+        "yield": 0.824,
+        "avg_score": 75.7
+      },
+      "yc": {
+        "crawled": 14,
+        "accepted": 14,
+        "score_sum": 824,
+        "yield": 1.0,
+        "avg_score": 58.9
+      },
+      "hiring": {
+        "crawled": 100,
+        "accepted": 99,
+        "score_sum": 3173,
+        "yield": 0.99,
+        "avg_score": 32.1
+      },
+      "edgar": {
+        "crawled": 26,
+        "accepted": 5,
+        "score_sum": 328,
+        "yield": 0.192,
+        "avg_score": 65.6
+      },
+      "hn": {
+        "crawled": 3,
+        "accepted": 1,
+        "score_sum": 27,
+        "yield": 0.333,
+        "avg_score": 27.0
+      },
+      "web": {
+        "crawled": 19,
+        "accepted": 18,
+        "score_sum": 1326,
+        "yield": 0.947,
+        "avg_score": 73.7
+      },
+      "launch_hn": {
+        "crawled": 1,
+        "accepted": 1,
+        "score_sum": 38,
+        "yield": 1.0,
+        "avg_score": 38.0
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 2,
+      "web": 3,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 84,
+    "fallbacks": 0,
+    "avg_latency_ms": 56.2,
+    "jev_input_tokens": 40085,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-17T12:38:00+00:00",
+      "offset_s": 0.0,
+      "duration_s": 15.94,
+      "status": "ok",
+      "counts": {
+        "candidates": 252,
+        "src_hn": 34,
+        "src_launch_hn": 1,
+        "src_rss": 52,
+        "src_yc": 12,
+        "src_web": 24,
+        "src_edgar": 9,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-17T12:38:16+00:00",
+      "offset_s": 15.94,
+      "duration_s": 4.37,
+      "status": "ok",
+      "counts": {
+        "in": 252,
+        "selected": 10,
+        "hiring_lane": 0,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 2, 'web': 3, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-17T12:38:21+00:00",
+      "offset_s": 20.31,
+      "duration_s": 13.95,
+      "status": "ok",
+      "counts": {
+        "requested": 10,
+        "crawled": 8
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-17T12:38:35+00:00",
+      "offset_s": 34.26,
+      "duration_s": 64.06,
+      "status": "ok",
+      "counts": {
+        "extracted": 5,
+        "relevant": 5,
+        "valid": 5
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-17T12:39:39+00:00",
+      "offset_s": 98.32,
+      "duration_s": 46.09,
+      "status": "ok",
+      "counts": {
+        "startups": 5,
+        "websites": 5,
+        "emails": 5,
+        "phones": 1
+      },
+      "notes": [
+        "structured data: 2 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "team llm: 11 people proposed, 11 grounded",
+        "team page: +10 people, +10 edges"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-17T12:40:25+00:00",
+      "offset_s": 144.41,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 72
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-17T12:40:25+00:00",
+      "offset_s": 144.41,
+      "duration_s": 3.3,
+      "status": "ok",
+      "counts": {
+        "startups": 5,
+        "people": 21,
+        "edges": 29
+      },
+      "notes": []
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.42,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 1.01,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 52,
+      "seconds": 1.66,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 35,
+      "seconds": 1.99,
+      "error": ""
+    },
+    "web": {
+      "candidates": 24,
+      "seconds": 11.89,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 9,
+      "seconds": 15.94,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 14317,
+    "completion_tokens": 6030,
+    "total_tokens": 20347,
+    "calls": 8,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 11301,
+        "completion_tokens": 4720,
+        "total_tokens": 16021,
+        "calls": 6
+      },
+      "team": {
+        "prompt_tokens": 3016,
+        "completion_tokens": 1310,
+        "total_tokens": 4326,
+        "calls": 2
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 14317,
+        "completion_tokens": 6030,
+        "total_tokens": 20347,
+        "calls": 8
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 14317,
+        "completion_tokens": 6030,
+        "total_tokens": 20347,
+        "calls": 8
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 252,
+    "crawled": 8,
+    "extracted": 5,
+    "relevant": 5,
+    "valid": 5,
+    "sources": {
+      "web": 1,
+      "rss": 1,
+      "yc": 2,
+      "hn": 1
+    },
+    "people": 21,
+    "edges": 29,
+    "dropped_ungrounded": 6,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 5,
+    "with_website": 5,
+    "with_email": 3,
+    "with_phone": 1,
+    "people_linked": 3,
+    "avg_score": 72.4,
+    "qualified": 3,
+    "avg_qualified_score": 87.7,
+    "issues": {
+      "extraction error": 1,
+      "warn: empty tech_stack": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "ventureburn.com/qdrant-raises-50m",
+      "avpcap.com/qdrant-raises-50-million-series-b-to-define-composable-vector-search-as-core-infrastructure-for-production-ai"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Ora",
+      "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-th-1255940",
+      "source": "web",
+      "people": 5,
+      "edges": 5,
+      "score": 78,
+      "gaps": [
+        "people profiles",
+        "email"
+      ],
+      "website": "https://ora.organic",
+      "emails": 0,
+      "phones": 1
+    },
+    {
+      "company": "Valency",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "source": "rss",
+      "people": 8,
+      "edges": 8,
+      "score": 97,
+      "gaps": [
+        "phone"
+      ],
+      "website": "https://www.valency.io",
+      "emails": 3,
+      "phones": 0
+    },
+    {
+      "company": "Revyl",
+      "url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
+      "source": "yc",
+      "people": 2,
+      "edges": 5,
+      "score": 88,
+      "gaps": [
+        "location",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://revyl.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Rendermate",
+      "url": "https://rendermate.com",
+      "source": "hn",
+      "people": 0,
+      "edges": 0,
+      "score": 33,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "founder",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "website": "https://rendermate.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "stagewise",
+      "url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
+      "source": "yc",
+      "people": 1,
+      "edges": 1,
+      "score": 66,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.stagewise.io",
+      "emails": 0,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2170631/000217063126000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    },
+    {
+      "url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+      "source": "rss",
+      "reasons": [
+        "extraction error"
+      ]
+    }
+  ],
+  "errors": [
+    "extract failed https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/: 2 validation errors for Extraction\nedges.2.rel\n  Input should be 'founded', 'cofounded', 'works_at', 'invested_in', 'advises', 'backed_by', 'competitor_of', 'previously_at', 'partner_of', 'customer_of' or 'acquired_by' [type=literal_error, input_value='board_member_of', input_type=str]\n    For"
+  ],
+  "diff": {
+    "added": [
+      {
+        "company": "Valency",
+        "score": 97,
+        "source": "rss"
+      },
+      {
+        "company": "Revyl",
+        "score": 88,
+        "source": "yc"
+      },
+      {
+        "company": "Rendermate",
+        "score": 33,
+        "source": "hn"
+      },
+      {
+        "company": "stagewise",
+        "score": 66,
+        "source": "yc"
+      }
+    ],
+    "updated": [
+      {
+        "company": "Ora",
+        "score": 78,
+        "score_before": 74,
+        "source": "web"
+      }
+    ]
+  }
+}

@@ -1,219 +1,50 @@
 {
-  "generated_at": "2026-12-16T16:53:34+00:00",
+  "generated_at": "2026-12-17T12:40:25+00:00",
   "findings": [
     {
-      "company_name": "Tinfoil, Inc.",
-      "core_product": "An AI cloud platform that provides private, verifiable computation for chat, inference, containers, and agent workloads.",
+      "company_name": "Ora",
+      "core_product": "Infrastructure that enables AI agents to discover, interact with, and complete tasks on websites and services without requiring businesses to redesign their sites.",
       "tech_stack": [
-        "Docker",
-        "OpenAI‑compatible API",
-        "secure enclaves"
+        "Vercel",
+        "MongoDB",
+        "Auth0",
+        "Stripe"
       ],
-      "likely_bottleneck": "Scaling secure‑enclave compute while maintaining low latency for interactive AI workloads",
-      "value_prop_pitch": "You could offload the enclave orchestration to a Next.js front‑end that pre‑fetches and caches vector embeddings, dramatically cutting round‑trip latency. Then a semantic search layer would let you route each request to the smallest possible enclave, saving compute and cost.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$12.48M",
-      "hq": "San Francisco, California",
-      "website": "https://tinfoil.sh",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
-      "discovered_at": "2026-12-16T16:51:49+00:00",
-      "source": "edgar",
-      "score": 80,
-      "gaps": [
-        "investors"
-      ],
-      "contact": {
-        "website": "https://tinfoil.sh",
-        "emails": [
-          {
-            "value": "contact@tinfoil.sh",
-            "kind": "general",
-            "source_url": "https://tinfoil.sh/"
-          },
-          {
-            "value": "work@tinfoil.sh",
-            "kind": "person",
-            "source_url": "https://tinfoil.sh/contact"
-          },
-          {
-            "value": "legal@tinfoil.sh",
-            "kind": "other",
-            "source_url": "https://tinfoil.sh/contact"
-          },
-          {
-            "value": "security@tinfoil.sh",
-            "kind": "other",
-            "source_url": "https://tinfoil.sh/contact"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+17076562728",
-            "kind": "main",
-            "source_url": "https://tinfoil.sh/contact"
-          }
-        ],
-        "socials": {
-          "github": "https://github.com/tinfoilsh",
-          "twitter": "https://x.com/TinfoilAI",
-          "linkedin": "https://www.linkedin.com/company/94894201"
-        },
-        "contact_page": "https://tinfoil.sh/contact",
-        "product_access": [
-          {
-            "label": "Get Started",
-            "url": "https://dash.tinfoil.sh"
-          },
-          {
-            "label": "Docs",
-            "url": "https://docs.tinfoil.sh"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://tinfoil.sh/pricing"
-          }
-        ],
-        "pages_crawled": [
-          "https://tinfoil.sh/",
-          "https://tinfoil.sh/contact",
-          "https://tinfoil.sh/company"
-        ],
-        "enriched_at": "2026-12-16T16:52:51+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "Plausible",
-            "category": "analytics"
-          },
-          {
-            "name": "Vercel",
-            "category": "hosting"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-16T10:14:39-05:00",
-          "seen_at": "2026-12-16T16:52:48+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Tanya Verma",
-          "role": "CEO, Executive Officer, Director",
-          "org": "Tinfoil, Inc.",
-          "evidence": "Signed by Tanya Verma, CEO.",
-          "linkedin": "https://www.linkedin.com/in/tanya-verma-130a23124",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tinfoil.sh/company"
-        },
-        {
-          "name": "Alexandre Servan‑Schreiber",
-          "role": "Executive Officer, Director",
-          "org": "Tinfoil, Inc.",
-          "evidence": "Alexandre Servan‑Schreiber — Executive Officer, Director",
-          "linkedin": "https://www.linkedin.com/in/sacha-servan-schreiber-308341305",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tinfoil.sh/company"
-        },
-        {
-          "name": "Jules Drean",
-          "role": "Executive Officer, Director",
-          "org": "Tinfoil, Inc.",
-          "evidence": "Jules Drean — Executive Officer, Director",
-          "linkedin": "https://www.linkedin.com/in/jdrean",
-          "twitter": "https://x.com/julesdrean",
-          "github": "https://github.com/jdrean",
-          "homepage": "https://tinfoil.sh",
-          "link_source": "https://tinfoil.sh/company"
-        },
-        {
-          "name": "Sacha Servan-Schreiber",
-          "role": "",
-          "org": "Tinfoil, Inc.",
-          "evidence": "schema.org Person markup",
-          "linkedin": "https://www.linkedin.com/in/sacha-servan-schreiber-308341305",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tinfoil.sh/"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Edelbyte",
-      "core_product": "A unified data platform that consolidates search, analytics, vector, graph and geospatial workloads into a single service for AI agents and enterprise applications.",
-      "tech_stack": [
-        "Apache Iceberg",
-        "Parquet",
-        "S3",
-        "Kafka",
-        "PostgreSQL",
-        "MySQL",
-        "Claude",
-        "Codex",
-        "Grafana",
-        "Tableau",
-        "Jupyter"
-      ],
-      "likely_bottleneck": "efficiently scaling vector‑semantic search and query latency across petabyte‑scale datasets while maintaining low‑cost usage‑based pricing",
-      "value_prop_pitch": "We can build a Next.js front‑end that surfaces your vector‑semantic search results instantly, letting developers prototype agent‑driven queries without waiting on backend latency. Coupled with a managed vector index layer, you’ll eliminate the scaling bottleneck and keep millisecond response times even at petabyte scale.",
+      "likely_bottleneck": "Scaling real‑time agent transaction processing and seamless API integration across heterogeneous web services.",
+      "value_prop_pitch": "You can eliminate the scaling bottleneck by building a Next.js edge layer that normalizes agent requests and caches responses, while a vector semantic search index instantly matches agent intents to the right APIs. This gives you sub‑millisecond routing and reduces compute costs dramatically, letting agents complete tasks 170% more often.",
       "is_relevant": true,
       "funding_stage": "Series A",
-      "funding_amount": "$70M",
-      "hq": "",
-      "website": "https://edelbyte.io",
-      "source_url": "https://www.unite.ai/edelbyte-raises-70m-to-build-data-infrastructure-for-ai-agents/",
-      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "funding_amount": "$75M",
+      "hq": "San Francisco, CA",
+      "website": "https://ora.organic",
+      "source_url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-th-1255940",
+      "discovered_at": "2026-12-17T12:38:35+00:00",
       "source": "web",
-      "score": 85,
+      "score": 78,
       "gaps": [
-        "location",
-        "email",
-        "phone"
+        "people profiles",
+        "email"
       ],
       "contact": {
-        "website": "https://edelbyte.io",
+        "website": "https://ora.organic",
         "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/edelbyte-io",
-          "twitter": "https://x.com/edelbyte_io"
-        },
-        "contact_page": "https://edelbyte.io/contact",
-        "product_access": [
+        "phones": [
           {
-            "label": "Pricing",
-            "url": "https://edelbyte.io/pricing"
+            "value": "+14317843178",
+            "kind": "main",
+            "source_url": "https://ora.organic/"
           }
         ],
+        "socials": {},
+        "contact_page": "https://ora.organic/contact",
+        "product_access": [],
         "pages_crawled": [
-          "https://edelbyte.io/",
-          "https://edelbyte.io/contact",
-          "https://edelbyte.io/about"
+          "https://ora.organic/",
+          "https://ora.organic/contact",
+          "https://ora.organic/about",
+          "https://ora.organic/team"
         ],
-        "enriched_at": "2026-12-16T16:52:56+00:00",
+        "enriched_at": "2026-12-17T12:39:46+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -223,30 +54,19 @@
         {
           "type": "funding",
           "source": "web",
-          "url": "https://www.unite.ai/edelbyte-raises-70m-to-build-data-infrastructure-for-ai-agents/",
+          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-th-1255940",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-16T16:52:48+00:00"
+          "seen_at": "2026-12-17T12:39:39+00:00"
         }
       ],
       "people": [
         {
-          "name": "Avner Aharoni",
-          "role": "CEO",
-          "org": "Edelbyte",
-          "evidence": "CEO Avner Aharoni",
-          "linkedin": "https://www.linkedin.com/in/avner-aharoni",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Evgeney Ryzhyk",
-          "role": "CTO",
-          "org": "Edelbyte",
-          "evidence": "CTO Evgeney Ryzhyk",
+          "name": "Assaf Elovic",
+          "role": "Co-Founder and CEO of Ora",
+          "org": "Ora",
+          "evidence": "Assaf Elovic, Co-Founder and CEO of Ora",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -254,10 +74,10 @@
           "link_source": ""
         },
         {
-          "name": "Alexander Sloutsky",
-          "role": "VP Engineering",
-          "org": "Edelbyte",
-          "evidence": "VP Engineering Alexander Sloutsky",
+          "name": "Liad Yosef",
+          "role": "Co-Founder and CTO of Ora",
+          "org": "Ora",
+          "evidence": "Liad Yosef, Co-Founder and CTO of Ora",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -265,10 +85,10 @@
           "link_source": ""
         },
         {
-          "name": "Yoni Leibowitz",
-          "role": "VP Platform Engineering",
-          "org": "Edelbyte",
-          "evidence": "VP Platform Engineering Yoni Leibowitz",
+          "name": "Dean Meyer",
+          "role": "Partner at Sequoia Capital",
+          "org": "Sequoia Capital",
+          "evidence": "Dean Meyer, Partner at Sequoia Capital",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -276,10 +96,21 @@
           "link_source": ""
         },
         {
-          "name": "Bogomil Balkansky",
-          "role": "Partner",
-          "org": "Sequoia",
-          "evidence": "Sequoia partner Bogomil Balkansky described the demand Edelbyte is targeting",
+          "name": "Adam Fisher",
+          "role": "Partner at Bessemer Venture Partners",
+          "org": "Bessemer Venture Partners",
+          "evidence": "Adam Fisher, Partner at Bessemer Venture Partners",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Juriaan Duizendstraal",
+          "role": "Partner at Index Ventures",
+          "org": "Index Ventures",
+          "evidence": "Juriaan Duizendstraal, Partners at Index Ventures",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -289,141 +120,116 @@
       ],
       "edges": [
         {
-          "src": "Avner Aharoni",
+          "src": "Assaf Elovic",
           "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "CEO Avner Aharoni"
+          "dst": "Ora",
+          "evidence": "Assaf Elovic, Co-Founder and CEO of Ora"
         },
         {
-          "src": "Evgeney Ryzhyk",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "CTO Evgeney Ryzhyk"
+          "src": "Liad Yosef",
+          "rel": "cofounded",
+          "dst": "Ora",
+          "evidence": "Liad Yosef, Co-Founder and CTO of Ora"
         },
         {
-          "src": "Alexander Sloutsky",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "VP Engineering Alexander Sloutsky"
-        },
-        {
-          "src": "Yoni Leibowitz",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "VP Platform Engineering Yoni Leibowitz"
-        },
-        {
-          "src": "Avner Aharoni",
-          "rel": "previously_at",
-          "dst": "Microsoft",
-          "evidence": "All four are former Microsoft data‑infrastructure experts"
-        },
-        {
-          "src": "Evgeney Ryzhyk",
-          "rel": "previously_at",
-          "dst": "Microsoft",
-          "evidence": "All four are former Microsoft data‑infrastructure experts"
-        },
-        {
-          "src": "Alexander Sloutsky",
-          "rel": "previously_at",
-          "dst": "Microsoft",
-          "evidence": "All four are former Microsoft data‑infrastructure experts"
-        },
-        {
-          "src": "Yoni Leibowitz",
-          "rel": "previously_at",
-          "dst": "Microsoft",
-          "evidence": "All four are former Microsoft data‑infrastructure experts"
-        },
-        {
-          "src": "Sequoia",
+          "src": "Dean Meyer",
           "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "$70 million in funding led by Sequoia"
+          "dst": "Ora",
+          "evidence": "Dean Meyer, Partner at Sequoia Capital"
         },
         {
-          "src": "Quiet Capital",
+          "src": "Adam Fisher",
           "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "$70 million in funding led by Sequoia and Quiet Capital"
+          "dst": "Ora",
+          "evidence": "Adam Fisher, Partner at Bessemer Venture Partners"
         },
         {
-          "src": "Greenoaks",
+          "src": "Juriaan Duizendstraal",
           "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "The wider investor roster includes Greenoaks"
+          "dst": "Ora",
+          "evidence": "Juriaan Duizendstraal, Partners at Index Ventures"
         }
       ]
     },
     {
-      "company_name": "Yonder",
-      "core_product": "A digital credit‑card fintech platform for consumers expanding across Europe.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the payments and transaction processing infrastructure to handle rapid international growth.",
-      "value_prop_pitch": "We can rebuild your front‑end with Next.js to deliver ultra‑fast, SEO‑friendly user experiences that keep latency low even as traffic spikes. Then we’ll add a vector‑based semantic search layer so you can instantly surface relevant transaction data and insights for your users, reducing backend load and improving reliability.",
+      "company_name": "Valency",
+      "core_product": "A platform that lets academics publish papers with DOI support, AI‑assisted review and privacy‑focused search, acting as a modern, AI‑ready alternative to arXiv.",
+      "tech_stack": [
+        "Model Context Protocol",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "likely_bottleneck": "Scaling fast, semantic search across millions of papers while keeping AI‑review latency low.",
+      "value_prop_pitch": "I can rebuild your search layer with Next.js API routes backed by a vector‑semantic index so queries return in milliseconds, and integrate a plug‑and‑play AI reviewer that runs on the same stack. This will eliminate latency bottlenecks and let you scale to the whole scholarly corpus without adding engineering headcount.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "£38m",
-      "hq": "London",
-      "website": "https://www.yonder.com",
-      "source_url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
-      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "funding_stage": "seed",
+      "funding_amount": "$6.2M",
+      "hq": "San Francisco",
+      "website": "https://www.valency.io",
+      "source_url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "discovered_at": "2026-12-17T12:38:35+00:00",
       "source": "rss",
-      "score": 45,
+      "score": 97,
       "gaps": [
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.yonder.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/yondercard",
-          "twitter": "https://x.com/yondercard"
-        },
-        "contact_page": "https://www.yonder.com/contact",
-        "product_access": [
+        "website": "https://www.valency.io",
+        "emails": [
           {
-            "label": "Sign up",
-            "url": "https://www.yonder.com/download"
+            "value": "sales@valency.io",
+            "kind": "sales",
+            "source_url": "https://www.valency.io/about/"
           },
           {
-            "label": "Sign up",
-            "url": "https://web.yonder.com/eligibility?step=GettingToKnowYou"
+            "value": "media@valency.io",
+            "kind": "press",
+            "source_url": "https://www.valency.io/about/"
+          },
+          {
+            "value": "support@valency.io",
+            "kind": "support",
+            "source_url": "https://www.valency.io/contact/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/valencyio",
+          "twitter": "https://x.com/valencyio"
+        },
+        "contact_page": "https://www.valency.io/contact/",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://www.valency.io/pricing/"
+          },
+          {
+            "label": "Sign up (opens in a new tab)",
+            "url": "https://hub.valency.io/newhub/signup"
+          },
+          {
+            "label": "Docs Hub (opens in a new tab)",
+            "url": "https://hub.valency.io/newhub/docs"
           }
         ],
         "pages_crawled": [
-          "https://www.yonder.com/",
-          "https://www.yonder.com/contact",
-          "https://www.yonder.com/about",
-          "https://www.yonder.com/team"
+          "https://www.valency.io/",
+          "https://www.valency.io/about/",
+          "https://www.valency.io/contact/"
         ],
-        "enriched_at": "2026-12-16T16:53:10+00:00",
+        "enriched_at": "2026-12-17T12:39:58+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Webflow",
-            "category": "cms"
+            "name": "Astro",
+            "category": "framework"
           },
           {
-            "name": "Segment",
+            "name": "PostHog",
             "category": "analytics"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
           }
         ]
       },
@@ -431,72 +237,74 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Wed, 16 Dec 2026 14:25:09 GMT",
-          "seen_at": "2026-12-16T16:52:48+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "Enabled Talent",
-      "core_product": "An employment platform that provides a talent passport for people with disabilities, matching them with inclusive employers and supporting onboarding.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the matching algorithm and maintaining data privacy as the platform expands to multiple international markets with diverse language and regulatory requirements.",
-      "value_prop_pitch": "We can rebuild your front‑end with Next.js to deliver fast, localized experiences across all new markets, while a vector‑based semantic search layer will instantly surface the most relevant job matches for each candidate’s unique accessibility needs. This combination will reduce latency, improve relevance, and let your engineering team focus on core product features rather than scaling search infrastructure.",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Sudbury, Canada",
-      "website": "",
-      "source_url": "https://betakit.com/enabled-talent-rolls-out-its-inclusive-employment-platform-to-international-markets/",
-      "discovered_at": "2026-12-16T16:51:49+00:00",
-      "source": "rss",
-      "score": 28,
-      "gaps": [
-        "funding stage",
-        "website",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-16T16:53:19+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "rss",
-          "url": "https://betakit.com/enabled-talent-rolls-out-its-inclusive-employment-platform-to-international-markets/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Fri, 04 Dec 2026 20:48:34 +0000",
-          "seen_at": "2026-12-16T16:52:48+00:00"
+          "posted_at": "Wed, 16 Dec 2026 20:40:08 +0000",
+          "seen_at": "2026-12-17T12:39:39+00:00"
         }
       ],
       "people": [
         {
-          "name": "Amandipp Singh",
-          "role": "Founder",
-          "org": "Enabled Talent",
-          "evidence": "founder Amandipp Singh announced plans to roll out an international version of Enabled Talent’s Enable Canada initiative",
+          "name": "Joshua Bloom",
+          "role": "Founder & CEO",
+          "org": "Valency",
+          "evidence": "newly launched startup named Valency, founded by UC Berkeley astronomy professor Joshua Bloom",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Ryan Anderson",
+          "role": "Co‑founder",
+          "org": "Valency",
+          "evidence": "co‑founded the company with former IBM technologist Ryan Anderson",
+          "linkedin": "https://www.linkedin.com/in/ryananderson",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.valency.io/about/"
+        },
+        {
+          "name": "Steinn Sigurðsson",
+          "role": "Advisor",
+          "org": "Valency",
+          "evidence": "one of the startup’s advisers is Steinn Sigurðsson",
+          "linkedin": "https://www.linkedin.com/in/steinn-sigurdsson-6406398",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.valency.io/about/"
+        },
+        {
+          "name": "Ion Stoica",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "Angel investors include fellow professor and Databricks co‑founder Ion Stoica",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Jeff Hammerbacher",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "Angel investors include ... investor and Cloudera co‑founder Jeff Hammerbacher",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Freddy Kerrest",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "Angel investors include ... Okta co‑founder Freddy Kerrest",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -506,73 +314,127 @@
       ],
       "edges": [
         {
-          "src": "Amandipp Singh",
+          "src": "Joshua Bloom",
           "rel": "founded",
-          "dst": "Enabled Talent",
-          "evidence": "founder Amandipp Singh announced plans to roll out an international version of Enabled Talent’s Enable Canada initiative"
+          "dst": "Valency",
+          "evidence": "newly launched startup named Valency, founded by UC Berkeley astronomy professor Joshua Bloom"
+        },
+        {
+          "src": "Ryan Anderson",
+          "rel": "cofounded",
+          "dst": "Valency",
+          "evidence": "co‑founded the company with former IBM technologist Ryan Anderson"
+        },
+        {
+          "src": "Steinn Sigurðsson",
+          "rel": "advises",
+          "dst": "Valency",
+          "evidence": "one of the startup’s advisers is Steinn Sigurðsson"
+        },
+        {
+          "src": "House Fund",
+          "rel": "invested_in",
+          "dst": "Valency",
+          "evidence": "raised a $6.2 million seed round from the venture firms House Fund and Javelin"
+        },
+        {
+          "src": "Javelin",
+          "rel": "invested_in",
+          "dst": "Valency",
+          "evidence": "raised a $6.2 million seed round from the venture firms House Fund and Javelin"
+        },
+        {
+          "src": "Ion Stoica",
+          "rel": "invested_in",
+          "dst": "Valency",
+          "evidence": "Angel investors include fellow professor and Databricks co‑founder Ion Stoica"
+        },
+        {
+          "src": "Jeff Hammerbacher",
+          "rel": "invested_in",
+          "dst": "Valency",
+          "evidence": "Angel investors include ... investor and Cloudera co‑founder Jeff Hammerbacher"
+        },
+        {
+          "src": "Freddy Kerrest",
+          "rel": "invested_in",
+          "dst": "Valency",
+          "evidence": "Angel investors include ... Okta co‑founder Freddy Kerrest"
         }
       ]
     },
     {
-      "company_name": "GoLinks",
-      "core_product": "GoAI Proactive Intelligence, an agentic enterprise search platform that monitors work apps and provides context, reminders, and suggested next steps before users ask.",
-      "tech_stack": [],
-      "likely_bottleneck": "real‑time ingestion and indexing of heterogeneous enterprise data for low‑latency semantic search",
-      "value_prop_pitch": "I can build a Next.js front‑end that streams updates from your data pipelines directly into a vector‑based semantic index, giving you instant, context‑aware results. Then I’ll add a lightweight retrieval layer that scales with your workload, eliminating latency spikes as your knowledge base grows.",
+      "company_name": "Revyl",
+      "core_product": "Verification infrastructure for cloud agents that builds, runs, and verifies changes on virtualized workspaces.",
+      "tech_stack": [
+        "AWS",
+        "macOS",
+        "iOS",
+        "Android",
+        "CLI"
+      ],
+      "likely_bottleneck": "Scaling the cloud device farm to handle many concurrent verification sessions.",
+      "value_prop_pitch": "You could offload the device orchestration to a Next.js dashboard that dynamically provisions and de‑provisions cloud instances based on demand, letting you scale without manual bottlenecks. Then a vector‑based semantic search over the verification logs would let agents instantly retrieve prior run results and reduce redundant executions.",
       "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "San Jose, US",
-      "website": "https://www.golinks.io",
-      "source_url": "https://www.ycombinator.com/launches/Zyv-your-always-on-proactive-assistant-meet-goai",
-      "discovered_at": "2026-12-16T16:51:49+00:00",
+      "funding_stage": "Series A",
+      "funding_amount": "$9.5M",
+      "hq": "",
+      "website": "https://revyl.com",
+      "source_url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
+      "discovered_at": "2026-12-17T12:38:35+00:00",
       "source": "yc",
-      "score": 52,
+      "score": 88,
       "gaps": [
-        "funding amount",
-        "tech stack",
+        "location",
         "people profiles",
-        "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.golinks.io",
-        "emails": [],
+        "website": "https://revyl.com",
+        "emails": [
+          {
+            "value": "hiring@revyl.ai",
+            "kind": "person",
+            "source_url": "https://revyl.com/company/about/"
+          }
+        ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/golinks",
-          "linkedin": "https://www.linkedin.com/company/golinks"
+          "github": "https://github.com/RevylAI",
+          "twitter": "https://x.com/tryrevyl",
+          "linkedin": "https://www.linkedin.com/company/revylai"
         },
-        "contact_page": "https://www.golinks.io/contact",
+        "contact_page": "",
         "product_access": [
           {
-            "label": "Get started",
-            "url": "https://www.golinks.io/signup.php"
+            "label": "Pricing",
+            "url": "https://revyl.com/pricing/"
           },
           {
-            "label": "Pricing",
-            "url": "https://www.golinks.io/pricing.php"
+            "label": "Start free",
+            "url": "https://app.revyl.ai/signup?utm_source=direct&utm_medium=direct&signup_landing_path=%2F&ph_lid=01a28404-47e0-7659-92b2-7122c03765c9&ph_sid=01a28404-48d5-73ae-a228-b1d532ad85d7"
+          },
+          {
+            "label": "Documentation",
+            "url": "https://docs.revyl.com/welcome"
+          },
+          {
+            "label": "Start free",
+            "url": "https://app.revyl.ai/signup?utm_source=direct&utm_medium=direct&signup_landing_path=%2Fcompany%2Fabout&ph_lid=01a28404-50fd-75d2-9df8-7192623f43f0&ph_sid=01a28404-51bc-7b36-a4e6-eefe3e440862"
           }
         ],
         "pages_crawled": [
-          "https://www.golinks.io/",
-          "https://www.golinks.io/team",
-          "https://www.golinks.io/about",
-          "https://www.golinks.io/contact"
+          "https://revyl.com/",
+          "https://revyl.com/company/about/"
         ],
-        "enriched_at": "2026-12-16T16:53:25+00:00",
+        "enriched_at": "2026-12-17T12:40:06+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "HubSpot",
-            "category": "marketing"
-          },
-          {
-            "name": "Intercom",
-            "category": "support"
+            "name": "Astro",
+            "category": "framework"
           },
           {
             "name": "PostHog",
@@ -581,30 +443,48 @@
           {
             "name": "Google Analytics",
             "category": "analytics"
-          },
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
           }
         ]
       },
       "signals": [
         {
-          "type": "launch",
+          "type": "funding",
           "source": "yc",
-          "url": "https://www.ycombinator.com/launches/Zyv-your-always-on-proactive-assistant-meet-goai",
+          "url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-16T16:52:48+00:00"
+          "seen_at": "2026-12-17T12:39:39+00:00"
         }
       ],
       "people": [
         {
-          "name": "Jorge Zamora",
-          "role": "Founder",
-          "org": "GoLinks",
-          "evidence": "Jorge Zamora",
+          "name": "Landseer Enga",
+          "role": "CEO / Co‑founder",
+          "org": "Revyl",
+          "evidence": "Landseer, his roommate through university and now our CEO, leads our enterprise deals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Anam Hira",
+          "role": "Founder and CTO",
+          "org": "Revyl",
+          "evidence": "schema.org Person markup",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://revyl.com/"
+        },
+        {
+          "name": "Paul St. John",
+          "role": "Advisor",
+          "org": "Revyl",
+          "evidence": "Paul St. John, our primary advisor, led worldwide sales at GitHub...",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -614,58 +494,100 @@
       ],
       "edges": [
         {
-          "src": "Jorge Zamora",
+          "src": "Landseer Enga",
           "rel": "founded",
-          "dst": "GoLinks",
-          "evidence": "Jorge Zamora"
+          "dst": "Revyl",
+          "evidence": "Landseer, his roommate through university and now our CEO, leads our enterprise deals"
+        },
+        {
+          "src": "Paul St. John",
+          "rel": "advises",
+          "dst": "Revyl",
+          "evidence": "Paul St. John, our primary advisor, led worldwide sales at GitHub..."
+        },
+        {
+          "src": "Felicis",
+          "rel": "invested_in",
+          "dst": "Revyl",
+          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
+        },
+        {
+          "src": "General Catalyst",
+          "rel": "invested_in",
+          "dst": "Revyl",
+          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
+        },
+        {
+          "src": "Y Combinator",
+          "rel": "invested_in",
+          "dst": "Revyl",
+          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
         }
       ]
     },
     {
-      "company_name": "Osean Labs K.K.",
-      "core_product": "Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities.",
-      "tech_stack": [],
-      "likely_bottleneck": "",
-      "value_prop_pitch": "",
+      "company_name": "Rendermate",
+      "core_product": "A GPU‑accelerated video editing and motion‑graphics engine that lets users edit, render, and share videos with AI‑generated assets directly in the browser.",
+      "tech_stack": [
+        "WebGPU",
+        "GPU cloud rendering",
+        "Blender",
+        "Remotion",
+        "HyperFrames",
+        "Node.js"
+      ],
+      "likely_bottleneck": "scaling the cloud GPU rendering queue to handle many concurrent high‑resolution video jobs",
+      "value_prop_pitch": "Hey, I can help you eliminate the rendering queue bottleneck by building a Next.js front‑end that orchestrates job scheduling with a vector‑semantic search layer to match similar render tasks and reuse cached assets. This will dramatically cut GPU usage and latency while keeping your UI snappy for creators.",
       "is_relevant": true,
       "funding_stage": "",
       "funding_amount": "",
-      "hq": "",
-      "website": "https://www.oseanlabs.com",
-      "source_url": "https://news.ycombinator.com/item?id=50916734",
-      "discovered_at": "2026-12-16T16:52:48+00:00",
-      "source": "hiring",
-      "score": 34,
+      "hq": "Lisbon, Portugal",
+      "website": "https://rendermate.com",
+      "source_url": "https://rendermate.com",
+      "discovered_at": "2026-12-17T12:38:35+00:00",
+      "source": "hn",
+      "score": 33,
       "gaps": [
         "funding stage",
-        "location",
         "funding amount",
-        "tech stack",
         "founder",
         "people profiles",
         "investors",
         "phone"
       ],
       "contact": {
-        "website": "https://www.oseanlabs.com",
+        "website": "https://rendermate.com",
         "emails": [
           {
-            "value": "contact@oseanlabs.com",
-            "kind": "general",
-            "source_url": "https://www.oseanlabs.com/"
+            "value": "support@rendermate.com",
+            "kind": "support",
+            "source_url": "https://rendermate.com/support"
           }
         ],
         "phones": [],
         "socials": {},
-        "contact_page": "https://www.oseanlabs.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.oseanlabs.com/",
-          "https://www.oseanlabs.com/about",
-          "https://www.oseanlabs.com/team",
-          "https://www.oseanlabs.com/contact"
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Docs",
+            "url": "https://rendermate.com/docs"
+          },
+          {
+            "label": "Pricing",
+            "url": "https://rendermate.com/pricing"
+          },
+          {
+            "label": "Sign up",
+            "url": "https://rendermate.com/signup"
+          }
         ],
-        "enriched_at": "2026-12-16T16:53:34+00:00",
+        "pages_crawled": [
+          "https://rendermate.com/",
+          "https://rendermate.com/about",
+          "https://rendermate.com/team",
+          "https://rendermate.com/support"
+        ],
+        "enriched_at": "2026-12-17T12:40:14+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -682,57 +604,266 @@
       },
       "signals": [
         {
-          "type": "hiring",
-          "source": "hn_who_is_hiring",
-          "url": "https://news.ycombinator.com/item?id=50916734",
-          "roles": [
-            "Software Engineer – AI Projects"
-          ],
-          "role_kinds": [
-            "eng"
-          ],
-          "posted_at": "2026-12-16T08:54:22Z",
-          "seen_at": "2026-12-16T16:52:48+00:00"
+          "type": "launch",
+          "source": "hn",
+          "url": "https://rendermate.com",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-16T14:07:26Z",
+          "seen_at": "2026-12-17T12:39:39+00:00"
         }
       ],
       "people": [],
       "edges": []
+    },
+    {
+      "company_name": "stagewise",
+      "core_product": "Open source AI teammates (Klex Bots) with identities and memory that integrate with existing workflow tools",
+      "tech_stack": [],
+      "likely_bottleneck": "Coordinating context and state across many AI agents and ensuring fast, relevant retrieval of prior interactions",
+      "value_prop_pitch": "You could wrap each bot's memory in a Next.js API layer that indexes all conversation snippets with a vector store, letting you retrieve the right context in milliseconds. Then a semantic search over those vectors ensures each agent gets exactly the information it needs without manual hand‑off.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://www.stagewise.io",
+      "source_url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
+      "discovered_at": "2026-12-17T12:38:35+00:00",
+      "source": "yc",
+      "score": 66,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.stagewise.io",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [
+          {
+            "label": "Get started",
+            "url": "https://klex.bot"
+          },
+          {
+            "label": "Get started",
+            "url": "https://ade.stagewise.io"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.stagewise.io/",
+          "https://www.stagewise.io/company"
+        ],
+        "enriched_at": "2026-12-17T12:40:17+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Astro",
+            "category": "framework"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-17T12:39:39+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Glenn Töws",
+          "role": "Founder",
+          "org": "stagewise",
+          "evidence": "Glenn Töws",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Julian Götze",
+          "role": "Chief Technology Officer",
+          "org": "Stagewise",
+          "evidence": "Julian Götze\nChief Technology Officer",
+          "linkedin": "https://www.linkedin.com/in/juliangoetze",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Moataz Soliman",
+          "role": "",
+          "org": "stagewise",
+          "evidence": "Moataz Soliman",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Eric Levine",
+          "role": "",
+          "org": "stagewise",
+          "evidence": "Eric Levine",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Theo Browne",
+          "role": "",
+          "org": "stagewise",
+          "evidence": "Theo Browne",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Reinhard Rabenstein",
+          "role": "",
+          "org": "stagewise",
+          "evidence": "Reinhard Rabenstein",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Marek Lehmann",
+          "role": "",
+          "org": "stagewise",
+          "evidence": "Marek Lehmann",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Glenn Töws",
+          "rel": "founded",
+          "dst": "stagewise",
+          "evidence": "Hi YC, we’re stagewise, the team behind Klex Bots"
+        },
+        {
+          "src": "Julian Götze",
+          "rel": "founded",
+          "dst": "Stagewise",
+          "evidence": "Julian Götze\nChief Technology Officer"
+        },
+        {
+          "src": "Moataz Soliman",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Moataz Soliman"
+        },
+        {
+          "src": "Eric Levine",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Eric Levine"
+        },
+        {
+          "src": "Theo Browne",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Theo Browne"
+        },
+        {
+          "src": "Reinhard Rabenstein",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Reinhard Rabenstein"
+        },
+        {
+          "src": "Marek Lehmann",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Marek Lehmann"
+        },
+        {
+          "src": "Y Combinator",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Y Combinator"
+        },
+        {
+          "src": "TwentyTwo Ventures",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "TwentyTwo Ventures"
+        },
+        {
+          "src": "Blast Club",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Blast Club"
+        },
+        {
+          "src": "Teuto Seed Club",
+          "rel": "backed_by",
+          "dst": "Stagewise",
+          "evidence": "Teuto Seed Club"
+        }
+      ]
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Tinfoil, Inc.",
-        "score": 80,
-        "source": "edgar"
-      },
-      {
-        "company": "Edelbyte",
-        "score": 85,
-        "source": "web"
-      },
-      {
-        "company": "Yonder",
-        "score": 45,
+        "company": "Valency",
+        "score": 97,
         "source": "rss"
       },
       {
-        "company": "Enabled Talent",
-        "score": 28,
-        "source": "rss"
-      },
-      {
-        "company": "GoLinks",
-        "score": 52,
+        "company": "Revyl",
+        "score": 88,
         "source": "yc"
       },
       {
-        "company": "Osean Labs K.K.",
-        "score": 34,
-        "source": "hiring"
+        "company": "Rendermate",
+        "score": 33,
+        "source": "hn"
+      },
+      {
+        "company": "stagewise",
+        "score": 66,
+        "source": "yc"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "Ora",
+        "score": 78,
+        "score_before": 74,
+        "source": "web"
+      }
+    ]
   },
   "watchlist_hits": []
 }
