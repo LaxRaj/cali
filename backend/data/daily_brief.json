@@ -1,51 +1,37 @@
 {
-  "generated_at": "2026-12-17T12:40:25+00:00",
+  "generated_at": "2026-12-18T12:14:59+00:00",
   "findings": [
     {
-      "company_name": "Ora",
-      "core_product": "Infrastructure that enables AI agents to discover, interact with, and complete tasks on websites and services without requiring businesses to redesign their sites.",
-      "tech_stack": [
-        "Vercel",
-        "MongoDB",
-        "Auth0",
-        "Stripe"
-      ],
-      "likely_bottleneck": "Scaling real‑time agent transaction processing and seamless API integration across heterogeneous web services.",
-      "value_prop_pitch": "You can eliminate the scaling bottleneck by building a Next.js edge layer that normalizes agent requests and caches responses, while a vector semantic search index instantly matches agent intents to the right APIs. This gives you sub‑millisecond routing and reduces compute costs dramatically, letting agents complete tasks 170% more often.",
+      "company_name": "PolicyBook",
+      "core_product": "A SaaS platform that connects insurance distributors to carriers, aggregating policy, product, and client data in one place.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling and normalizing heterogeneous insurance data from many carriers in real‑time.",
+      "value_prop_pitch": "We can rebuild your data ingestion layer with Next.js API routes to streamline integration and add a vector‑based semantic search layer to instantly surface relevant policy information. This will cut your data‑sync latency and let your sales team find the right product in seconds instead of minutes.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$75M",
-      "hq": "San Francisco, CA",
-      "website": "https://ora.organic",
-      "source_url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-th-1255940",
-      "discovered_at": "2026-12-17T12:38:35+00:00",
-      "source": "web",
-      "score": 78,
+      "funding_stage": "seed",
+      "funding_amount": "$3.5M",
+      "hq": "",
+      "website": "https://policybook.com/",
+      "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "source": "rss",
+      "score": 74,
       "gaps": [
-        "people profiles",
-        "email"
+        "location",
+        "tech stack",
+        "email",
+        "phone"
       ],
       "contact": {
-        "website": "https://ora.organic",
+        "website": "https://policybook.com",
         "emails": [],
-        "phones": [
-          {
-            "value": "+14317843178",
-            "kind": "main",
-            "source_url": "https://ora.organic/"
-          }
-        ],
+        "phones": [],
         "socials": {},
-        "contact_page": "https://ora.organic/contact",
+        "contact_page": "",
         "product_access": [],
-        "pages_crawled": [
-          "https://ora.organic/",
-          "https://ora.organic/contact",
-          "https://ora.organic/about",
-          "https://ora.organic/team"
-        ],
-        "enriched_at": "2026-12-17T12:39:46+00:00",
-        "status": "ok",
+        "pages_crawled": [],
+        "enriched_at": "2026-12-18T12:14:30+00:00",
+        "status": "crawl_failed",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": []
@@ -53,709 +39,42 @@
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-th-1255940",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-17T12:39:39+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Assaf Elovic",
-          "role": "Co-Founder and CEO of Ora",
-          "org": "Ora",
-          "evidence": "Assaf Elovic, Co-Founder and CEO of Ora",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Liad Yosef",
-          "role": "Co-Founder and CTO of Ora",
-          "org": "Ora",
-          "evidence": "Liad Yosef, Co-Founder and CTO of Ora",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Dean Meyer",
-          "role": "Partner at Sequoia Capital",
-          "org": "Sequoia Capital",
-          "evidence": "Dean Meyer, Partner at Sequoia Capital",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Adam Fisher",
-          "role": "Partner at Bessemer Venture Partners",
-          "org": "Bessemer Venture Partners",
-          "evidence": "Adam Fisher, Partner at Bessemer Venture Partners",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Juriaan Duizendstraal",
-          "role": "Partner at Index Ventures",
-          "org": "Index Ventures",
-          "evidence": "Juriaan Duizendstraal, Partners at Index Ventures",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Assaf Elovic",
-          "rel": "founded",
-          "dst": "Ora",
-          "evidence": "Assaf Elovic, Co-Founder and CEO of Ora"
-        },
-        {
-          "src": "Liad Yosef",
-          "rel": "cofounded",
-          "dst": "Ora",
-          "evidence": "Liad Yosef, Co-Founder and CTO of Ora"
-        },
-        {
-          "src": "Dean Meyer",
-          "rel": "invested_in",
-          "dst": "Ora",
-          "evidence": "Dean Meyer, Partner at Sequoia Capital"
-        },
-        {
-          "src": "Adam Fisher",
-          "rel": "invested_in",
-          "dst": "Ora",
-          "evidence": "Adam Fisher, Partner at Bessemer Venture Partners"
-        },
-        {
-          "src": "Juriaan Duizendstraal",
-          "rel": "invested_in",
-          "dst": "Ora",
-          "evidence": "Juriaan Duizendstraal, Partners at Index Ventures"
-        }
-      ]
-    },
-    {
-      "company_name": "Valency",
-      "core_product": "A platform that lets academics publish papers with DOI support, AI‑assisted review and privacy‑focused search, acting as a modern, AI‑ready alternative to arXiv.",
-      "tech_stack": [
-        "Model Context Protocol",
-        "Claude",
-        "ChatGPT",
-        "Gemini"
-      ],
-      "likely_bottleneck": "Scaling fast, semantic search across millions of papers while keeping AI‑review latency low.",
-      "value_prop_pitch": "I can rebuild your search layer with Next.js API routes backed by a vector‑semantic index so queries return in milliseconds, and integrate a plug‑and‑play AI reviewer that runs on the same stack. This will eliminate latency bottlenecks and let you scale to the whole scholarly corpus without adding engineering headcount.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$6.2M",
-      "hq": "San Francisco",
-      "website": "https://www.valency.io",
-      "source_url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "discovered_at": "2026-12-17T12:38:35+00:00",
-      "source": "rss",
-      "score": 97,
-      "gaps": [
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.valency.io",
-        "emails": [
-          {
-            "value": "sales@valency.io",
-            "kind": "sales",
-            "source_url": "https://www.valency.io/about/"
-          },
-          {
-            "value": "media@valency.io",
-            "kind": "press",
-            "source_url": "https://www.valency.io/about/"
-          },
-          {
-            "value": "support@valency.io",
-            "kind": "support",
-            "source_url": "https://www.valency.io/contact/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/valencyio",
-          "twitter": "https://x.com/valencyio"
-        },
-        "contact_page": "https://www.valency.io/contact/",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://www.valency.io/pricing/"
-          },
-          {
-            "label": "Sign up (opens in a new tab)",
-            "url": "https://hub.valency.io/newhub/signup"
-          },
-          {
-            "label": "Docs Hub (opens in a new tab)",
-            "url": "https://hub.valency.io/newhub/docs"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.valency.io/",
-          "https://www.valency.io/about/",
-          "https://www.valency.io/contact/"
-        ],
-        "enriched_at": "2026-12-17T12:39:58+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
           "source": "rss",
-          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+          "url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Wed, 16 Dec 2026 20:40:08 +0000",
-          "seen_at": "2026-12-17T12:39:39+00:00"
+          "posted_at": "Thu, 17 Dec 2026 20:37:08 +0000",
+          "seen_at": "2026-12-18T12:14:25+00:00"
         }
       ],
       "people": [
         {
-          "name": "Joshua Bloom",
-          "role": "Founder & CEO",
-          "org": "Valency",
-          "evidence": "newly launched startup named Valency, founded by UC Berkeley astronomy professor Joshua Bloom",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Ryan Anderson",
-          "role": "Co‑founder",
-          "org": "Valency",
-          "evidence": "co‑founded the company with former IBM technologist Ryan Anderson",
-          "linkedin": "https://www.linkedin.com/in/ryananderson",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.valency.io/about/"
-        },
-        {
-          "name": "Steinn Sigurðsson",
-          "role": "Advisor",
-          "org": "Valency",
-          "evidence": "one of the startup’s advisers is Steinn Sigurðsson",
-          "linkedin": "https://www.linkedin.com/in/steinn-sigurdsson-6406398",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.valency.io/about/"
-        },
-        {
-          "name": "Ion Stoica",
-          "role": "Angel Investor",
-          "org": "",
-          "evidence": "Angel investors include fellow professor and Databricks co‑founder Ion Stoica",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jeff Hammerbacher",
-          "role": "Angel Investor",
-          "org": "",
-          "evidence": "Angel investors include ... investor and Cloudera co‑founder Jeff Hammerbacher",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Freddy Kerrest",
-          "role": "Angel Investor",
-          "org": "",
-          "evidence": "Angel investors include ... Okta co‑founder Freddy Kerrest",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Joshua Bloom",
-          "rel": "founded",
-          "dst": "Valency",
-          "evidence": "newly launched startup named Valency, founded by UC Berkeley astronomy professor Joshua Bloom"
-        },
-        {
-          "src": "Ryan Anderson",
-          "rel": "cofounded",
-          "dst": "Valency",
-          "evidence": "co‑founded the company with former IBM technologist Ryan Anderson"
-        },
-        {
-          "src": "Steinn Sigurðsson",
-          "rel": "advises",
-          "dst": "Valency",
-          "evidence": "one of the startup’s advisers is Steinn Sigurðsson"
-        },
-        {
-          "src": "House Fund",
-          "rel": "invested_in",
-          "dst": "Valency",
-          "evidence": "raised a $6.2 million seed round from the venture firms House Fund and Javelin"
-        },
-        {
-          "src": "Javelin",
-          "rel": "invested_in",
-          "dst": "Valency",
-          "evidence": "raised a $6.2 million seed round from the venture firms House Fund and Javelin"
-        },
-        {
-          "src": "Ion Stoica",
-          "rel": "invested_in",
-          "dst": "Valency",
-          "evidence": "Angel investors include fellow professor and Databricks co‑founder Ion Stoica"
-        },
-        {
-          "src": "Jeff Hammerbacher",
-          "rel": "invested_in",
-          "dst": "Valency",
-          "evidence": "Angel investors include ... investor and Cloudera co‑founder Jeff Hammerbacher"
-        },
-        {
-          "src": "Freddy Kerrest",
-          "rel": "invested_in",
-          "dst": "Valency",
-          "evidence": "Angel investors include ... Okta co‑founder Freddy Kerrest"
-        }
-      ]
-    },
-    {
-      "company_name": "Revyl",
-      "core_product": "Verification infrastructure for cloud agents that builds, runs, and verifies changes on virtualized workspaces.",
-      "tech_stack": [
-        "AWS",
-        "macOS",
-        "iOS",
-        "Android",
-        "CLI"
-      ],
-      "likely_bottleneck": "Scaling the cloud device farm to handle many concurrent verification sessions.",
-      "value_prop_pitch": "You could offload the device orchestration to a Next.js dashboard that dynamically provisions and de‑provisions cloud instances based on demand, letting you scale without manual bottlenecks. Then a vector‑based semantic search over the verification logs would let agents instantly retrieve prior run results and reduce redundant executions.",
-      "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "$9.5M",
-      "hq": "",
-      "website": "https://revyl.com",
-      "source_url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
-      "discovered_at": "2026-12-17T12:38:35+00:00",
-      "source": "yc",
-      "score": 88,
-      "gaps": [
-        "location",
-        "people profiles",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://revyl.com",
-        "emails": [
-          {
-            "value": "hiring@revyl.ai",
-            "kind": "person",
-            "source_url": "https://revyl.com/company/about/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/RevylAI",
-          "twitter": "https://x.com/tryrevyl",
-          "linkedin": "https://www.linkedin.com/company/revylai"
-        },
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://revyl.com/pricing/"
-          },
-          {
-            "label": "Start free",
-            "url": "https://app.revyl.ai/signup?utm_source=direct&utm_medium=direct&signup_landing_path=%2F&ph_lid=01a28404-47e0-7659-92b2-7122c03765c9&ph_sid=01a28404-48d5-73ae-a228-b1d532ad85d7"
-          },
-          {
-            "label": "Documentation",
-            "url": "https://docs.revyl.com/welcome"
-          },
-          {
-            "label": "Start free",
-            "url": "https://app.revyl.ai/signup?utm_source=direct&utm_medium=direct&signup_landing_path=%2Fcompany%2Fabout&ph_lid=01a28404-50fd-75d2-9df8-7192623f43f0&ph_sid=01a28404-51bc-7b36-a4e6-eefe3e440862"
-          }
-        ],
-        "pages_crawled": [
-          "https://revyl.com/",
-          "https://revyl.com/company/about/"
-        ],
-        "enriched_at": "2026-12-17T12:40:06+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-17T12:39:39+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Landseer Enga",
-          "role": "CEO / Co‑founder",
-          "org": "Revyl",
-          "evidence": "Landseer, his roommate through university and now our CEO, leads our enterprise deals",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Anam Hira",
-          "role": "Founder and CTO",
-          "org": "Revyl",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://revyl.com/"
-        },
-        {
-          "name": "Paul St. John",
-          "role": "Advisor",
-          "org": "Revyl",
-          "evidence": "Paul St. John, our primary advisor, led worldwide sales at GitHub...",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Landseer Enga",
-          "rel": "founded",
-          "dst": "Revyl",
-          "evidence": "Landseer, his roommate through university and now our CEO, leads our enterprise deals"
-        },
-        {
-          "src": "Paul St. John",
-          "rel": "advises",
-          "dst": "Revyl",
-          "evidence": "Paul St. John, our primary advisor, led worldwide sales at GitHub..."
-        },
-        {
-          "src": "Felicis",
-          "rel": "invested_in",
-          "dst": "Revyl",
-          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
-        },
-        {
-          "src": "General Catalyst",
-          "rel": "invested_in",
-          "dst": "Revyl",
-          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
-        },
-        {
-          "src": "Y Combinator",
-          "rel": "invested_in",
-          "dst": "Revyl",
-          "evidence": "We've raised $9.5M from Felicis, General Catalyst and Y Combinator"
-        }
-      ]
-    },
-    {
-      "company_name": "Rendermate",
-      "core_product": "A GPU‑accelerated video editing and motion‑graphics engine that lets users edit, render, and share videos with AI‑generated assets directly in the browser.",
-      "tech_stack": [
-        "WebGPU",
-        "GPU cloud rendering",
-        "Blender",
-        "Remotion",
-        "HyperFrames",
-        "Node.js"
-      ],
-      "likely_bottleneck": "scaling the cloud GPU rendering queue to handle many concurrent high‑resolution video jobs",
-      "value_prop_pitch": "Hey, I can help you eliminate the rendering queue bottleneck by building a Next.js front‑end that orchestrates job scheduling with a vector‑semantic search layer to match similar render tasks and reuse cached assets. This will dramatically cut GPU usage and latency while keeping your UI snappy for creators.",
-      "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Lisbon, Portugal",
-      "website": "https://rendermate.com",
-      "source_url": "https://rendermate.com",
-      "discovered_at": "2026-12-17T12:38:35+00:00",
-      "source": "hn",
-      "score": 33,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://rendermate.com",
-        "emails": [
-          {
-            "value": "support@rendermate.com",
-            "kind": "support",
-            "source_url": "https://rendermate.com/support"
-          }
-        ],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Docs",
-            "url": "https://rendermate.com/docs"
-          },
-          {
-            "label": "Pricing",
-            "url": "https://rendermate.com/pricing"
-          },
-          {
-            "label": "Sign up",
-            "url": "https://rendermate.com/signup"
-          }
-        ],
-        "pages_crawled": [
-          "https://rendermate.com/",
-          "https://rendermate.com/about",
-          "https://rendermate.com/team",
-          "https://rendermate.com/support"
-        ],
-        "enriched_at": "2026-12-17T12:40:14+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "hn",
-          "url": "https://rendermate.com",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-16T14:07:26Z",
-          "seen_at": "2026-12-17T12:39:39+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
-    },
-    {
-      "company_name": "stagewise",
-      "core_product": "Open source AI teammates (Klex Bots) with identities and memory that integrate with existing workflow tools",
-      "tech_stack": [],
-      "likely_bottleneck": "Coordinating context and state across many AI agents and ensuring fast, relevant retrieval of prior interactions",
-      "value_prop_pitch": "You could wrap each bot's memory in a Next.js API layer that indexes all conversation snippets with a vector store, letting you retrieve the right context in milliseconds. Then a semantic search over those vectors ensures each agent gets exactly the information it needs without manual hand‑off.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://www.stagewise.io",
-      "source_url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
-      "discovered_at": "2026-12-17T12:38:35+00:00",
-      "source": "yc",
-      "score": 66,
-      "gaps": [
-        "location",
-        "funding amount",
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.stagewise.io",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [
-          {
-            "label": "Get started",
-            "url": "https://klex.bot"
-          },
-          {
-            "label": "Get started",
-            "url": "https://ade.stagewise.io"
-          }
-        ],
-        "pages_crawled": [
-          "https://www.stagewise.io/",
-          "https://www.stagewise.io/company"
-        ],
-        "enriched_at": "2026-12-17T12:40:17+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-17T12:39:39+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Glenn Töws",
-          "role": "Founder",
-          "org": "stagewise",
-          "evidence": "Glenn Töws",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Julian Götze",
-          "role": "Chief Technology Officer",
-          "org": "Stagewise",
-          "evidence": "Julian Götze\nChief Technology Officer",
-          "linkedin": "https://www.linkedin.com/in/juliangoetze",
+          "name": "Leen Meyer",
+          "role": "CEO & Co‑founder",
+          "org": "PolicyBook",
+          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin",
+          "linkedin": "https://www.linkedin.com/in/leenmeyer",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": "search"
         },
         {
-          "name": "Moataz Soliman",
-          "role": "",
-          "org": "stagewise",
-          "evidence": "Moataz Soliman",
-          "linkedin": "",
+          "name": "Pierre‑Luc Paquin",
+          "role": "CTO & Co‑founder",
+          "org": "PolicyBook",
+          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin",
+          "linkedin": "https://www.linkedin.com/in/plpaquin",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "search"
         },
         {
-          "name": "Eric Levine",
-          "role": "",
-          "org": "stagewise",
-          "evidence": "Eric Levine",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Theo Browne",
-          "role": "",
-          "org": "stagewise",
-          "evidence": "Theo Browne",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Reinhard Rabenstein",
-          "role": "",
-          "org": "stagewise",
-          "evidence": "Reinhard Rabenstein",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Marek Lehmann",
-          "role": "",
-          "org": "stagewise",
-          "evidence": "Marek Lehmann",
+          "name": "Gaurav Kapoor",
+          "role": "General Partner",
+          "org": "Diagram Ventures",
+          "evidence": "Diagram general partner Gaurav Kapoor said that PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin, bring “exactly the right mix of domain and technical expertise.”",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -765,70 +84,487 @@
       ],
       "edges": [
         {
-          "src": "Glenn Töws",
+          "src": "Leen Meyer",
           "rel": "founded",
-          "dst": "stagewise",
-          "evidence": "Hi YC, we’re stagewise, the team behind Klex Bots"
+          "dst": "PolicyBook",
+          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin"
         },
         {
-          "src": "Julian Götze",
+          "src": "Pierre‑Luc Paquin",
+          "rel": "cofounded",
+          "dst": "PolicyBook",
+          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin"
+        },
+        {
+          "src": "Diagram Ventures",
+          "rel": "invested_in",
+          "dst": "PolicyBook",
+          "evidence": "PolicyBook has raised a $3.5‑million seed round led by Diagram Ventures"
+        },
+        {
+          "src": "IGM Financial",
+          "rel": "invested_in",
+          "dst": "PolicyBook",
+          "evidence": "also backed by IG Wealth Management’s parent company, IGM Financial"
+        },
+        {
+          "src": "Nicola Wealth",
+          "rel": "invested_in",
+          "dst": "PolicyBook",
+          "evidence": "also backed by … Nicola Wealth"
+        },
+        {
+          "src": "Leen Meyer",
+          "rel": "previously_at",
+          "dst": "EasyInsure",
+          "evidence": "Meyer co‑founded online insurance broker EasyInsure in 2005"
+        },
+        {
+          "src": "Leen Meyer",
+          "rel": "previously_at",
+          "dst": "Hub International",
+          "evidence": "which was acquired by global insurance firm Hub International in 2018"
+        },
+        {
+          "src": "Pierre‑Luc Paquin",
+          "rel": "previously_at",
+          "dst": "Equisoft",
+          "evidence": "Paquin … has held technical leadership roles at … insurance software firm Equisoft"
+        }
+      ]
+    },
+    {
+      "company_name": "DealerCopilot.ai, Inc.",
+      "core_product": "An AI‑powered coaching layer that plugs into existing automotive dealer CRMs to recommend next actions and scripts for each sales deal.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling real‑time AI inference and personalized recommendation generation across thousands of dealer pipelines while keeping data isolated per customer.",
+      "value_prop_pitch": "You could offload the per‑deal inference to a Next.js edge function backed by a vector semantic search index, cutting latency and cost dramatically. That way your coaches stay fast even as you add more dealerships without rebuilding the whole pipeline.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$5.00M",
+      "hq": "Charleston, South Carolina",
+      "website": "https://dealercopilot.io",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
+      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "source": "edgar",
+      "score": 73,
+      "gaps": [
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://dealercopilot.io",
+        "emails": [
+          {
+            "value": "steve@dealercopilot.io",
+            "kind": "person",
+            "source_url": "https://dealercopilot.io/"
+          }
+        ],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://dealercopilot.io/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://dealercopilot.io/",
+          "https://dealercopilot.io/about",
+          "https://dealercopilot.io/team",
+          "https://dealercopilot.io/contact"
+        ],
+        "enriched_at": "2026-12-18T12:14:33+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-17T17:17:33-05:00",
+          "seen_at": "2026-12-18T12:14:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Evan Berney",
+          "role": "Executive Officer, Director",
+          "org": "DealerCopilot.ai, Inc.",
+          "evidence": "Evan Berney — Executive Officer, Director",
+          "linkedin": "https://www.linkedin.com/in/evan-berney-75224923",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Michael Bor",
+          "role": "Executive Officer, Director, Chief Executive Officer",
+          "org": "DealerCopilot.ai, Inc.",
+          "evidence": "Michael Bor — Executive Officer, Director",
+          "linkedin": "https://www.linkedin.com/in/michael-bor",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "David Hudson",
+          "role": "Director",
+          "org": "DealerCopilot.ai, Inc.",
+          "evidence": "David Hudson — Director",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Tony Rimas",
+          "role": "Director",
+          "org": "DealerCopilot.ai, Inc.",
+          "evidence": "Tony Rimas — Director",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Todd Caputo",
+          "role": "Executive Officer",
+          "org": "DealerCopilot.ai, Inc.",
+          "evidence": "Todd Caputo — Executive Officer",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": []
+    },
+    {
+      "company_name": "Orchestra",
+      "core_product": "A platform that gives engineering teams visibility and control over their AI coding spend, allowing them to set budgets, choose models, and get performance insights.",
+      "tech_stack": [],
+      "likely_bottleneck": "Building real‑time cost attribution and model‑routing dashboards that scale across many engineers and AI services.",
+      "value_prop_pitch": "You could replace your custom spend‑tracking UI with a Next.js front‑end that pulls cost data via a vector‑semantic search layer, letting engineers instantly query their own usage patterns. This would let you surface actionable spend insights without building a bespoke analytics stack from scratch.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://orchestra.ai",
+      "source_url": "https://www.ycombinator.com/launches/aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend",
+      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "source": "yc",
+      "score": 61,
+      "gaps": [
+        "location",
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://orchestra.ai",
+        "emails": [
+          {
+            "value": "founders@orchestra.ai",
+            "kind": "person",
+            "source_url": "https://orchestra.ai/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/orchestradotai"
+        },
+        "contact_page": "https://orchestra.ai/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://orchestra.ai/",
+          "https://orchestra.ai/contact",
+          "https://orchestra.ai/platform/team"
+        ],
+        "enriched_at": "2026-12-18T12:14:45+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Astro",
+            "category": "framework"
+          },
+          {
+            "name": "PostHog",
+            "category": "analytics"
+          },
+          {
+            "name": "Cal.com",
+            "category": "scheduling"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-18T12:14:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Aamir Poonawalla",
+          "role": "Founder",
+          "org": "Orchestra",
+          "evidence": "Aamir Poonawalla",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Aamir Poonawalla",
           "rel": "founded",
-          "dst": "Stagewise",
-          "evidence": "Julian Götze\nChief Technology Officer"
+          "dst": "Orchestra",
+          "evidence": "Aamir Poonawalla"
+        }
+      ]
+    },
+    {
+      "company_name": "Dominion Dynamics",
+      "core_product": "A12, a sovereign Canadian vulnerability research service that assesses and secures mission‑critical software, source code and firmware.",
+      "tech_stack": [
+        "AI",
+        "offline infrastructure",
+        "custom vulnerability analysis tools"
+      ],
+      "likely_bottleneck": "Scaling manual vulnerability research with limited expert analysts.",
+      "value_prop_pitch": "We can build a Next.js portal that lets your analysts instantly query past findings using vector semantic search, cutting research lookup time from days to seconds. This will let your team focus on deep analysis instead of hunting for prior reports.",
+      "is_relevant": true,
+      "funding_stage": "",
+      "funding_amount": "",
+      "hq": "Ottawa, Canada",
+      "website": "https://www.defendthedominion.com",
+      "source_url": "https://betakit.com/amid-rising-cyber-threats-dominion-dynamics-launches-tech-vulnerability-research-service/",
+      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "source": "rss",
+      "score": 61,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.defendthedominion.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/dominiondynamics",
+          "twitter": "https://x.com/DominionDynamic"
+        },
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.defendthedominion.com/"
+        ],
+        "enriched_at": "2026-12-18T12:14:49+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Astro",
+            "category": "framework"
+          },
+          {
+            "name": "Ashby",
+            "category": "hiring"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "rss",
+          "url": "https://betakit.com/amid-rising-cyber-threats-dominion-dynamics-launches-tech-vulnerability-research-service/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Wed, 16 Dec 2026 17:55:02 +0000",
+          "seen_at": "2026-12-18T12:14:25+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Eliot Pence",
+          "role": "Founder and CEO",
+          "org": "Dominion Dynamics",
+          "evidence": "Dominion founder and CEO Eliot Pence is pitching A12 as a way for Canada to pinpoint domestic cyber risks using its own people and infrastructure.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         },
         {
-          "src": "Moataz Soliman",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Moataz Soliman"
+          "name": "Earl Maynard",
+          "role": "Vice‑President of Cyber Domain",
+          "org": "Dominion Dynamics",
+          "evidence": "“Attackers are already using AI to find weaknesses in software faster than most organizations can patch them,” Dominion vice-president of cyber domain Earl Maynard, who spent a decade with the Communications Security Establishment, said in a statement.",
+          "linkedin": "https://www.linkedin.com/in/earl-maynard",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Eliot Pence",
+          "rel": "founded",
+          "dst": "Dominion Dynamics",
+          "evidence": "Dominion founder and CEO Eliot Pence is pitching A12 as a way for Canada to pinpoint domestic cyber risks using its own people and infrastructure."
         },
         {
-          "src": "Eric Levine",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Eric Levine"
+          "src": "Earl Maynard",
+          "rel": "previously_at",
+          "dst": "Communications Security Establishment",
+          "evidence": "Earl Maynard, who spent a decade with the Communications Security Establishment"
         },
         {
-          "src": "Theo Browne",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Theo Browne"
+          "src": "Eliot Pence",
+          "rel": "previously_at",
+          "dst": "Anduril",
+          "evidence": "Modelled after Pence’s former employer, Anduril"
+        }
+      ]
+    },
+    {
+      "company_name": "Discovery Loop",
+      "core_product": "An AI platform that runs automated improvement loops to continuously improve machine learning models and infrastructure.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling and orchestrating thousands of automated AI improvement loops across diverse workloads.",
+      "value_prop_pitch": "You could wrap the loop orchestration UI in a Next.js front‑end that instantly surfaces the most relevant loop metrics via a vector‑semantic search layer, cutting down the time engineers spend hunting for performance regressions. That way your team can focus on building new models instead of stitching together dashboards and log queries.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$1.2 billion",
+      "hq": "",
+      "website": "https://www.discoveryloop.com",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html?fr=sycsrp_catchall",
+      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "source": "web",
+      "score": 66,
+      "gaps": [
+        "location",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.discoveryloop.com",
+        "emails": [
+          {
+            "value": "info@discoveryloop.com",
+            "kind": "general",
+            "source_url": "https://www.discoveryloop.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/discoveryloop"
+        },
+        "contact_page": "https://www.discoveryloop.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.discoveryloop.com/",
+          "https://www.discoveryloop.com/about",
+          "https://www.discoveryloop.com/team",
+          "https://www.discoveryloop.com/contact"
+        ],
+        "enriched_at": "2026-12-18T12:14:59+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Ashby",
+            "category": "hiring"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html?fr=sycsrp_catchall",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-18T12:14:25+00:00"
         },
         {
-          "src": "Reinhard Rabenstein",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Reinhard Rabenstein"
+          "type": "hiring",
+          "source": "ashby",
+          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
+          "roles": [
+            "Member of Technical Staff"
+          ],
+          "role_kinds": [
+            "other"
+          ],
+          "posted_at": "2026-08-04T16:50:46.457+00:00",
+          "seen_at": "2026-12-18T12:14:59+00:00"
+        }
+      ],
+      "people": [],
+      "edges": [
+        {
+          "src": "Lightspeed",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
         },
         {
-          "src": "Marek Lehmann",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Marek Lehmann"
+          "src": "Kleiner Perkins",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
         },
         {
-          "src": "Y Combinator",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Y Combinator"
+          "src": "Doerr Capital",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
         },
         {
-          "src": "TwentyTwo Ventures",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "TwentyTwo Ventures"
-        },
-        {
-          "src": "Blast Club",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Blast Club"
-        },
-        {
-          "src": "Teuto Seed Club",
-          "rel": "backed_by",
-          "dst": "Stagewise",
-          "evidence": "Teuto Seed Club"
+          "src": "Alphabet",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
         }
       ]
     }
@@ -836,31 +572,31 @@
   "diff": {
     "added": [
       {
-        "company": "Valency",
-        "score": 97,
+        "company": "PolicyBook",
+        "score": 74,
         "source": "rss"
       },
       {
-        "company": "Revyl",
-        "score": 88,
+        "company": "DealerCopilot.ai, Inc.",
+        "score": 73,
+        "source": "edgar"
+      },
+      {
+        "company": "Orchestra",
+        "score": 61,
         "source": "yc"
       },
       {
-        "company": "Rendermate",
-        "score": 33,
-        "source": "hn"
-      },
-      {
-        "company": "stagewise",
-        "score": 66,
-        "source": "yc"
+        "company": "Dominion Dynamics",
+        "score": 61,
+        "source": "rss"
       }
     ],
     "updated": [
       {
-        "company": "Ora",
-        "score": 78,
-        "score_before": 74,
+        "company": "Discovery Loop",
+        "score": 66,
+        "score_before": 89,
         "source": "web"
       }
     ]
