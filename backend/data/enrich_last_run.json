@@ -1,11 +1,31 @@
 {
-  "started_at": "2026-12-17T15:00:12+00:00",
+  "started_at": "2026-12-18T14:52:08+00:00",
   "skipped": "",
   "startups": [
     {
-      "company": "Miracly.ai",
-      "score": 92,
+      "company": "PolicyBook",
+      "score": 74,
       "gaps": [
+        "location",
+        "tech stack",
+        "email",
+        "phone"
+      ],
+      "website": "https://policybook.com",
+      "status": "crawl_failed",
+      "emails": 0,
+      "phones": 0,
+      "people": 2,
+      "edges": 8,
+      "notes": [
+        "crawl failed"
+      ]
+    },
+    {
+      "company": "Miracly.ai",
+      "score": 87,
+      "gaps": [
+        "people profiles",
         "phone"
       ],
       "website": "https://www.miracly.ai",
@@ -20,95 +40,91 @@
       ]
     },
     {
-      "company": "stagewise",
-      "score": 66,
-      "gaps": [
-        "location",
-        "funding amount",
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "website": "https://www.stagewise.io",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 7,
-      "edges": 11,
-      "notes": []
-    },
-    {
-      "company": "Rendermate",
-      "score": 33,
+      "company": "Dominion Dynamics",
+      "score": 61,
       "gaps": [
         "funding stage",
         "funding amount",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "website": "https://rendermate.com",
-      "status": "ok",
-      "emails": 1,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
-      ]
-    },
-    {
-      "company": "PostHog",
-      "score": 48,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
         "investors",
         "email",
         "phone"
       ],
-      "website": "https://posthog.com",
+      "website": "https://www.defendthedominion.com",
       "status": "ok",
       "emails": 0,
       "phones": 0,
       "people": 2,
-      "edges": 2,
+      "edges": 3,
       "notes": [
-        "team llm: 2 people proposed, 2 grounded",
-        "team page: +0 people, +1 edges"
+        "structured data: 1 people"
       ]
     },
     {
-      "company": "EggAI",
-      "score": 63,
+      "company": "Elman",
+      "score": 66,
+      "gaps": [
+        "funding amount",
+        "investors",
+        "phone"
+      ],
+      "website": "https://elman.ai",
+      "status": "ok",
+      "emails": 1,
+      "phones": 0,
+      "people": 4,
+      "edges": 2,
+      "notes": [
+        "structured data: 2 people",
+        "team llm: 2 people proposed, 2 grounded",
+        "team page: +2 people, +2 edges"
+      ]
+    },
+    {
+      "company": "Revieve",
+      "score": 49,
       "gaps": [
         "funding stage",
         "location",
         "funding amount",
         "tech stack",
         "investors",
+        "email",
         "phone"
       ],
-      "website": "https://egg-ai.com",
+      "website": "https://www.revieve.com",
       "status": "ok",
-      "emails": 2,
+      "emails": 0,
       "phones": 0,
-      "people": 11,
-      "edges": 13,
+      "people": 5,
+      "edges": 0,
       "notes": [
-        "team llm: 9 people proposed, 9 grounded",
-        "team page: +3 people, +8 edges"
+        "structured data: 5 people"
       ]
     },
     {
-      "company": "Agent37",
-      "score": 24,
+      "company": "Global Development Incubator",
+      "score": 45,
       "gaps": [
         "funding stage",
         "location",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://globaldevincubator.org",
+      "status": "ok",
+      "emails": 0,
+      "phones": 0,
+      "people": 4,
+      "edges": 0,
+      "notes": []
+    },
+    {
+      "company": "Artie",
+      "score": 45,
+      "gaps": [
         "funding amount",
         "founder",
         "people profiles",
@@ -116,136 +132,110 @@
         "email",
         "phone"
       ],
-      "website": "https://www.agent37.com",
+      "website": "https://www.artie.com",
       "status": "ok",
       "emails": 0,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
-      ]
-    },
-    {
-      "company": "Versine",
-      "score": 47,
-      "gaps": [
-        "funding amount",
-        "founder",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "website": "https://versine.com",
-      "status": "ok",
-      "emails": 1,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
-      ]
-    },
-    {
-      "company": "StaysUp",
-      "score": 46,
-      "gaps": [
-        "funding stage",
-        "funding amount",
-        "tech stack",
-        "founder",
-        "investors",
-        "phone"
-      ],
-      "website": "https://staysup.io",
-      "status": "ok",
-      "emails": 1,
       "phones": 0,
       "people": 1,
       "edges": 0,
       "notes": [
-        "structured data: 1 people",
         "team llm: 0 people proposed, 0 grounded",
         "team page: +0 people, +0 edges"
       ]
     },
     {
-      "company": "humans&",
-      "score": 56,
+      "company": "Pump Up",
+      "score": 45,
       "gaps": [
         "funding stage",
         "location",
         "funding amount",
         "tech stack",
         "people profiles",
-        "investors"
-      ],
-      "website": "https://humansand.ai",
-      "status": "ok",
-      "emails": 1,
-      "phones": 1,
-      "people": 37,
-      "edges": 0,
-      "notes": [
-        "team llm: 52 people proposed, 49 grounded",
-        "team page: +37 people, +0 edges",
-        "2 open roles (ashby)"
-      ]
-    },
-    {
-      "company": "Zed Industries",
-      "score": 46,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "investors",
         "email",
         "phone"
       ],
-      "website": "https://zed.dev",
+      "website": "https://pumpup.com",
       "status": "ok",
       "emails": 0,
       "phones": 0,
       "people": 6,
-      "edges": 6,
+      "edges": 2,
+      "notes": []
+    },
+    {
+      "company": "Archer",
+      "score": 41,
+      "gaps": [
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.archerirm.com",
+      "status": "ok",
+      "emails": 0,
+      "phones": 0,
+      "people": 0,
+      "edges": 0,
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "Intuitivo",
+      "score": 45,
+      "gaps": [
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://intuitivo.pt",
+      "status": "ok",
+      "emails": 0,
+      "phones": 0,
+      "people": 0,
+      "edges": 0,
       "notes": []
     }
   ],
-  "tokens": 15378,
+  "tokens": 5660,
   "usage": {
-    "prompt_tokens": 10288,
-    "completion_tokens": 5090,
-    "total_tokens": 15378,
-    "calls": 8,
+    "prompt_tokens": 4879,
+    "completion_tokens": 781,
+    "total_tokens": 5660,
+    "calls": 4,
     "by_purpose": {
       "team": {
-        "prompt_tokens": 10288,
-        "completion_tokens": 5090,
-        "total_tokens": 15378,
-        "calls": 8
+        "prompt_tokens": 4879,
+        "completion_tokens": 781,
+        "total_tokens": 5660,
+        "calls": 4
       }
     },
     "by_model": {
       "openai/gpt-oss-120b": {
-        "prompt_tokens": 10288,
-        "completion_tokens": 5090,
-        "total_tokens": 15378,
-        "calls": 8
+        "prompt_tokens": 4879,
+        "completion_tokens": 781,
+        "total_tokens": 5660,
+        "calls": 4
       }
     },
     "by_key": {
       "key1": {
-        "prompt_tokens": 10288,
-        "completion_tokens": 5090,
-        "total_tokens": 15378,
-        "calls": 8
+        "prompt_tokens": 4879,
+        "completion_tokens": 781,
+        "total_tokens": 5660,
+        "calls": 4
       }
     },
     "quota_hits": []
   },
-  "finished_at": "2026-12-17T15:01:36+00:00"
+  "finished_at": "2026-12-18T14:53:23+00:00"
 }
