@@ -1,31 +1,11 @@
 {
-  "started_at": "2026-12-18T14:52:08+00:00",
+  "started_at": "2026-12-19T13:59:36+00:00",
   "skipped": "",
   "startups": [
     {
-      "company": "PolicyBook",
-      "score": 74,
-      "gaps": [
-        "location",
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "website": "https://policybook.com",
-      "status": "crawl_failed",
-      "emails": 0,
-      "phones": 0,
-      "people": 2,
-      "edges": 8,
-      "notes": [
-        "crawl failed"
-      ]
-    },
-    {
       "company": "Miracly.ai",
-      "score": 87,
+      "score": 92,
       "gaps": [
-        "people profiles",
         "phone"
       ],
       "website": "https://www.miracly.ai",
@@ -40,30 +20,31 @@
       ]
     },
     {
-      "company": "Dominion Dynamics",
-      "score": 61,
+      "company": "KIME",
+      "score": 66,
       "gaps": [
-        "funding stage",
-        "funding amount",
-        "investors",
+        "website",
+        "tech stack",
         "email",
         "phone"
       ],
-      "website": "https://www.defendthedominion.com",
-      "status": "ok",
+      "website": "",
+      "status": "no_website",
       "emails": 0,
       "phones": 0,
-      "people": 2,
-      "edges": 3,
+      "people": 3,
+      "edges": 6,
       "notes": [
-        "structured data: 1 people"
+        "no website found"
       ]
     },
     {
       "company": "Elman",
-      "score": 66,
+      "score": 51,
       "gaps": [
         "funding amount",
+        "founder",
+        "people profiles",
         "investors",
         "phone"
       ],
@@ -71,171 +52,198 @@
       "status": "ok",
       "emails": 1,
       "phones": 0,
-      "people": 4,
+      "people": 2,
       "edges": 2,
       "notes": [
         "structured data: 2 people",
-        "team llm: 2 people proposed, 2 grounded",
-        "team page: +2 people, +2 edges"
+        "team llm: 2 people proposed, 0 grounded",
+        "team page: +0 people, +2 edges"
       ]
     },
     {
-      "company": "Revieve",
-      "score": 49,
+      "company": "Halter",
+      "score": 65,
       "gaps": [
         "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "website": "https://www.revieve.com",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 5,
-      "edges": 0,
-      "notes": [
-        "structured data: 5 people"
-      ]
-    },
-    {
-      "company": "Global Development Incubator",
-      "score": 45,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "website": "https://globaldevincubator.org",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 4,
-      "edges": 0,
-      "notes": []
-    },
-    {
-      "company": "Artie",
-      "score": 45,
-      "gaps": [
-        "funding amount",
         "founder",
+        "people profiles",
+        "phone"
+      ],
+      "website": "https://www.halterhq.com",
+      "status": "ok",
+      "emails": 2,
+      "phones": 0,
+      "people": 0,
+      "edges": 7,
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "Trellus",
+      "score": 62,
+      "gaps": [
+        "location",
+        "funding amount",
+        "investors",
+        "email"
+      ],
+      "website": "https://www.trellus.ai",
+      "status": "ok",
+      "emails": 0,
+      "phones": 1,
+      "people": 2,
+      "edges": 1,
+      "notes": [
+        "structured data: 2 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "New Lantern",
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
         "people profiles",
         "investors",
         "email",
         "phone"
       ],
-      "website": "https://www.artie.com",
+      "website": "https://newlantern.ai",
+      "status": "ok",
+      "emails": 0,
+      "phones": 0,
+      "people": 3,
+      "edges": 0,
+      "notes": [
+        "structured data: 3 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "aboutGolf",
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors"
+      ],
+      "website": "https://www.aboutgolf.com",
+      "status": "ok",
+      "emails": 5,
+      "phones": 1,
+      "people": 0,
+      "edges": 0,
+      "notes": [
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "company": "Waatr",
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://waatr.ai",
+      "status": "ok",
+      "emails": 0,
+      "phones": 0,
+      "people": 3,
+      "edges": 2,
+      "notes": [
+        "structured data: 1 people"
+      ]
+    },
+    {
+      "company": "Cashboard",
+      "score": 44,
+      "gaps": [
+        "website",
+        "founder",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "status": "no_website",
+      "emails": 0,
+      "phones": 0,
+      "people": 0,
+      "edges": 1,
+      "notes": [
+        "no website found"
+      ]
+    },
+    {
+      "company": "Virtusan",
+      "score": 44,
+      "gaps": [
+        "funding stage",
+        "location",
+        "funding amount",
+        "tech stack",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://virtusan.com",
       "status": "ok",
       "emails": 0,
       "phones": 0,
       "people": 1,
-      "edges": 0,
+      "edges": 1,
       "notes": [
-        "team llm: 0 people proposed, 0 grounded",
+        "team llm: 1 people proposed, 1 grounded",
         "team page: +0 people, +0 edges"
       ]
-    },
-    {
-      "company": "Pump Up",
-      "score": 45,
-      "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "email",
-        "phone"
-      ],
-      "website": "https://pumpup.com",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 6,
-      "edges": 2,
-      "notes": []
-    },
-    {
-      "company": "Archer",
-      "score": 41,
-      "gaps": [
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "website": "https://www.archerirm.com",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": [
-        "team llm: 0 people proposed, 0 grounded",
-        "team page: +0 people, +0 edges"
-      ]
-    },
-    {
-      "company": "Intuitivo",
-      "score": 45,
-      "gaps": [
-        "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "website": "https://intuitivo.pt",
-      "status": "ok",
-      "emails": 0,
-      "phones": 0,
-      "people": 0,
-      "edges": 0,
-      "notes": []
     }
   ],
-  "tokens": 5660,
+  "tokens": 9344,
   "usage": {
-    "prompt_tokens": 4879,
-    "completion_tokens": 781,
-    "total_tokens": 5660,
-    "calls": 4,
+    "prompt_tokens": 8439,
+    "completion_tokens": 905,
+    "total_tokens": 9344,
+    "calls": 7,
     "by_purpose": {
       "team": {
-        "prompt_tokens": 4879,
-        "completion_tokens": 781,
-        "total_tokens": 5660,
-        "calls": 4
+        "prompt_tokens": 8439,
+        "completion_tokens": 905,
+        "total_tokens": 9344,
+        "calls": 7
       }
     },
     "by_model": {
       "openai/gpt-oss-120b": {
-        "prompt_tokens": 4879,
-        "completion_tokens": 781,
-        "total_tokens": 5660,
-        "calls": 4
+        "prompt_tokens": 8439,
+        "completion_tokens": 905,
+        "total_tokens": 9344,
+        "calls": 7
       }
     },
     "by_key": {
       "key1": {
-        "prompt_tokens": 4879,
-        "completion_tokens": 781,
-        "total_tokens": 5660,
-        "calls": 4
+        "prompt_tokens": 8439,
+        "completion_tokens": 905,
+        "total_tokens": 9344,
+        "calls": 7
       }
     },
     "quota_hits": []
   },
-  "finished_at": "2026-12-18T14:53:23+00:00"
+  "finished_at": "2026-12-19T14:01:13+00:00"
 }
