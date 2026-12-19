@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-18T12:14:59+00:00",
+  "generated_at": "2026-12-19T11:42:23+00:00",
   "findings": [
     {
-      "company_name": "PolicyBook",
-      "core_product": "A SaaS platform that connects insurance distributors to carriers, aggregating policy, product, and client data in one place.",
+      "company_name": "KIME",
+      "core_product": "An agentic operating system that provides AI search analytics and execution capabilities for enterprises and agencies.",
       "tech_stack": [],
-      "likely_bottleneck": "Scaling and normalizing heterogeneous insurance data from many carriers in real‑time.",
-      "value_prop_pitch": "We can rebuild your data ingestion layer with Next.js API routes to streamline integration and add a vector‑based semantic search layer to instantly surface relevant policy information. This will cut your data‑sync latency and let your sales team find the right product in seconds instead of minutes.",
+      "likely_bottleneck": "Scaling the Agentic Workforce Execution (AWX) layer to handle high‑volume, real‑time AI agent interactions across multiple platforms.",
+      "value_prop_pitch": "I can refactor your AWX layer with a Next.js front‑end backed by a vector‑semantic search engine to serve low‑latency, context‑aware recommendations at scale. This will let you handle millions of concurrent AI agent queries while keeping the execution logic fast and maintainable.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$3.5M",
-      "hq": "",
-      "website": "https://policybook.com/",
-      "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
-      "discovered_at": "2026-12-18T12:13:24+00:00",
+      "funding_amount": "€5.8M",
+      "hq": "Copenhagen and Stockholm",
+      "website": "",
+      "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+      "discovered_at": "2026-12-19T11:40:55+00:00",
       "source": "rss",
-      "score": 74,
+      "score": 66,
       "gaps": [
-        "location",
+        "website",
         "tech stack",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "https://policybook.com",
+        "website": "",
         "emails": [],
         "phones": [],
         "socials": {},
         "contact_page": "",
         "product_access": [],
         "pages_crawled": [],
-        "enriched_at": "2026-12-18T12:14:30+00:00",
-        "status": "crawl_failed",
+        "enriched_at": "2026-12-19T11:42:09+00:00",
+        "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": []
@@ -40,41 +40,63 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+          "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Thu, 17 Dec 2026 20:37:08 +0000",
-          "seen_at": "2026-12-18T12:14:25+00:00"
+          "posted_at": "Thu, 17 Dec 2026 14:16:47 +0000",
+          "seen_at": "2026-12-19T11:41:58+00:00"
         }
       ],
       "people": [
         {
-          "name": "Leen Meyer",
-          "role": "CEO & Co‑founder",
-          "org": "PolicyBook",
-          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin",
-          "linkedin": "https://www.linkedin.com/in/leenmeyer",
+          "name": "Vasilij Brandt",
+          "role": "Co‑founder & CEO",
+          "org": "KIME",
+          "evidence": "Vasilij Brandt, co‑founder and CEO",
+          "linkedin": "https://www.linkedin.com/in/vasilij-brandt",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": "search"
         },
         {
-          "name": "Pierre‑Luc Paquin",
-          "role": "CTO & Co‑founder",
-          "org": "PolicyBook",
-          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin",
-          "linkedin": "https://www.linkedin.com/in/plpaquin",
+          "name": "Nikolaj Reissmann",
+          "role": "Co‑founder",
+          "org": "KIME",
+          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
+          "link_source": ""
         },
         {
-          "name": "Gaurav Kapoor",
-          "role": "General Partner",
-          "org": "Diagram Ventures",
-          "evidence": "Diagram general partner Gaurav Kapoor said that PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin, bring “exactly the right mix of domain and technical expertise.”",
+          "name": "Daniel Stein",
+          "role": "Co‑founder",
+          "org": "KIME",
+          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "PSV Tech",
+          "role": "Investor",
+          "org": "",
+          "evidence": "participation from existing investors PSV Tech",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Riccardo Zacconi",
+          "role": "Angel Investor",
+          "org": "",
+          "evidence": "angel investors that include Riccardo Zacconi, founder of King",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -84,487 +106,422 @@
       ],
       "edges": [
         {
-          "src": "Leen Meyer",
+          "src": "Vasilij Brandt",
           "rel": "founded",
-          "dst": "PolicyBook",
-          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin"
+          "dst": "KIME",
+          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
         },
         {
-          "src": "Pierre‑Luc Paquin",
+          "src": "Nikolaj Reissmann",
           "rel": "cofounded",
-          "dst": "PolicyBook",
-          "evidence": "PolicyBook’s founders, CEO Leen Meyer and CTO Pierre‑Luc Paquin"
+          "dst": "KIME",
+          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
         },
         {
-          "src": "Diagram Ventures",
+          "src": "Daniel Stein",
+          "rel": "cofounded",
+          "dst": "KIME",
+          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
+        },
+        {
+          "src": "Seed Capital",
           "rel": "invested_in",
-          "dst": "PolicyBook",
-          "evidence": "PolicyBook has raised a $3.5‑million seed round led by Diagram Ventures"
+          "dst": "KIME",
+          "evidence": "led by Seed Capital"
         },
         {
-          "src": "IGM Financial",
+          "src": "PSV Tech",
           "rel": "invested_in",
-          "dst": "PolicyBook",
-          "evidence": "also backed by IG Wealth Management’s parent company, IGM Financial"
+          "dst": "KIME",
+          "evidence": "participation from existing investors PSV Tech"
         },
         {
-          "src": "Nicola Wealth",
+          "src": "Riccardo Zacconi",
           "rel": "invested_in",
-          "dst": "PolicyBook",
-          "evidence": "also backed by … Nicola Wealth"
-        },
-        {
-          "src": "Leen Meyer",
-          "rel": "previously_at",
-          "dst": "EasyInsure",
-          "evidence": "Meyer co‑founded online insurance broker EasyInsure in 2005"
-        },
-        {
-          "src": "Leen Meyer",
-          "rel": "previously_at",
-          "dst": "Hub International",
-          "evidence": "which was acquired by global insurance firm Hub International in 2018"
-        },
-        {
-          "src": "Pierre‑Luc Paquin",
-          "rel": "previously_at",
-          "dst": "Equisoft",
-          "evidence": "Paquin … has held technical leadership roles at … insurance software firm Equisoft"
+          "dst": "KIME",
+          "evidence": "angel investors that include Riccardo Zacconi, founder of King"
         }
       ]
     },
     {
-      "company_name": "DealerCopilot.ai, Inc.",
-      "core_product": "An AI‑powered coaching layer that plugs into existing automotive dealer CRMs to recommend next actions and scripts for each sales deal.",
+      "company_name": "Vertical",
+      "core_product": "AI‑powered autonomous engineering technology that automates design, simulation and refinement across aerospace, defence, advanced energy and robotics.",
       "tech_stack": [],
-      "likely_bottleneck": "Scaling real‑time AI inference and personalized recommendation generation across thousands of dealer pipelines while keeping data isolated per customer.",
-      "value_prop_pitch": "You could offload the per‑deal inference to a Next.js edge function backed by a vector semantic search index, cutting latency and cost dramatically. That way your coaches stay fast even as you add more dealerships without rebuilding the whole pipeline.",
+      "likely_bottleneck": "Scaling autonomous AI agents to handle increasingly complex, multi‑physics simulations while keeping latency low.",
+      "value_prop_pitch": "You can wrap each simulation result in a searchable vector space and expose it through a Next.js front‑end, letting engineers instantly retrieve the most relevant prior runs. A semantic search layer will cut down iteration time and let the autonomous engineer focus on novel design work.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$5.00M",
-      "hq": "Charleston, South Carolina",
-      "website": "https://dealercopilot.io",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
-      "discovered_at": "2026-12-18T12:13:24+00:00",
-      "source": "edgar",
+      "funding_amount": "$15 million",
+      "hq": "",
+      "website": "https://buildvertical.ai",
+      "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+      "discovered_at": "2026-12-19T11:40:55+00:00",
+      "source": "rss",
       "score": 73,
       "gaps": [
+        "location",
         "tech stack",
-        "investors",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://dealercopilot.io",
-        "emails": [
-          {
-            "value": "steve@dealercopilot.io",
-            "kind": "person",
-            "source_url": "https://dealercopilot.io/"
-          }
-        ],
+        "website": "https://buildvertical.ai",
+        "emails": [],
         "phones": [],
-        "socials": {},
-        "contact_page": "https://dealercopilot.io/contact",
+        "socials": {
+          "twitter": "https://x.com/VerticalxAI",
+          "linkedin": "https://www.linkedin.com/company/vertical-ai-labs"
+        },
+        "contact_page": "",
         "product_access": [],
         "pages_crawled": [
-          "https://dealercopilot.io/",
-          "https://dealercopilot.io/about",
-          "https://dealercopilot.io/team",
-          "https://dealercopilot.io/contact"
+          "https://buildvertical.ai/",
+          "https://buildvertical.ai/about/"
         ],
-        "enriched_at": "2026-12-18T12:14:33+00:00",
+        "enriched_at": "2026-12-19T11:42:11+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Cloudflare",
-            "category": "hosting"
+            "name": "Astro",
+            "category": "framework"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
           }
         ]
       },
       "signals": [
         {
           "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
+          "source": "rss",
+          "url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "2026-12-17T17:17:33-05:00",
-          "seen_at": "2026-12-18T12:14:25+00:00"
+          "posted_at": "Thu, 17 Dec 2026 12:00:00 +0000",
+          "seen_at": "2026-12-19T11:41:58+00:00"
         }
       ],
       "people": [
         {
-          "name": "Evan Berney",
-          "role": "Executive Officer, Director",
-          "org": "DealerCopilot.ai, Inc.",
-          "evidence": "Evan Berney — Executive Officer, Director",
-          "linkedin": "https://www.linkedin.com/in/evan-berney-75224923",
+          "name": "Peter Dolan",
+          "role": "co‑founder and CEO",
+          "org": "Vertical",
+          "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid",
+          "linkedin": "https://www.linkedin.com/in/peter-dolan-vert/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
+          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
         },
         {
-          "name": "Michael Bor",
-          "role": "Executive Officer, Director, Chief Executive Officer",
-          "org": "DealerCopilot.ai, Inc.",
-          "evidence": "Michael Bor — Executive Officer, Director",
-          "linkedin": "https://www.linkedin.com/in/michael-bor",
+          "name": "Gaëtan Didier",
+          "role": "co‑founder",
+          "org": "Vertical",
+          "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1 and has more than 15 years of Formula 1 experience",
+          "linkedin": "https://www.linkedin.com/in/ga%C3%A9tan-d-80815043/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
+          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
         },
         {
-          "name": "David Hudson",
-          "role": "Director",
-          "org": "DealerCopilot.ai, Inc.",
-          "evidence": "David Hudson — Director",
-          "linkedin": "",
+          "name": "David Khosid",
+          "role": "co‑founder",
+          "org": "Vertical",
+          "evidence": "Khosid is a former Google DeepMind researcher",
+          "linkedin": "https://www.linkedin.com/in/davidkhosid/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Tony Rimas",
-          "role": "Director",
-          "org": "DealerCopilot.ai, Inc.",
-          "evidence": "Tony Rimas — Director",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Todd Caputo",
-          "role": "Executive Officer",
-          "org": "DealerCopilot.ai, Inc.",
-          "evidence": "Todd Caputo — Executive Officer",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "Orchestra",
-      "core_product": "A platform that gives engineering teams visibility and control over their AI coding spend, allowing them to set budgets, choose models, and get performance insights.",
-      "tech_stack": [],
-      "likely_bottleneck": "Building real‑time cost attribution and model‑routing dashboards that scale across many engineers and AI services.",
-      "value_prop_pitch": "You could replace your custom spend‑tracking UI with a Next.js front‑end that pulls cost data via a vector‑semantic search layer, letting engineers instantly query their own usage patterns. This would let you surface actionable spend insights without building a bespoke analytics stack from scratch.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://orchestra.ai",
-      "source_url": "https://www.ycombinator.com/launches/aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend",
-      "discovered_at": "2026-12-18T12:13:24+00:00",
-      "source": "yc",
-      "score": 61,
-      "gaps": [
-        "location",
-        "funding amount",
-        "tech stack",
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://orchestra.ai",
-        "emails": [
-          {
-            "value": "founders@orchestra.ai",
-            "kind": "person",
-            "source_url": "https://orchestra.ai/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/orchestradotai"
-        },
-        "contact_page": "https://orchestra.ai/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://orchestra.ai/",
-          "https://orchestra.ai/contact",
-          "https://orchestra.ai/platform/team"
-        ],
-        "enriched_at": "2026-12-18T12:14:45+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
-          },
-          {
-            "name": "Cal.com",
-            "category": "scheduling"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/aAC-orchestra-for-teams-take-control-of-your-ai-coding-spend",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-18T12:14:25+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Aamir Poonawalla",
-          "role": "Founder",
-          "org": "Orchestra",
-          "evidence": "Aamir Poonawalla",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
+          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
         }
       ],
       "edges": [
         {
-          "src": "Aamir Poonawalla",
+          "src": "Peter Dolan",
           "rel": "founded",
-          "dst": "Orchestra",
-          "evidence": "Aamir Poonawalla"
+          "dst": "Vertical",
+          "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid"
+        },
+        {
+          "src": "Gaëtan Didier",
+          "rel": "cofounded",
+          "dst": "Vertical",
+          "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1"
+        },
+        {
+          "src": "David Khosid",
+          "rel": "cofounded",
+          "dst": "Vertical",
+          "evidence": "Khosid is a former Google DeepMind researcher"
+        },
+        {
+          "src": "Founders Fund",
+          "rel": "invested_in",
+          "dst": "Vertical",
+          "evidence": "seed funding led by Founders Fund and Creandum"
+        },
+        {
+          "src": "Creandum",
+          "rel": "invested_in",
+          "dst": "Vertical",
+          "evidence": "seed funding led by Founders Fund and Creandum"
+        },
+        {
+          "src": "Gigascale Capital",
+          "rel": "invested_in",
+          "dst": "Vertical",
+          "evidence": "with participation from Gigascale Capital"
+        },
+        {
+          "src": "Hedosophia",
+          "rel": "invested_in",
+          "dst": "Vertical",
+          "evidence": "with participation from ... Hedosophia"
         }
       ]
     },
     {
-      "company_name": "Dominion Dynamics",
-      "core_product": "A12, a sovereign Canadian vulnerability research service that assesses and secures mission‑critical software, source code and firmware.",
+      "company_name": "Edelbyte",
+      "core_product": "A big‑data analytics engine for AI agents that combines search, analytical queries, vector, graph and geospatial data to deliver answers in under 100 ms at petabyte scale.",
       "tech_stack": [
-        "AI",
-        "offline infrastructure",
-        "custom vulnerability analysis tools"
+        "Azure Data Explorer",
+        "vector search",
+        "graph database",
+        "geospatial analytics",
+        "cloud"
       ],
-      "likely_bottleneck": "Scaling manual vulnerability research with limited expert analysts.",
-      "value_prop_pitch": "We can build a Next.js portal that lets your analysts instantly query past findings using vector semantic search, cutting research lookup time from days to seconds. This will let your team focus on deep analysis instead of hunting for prior reports.",
+      "likely_bottleneck": "Keeping sub‑100 ms query latency while scaling to hundreds of petabytes of heterogeneous data.",
+      "value_prop_pitch": "I can help you build a high‑performance front‑end with Next.js that caches query results and pre‑fetches data to keep latency under 100 ms. Coupled with a vector‑based semantic search layer, you’ll get instant, relevant answers even at petabyte scale.",
       "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "Ottawa, Canada",
-      "website": "https://www.defendthedominion.com",
-      "source_url": "https://betakit.com/amid-rising-cyber-threats-dominion-dynamics-launches-tech-vulnerability-research-service/",
-      "discovered_at": "2026-12-18T12:13:24+00:00",
-      "source": "rss",
-      "score": 61,
+      "funding_stage": "seed & Series A",
+      "funding_amount": "$70M",
+      "hq": "Israel",
+      "website": "https://edelbyte.io",
+      "source_url": "https://dailyaibrief.com/news/edelbyte-raises-70-million-ai-agent-analytics-F7AHc4dK",
+      "discovered_at": "2026-12-19T11:40:55+00:00",
+      "source": "web",
+      "score": 83,
       "gaps": [
-        "funding stage",
-        "funding amount",
-        "investors",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.defendthedominion.com",
+        "website": "https://edelbyte.io",
         "emails": [],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/dominiondynamics",
-          "twitter": "https://x.com/DominionDynamic"
+          "linkedin": "https://www.linkedin.com/company/edelbyte-io",
+          "twitter": "https://x.com/edelbyte_io"
         },
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.defendthedominion.com/"
+        "contact_page": "https://edelbyte.io/contact",
+        "product_access": [
+          {
+            "label": "Pricing",
+            "url": "https://edelbyte.io/pricing"
+          }
         ],
-        "enriched_at": "2026-12-18T12:14:49+00:00",
+        "pages_crawled": [
+          "https://edelbyte.io/",
+          "https://edelbyte.io/contact",
+          "https://edelbyte.io/about"
+        ],
+        "enriched_at": "2026-12-19T11:42:16+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "rss",
-          "url": "https://betakit.com/amid-rising-cyber-threats-dominion-dynamics-launches-tech-vulnerability-research-service/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Wed, 16 Dec 2026 17:55:02 +0000",
-          "seen_at": "2026-12-18T12:14:25+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Eliot Pence",
-          "role": "Founder and CEO",
-          "org": "Dominion Dynamics",
-          "evidence": "Dominion founder and CEO Eliot Pence is pitching A12 as a way for Canada to pinpoint domestic cyber risks using its own people and infrastructure.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Earl Maynard",
-          "role": "Vice‑President of Cyber Domain",
-          "org": "Dominion Dynamics",
-          "evidence": "“Attackers are already using AI to find weaknesses in software faster than most organizations can patch them,” Dominion vice-president of cyber domain Earl Maynard, who spent a decade with the Communications Security Establishment, said in a statement.",
-          "linkedin": "https://www.linkedin.com/in/earl-maynard",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Eliot Pence",
-          "rel": "founded",
-          "dst": "Dominion Dynamics",
-          "evidence": "Dominion founder and CEO Eliot Pence is pitching A12 as a way for Canada to pinpoint domestic cyber risks using its own people and infrastructure."
-        },
-        {
-          "src": "Earl Maynard",
-          "rel": "previously_at",
-          "dst": "Communications Security Establishment",
-          "evidence": "Earl Maynard, who spent a decade with the Communications Security Establishment"
-        },
-        {
-          "src": "Eliot Pence",
-          "rel": "previously_at",
-          "dst": "Anduril",
-          "evidence": "Modelled after Pence’s former employer, Anduril"
-        }
-      ]
-    },
-    {
-      "company_name": "Discovery Loop",
-      "core_product": "An AI platform that runs automated improvement loops to continuously improve machine learning models and infrastructure.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling and orchestrating thousands of automated AI improvement loops across diverse workloads.",
-      "value_prop_pitch": "You could wrap the loop orchestration UI in a Next.js front‑end that instantly surfaces the most relevant loop metrics via a vector‑semantic search layer, cutting down the time engineers spend hunting for performance regressions. That way your team can focus on building new models instead of stitching together dashboards and log queries.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$1.2 billion",
-      "hq": "",
-      "website": "https://www.discoveryloop.com",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html?fr=sycsrp_catchall",
-      "discovered_at": "2026-12-18T12:13:24+00:00",
-      "source": "web",
-      "score": 66,
-      "gaps": [
-        "location",
-        "tech stack",
-        "founder",
-        "people profiles",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.discoveryloop.com",
-        "emails": [
-          {
-            "value": "info@discoveryloop.com",
-            "kind": "general",
-            "source_url": "https://www.discoveryloop.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/discoveryloop"
-        },
-        "contact_page": "https://www.discoveryloop.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.discoveryloop.com/",
-          "https://www.discoveryloop.com/about",
-          "https://www.discoveryloop.com/team",
-          "https://www.discoveryloop.com/contact"
-        ],
-        "enriched_at": "2026-12-18T12:14:59+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
           "source": "web",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html?fr=sycsrp_catchall",
+          "url": "https://dailyaibrief.com/news/edelbyte-raises-70-million-ai-agent-analytics-F7AHc4dK",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-18T12:14:25+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
-          "roles": [
-            "Member of Technical Staff"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-08-04T16:50:46.457+00:00",
-          "seen_at": "2026-12-18T12:14:59+00:00"
+          "seen_at": "2026-12-19T11:41:58+00:00"
         }
       ],
-      "people": [],
+      "people": [
+        {
+          "name": "Avner Aharoni",
+          "role": "Co-founder & CEO",
+          "org": "Edelbyte",
+          "evidence": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/avner-aharoni-b826065/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Evgeney Ryzhyk",
+          "role": "Co-founder & CTO",
+          "org": "Edelbyte",
+          "evidence": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/evgeney-ryzhyk-2417a96/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Alexander Sloutsky",
+          "role": "Co-founder & VP Engineering",
+          "org": "Edelbyte",
+          "evidence": "Co-founder & VP Engineering",
+          "linkedin": "https://www.linkedin.com/in/sloutsky/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Yoni Leibowitz",
+          "role": "Co-founder & VP Platform Engineering",
+          "org": "Edelbyte",
+          "evidence": "Co-founder & VP Platform Engineering",
+          "linkedin": "https://www.linkedin.com/in/y0nil/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
       "edges": [
         {
-          "src": "Lightspeed",
+          "src": "Sequoia Capital",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
+          "dst": "Edelbyte",
+          "evidence": "led by Sequoia and Quiet Capital"
         },
         {
-          "src": "Kleiner Perkins",
+          "src": "Quiet Capital",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
+          "dst": "Edelbyte",
+          "evidence": "led by Sequoia and Quiet Capital"
         },
         {
-          "src": "Doerr Capital",
+          "src": "Greenoaks",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
+          "dst": "Edelbyte",
+          "evidence": "with Greenoaks and Swish Ventures"
         },
         {
-          "src": "Alphabet",
+          "src": "Swish Ventures",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated"
+          "dst": "Edelbyte",
+          "evidence": "with Greenoaks and Swish Ventures"
+        },
+        {
+          "src": "Avner Aharoni",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "Co-founder & CEO"
+        },
+        {
+          "src": "Evgeney Ryzhyk",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "Co-founder & CTO"
+        },
+        {
+          "src": "Alexander Sloutsky",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "Co-founder & VP Engineering"
+        },
+        {
+          "src": "Yoni Leibowitz",
+          "rel": "founded",
+          "dst": "Edelbyte",
+          "evidence": "Co-founder & VP Platform Engineering"
+        }
+      ]
+    },
+    {
+      "company_name": "Pave Robotics",
+      "core_product": "Tracer 125 is an autonomous robot that detects and seals cracks in asphalt using a telescoping gantry, cameras and lidar.",
+      "tech_stack": [
+        "cameras",
+        "lidar",
+        "robotics",
+        "3D printing"
+      ],
+      "likely_bottleneck": "robust perception and navigation across diverse road conditions",
+      "value_prop_pitch": "I can build a Next.js dashboard that surfaces real‑time sensor data and alerts you when the perception pipeline drifts, letting you focus on hardware improvements. Coupled with a vector‑based semantic search over your road‑image database, you’ll instantly retrieve similar past fixes to fine‑tune sealing parameters.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "",
+      "website": "https://pave-robotics.com",
+      "source_url": "https://www.ycombinator.com/launches/aCD-pave-robotics-robots-that-fix-roads",
+      "discovered_at": "2026-12-19T11:40:55+00:00",
+      "source": "yc",
+      "score": 52,
+      "gaps": [
+        "location",
+        "funding amount",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://pave-robotics.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/pave-robotics"
+        },
+        "contact_page": "https://pave-robotics.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://pave-robotics.com/",
+          "https://pave-robotics.com/about",
+          "https://pave-robotics.com/contact",
+          "https://pave-robotics.com/team"
+        ],
+        "enriched_at": "2026-12-19T11:42:20+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/aCD-pave-robotics-robots-that-fix-roads",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-19T11:41:58+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Josh Kelly",
+          "role": "Founder",
+          "org": "Pave Robotics",
+          "evidence": "I’m stoked to announce our new product: Tracer 125.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Josh Kelly",
+          "rel": "founded",
+          "dst": "Pave Robotics",
+          "evidence": "I’m stoked to announce our new product: Tracer 125."
         }
       ]
     }
@@ -572,34 +529,36 @@
   "diff": {
     "added": [
       {
-        "company": "PolicyBook",
-        "score": 74,
+        "company": "KIME",
+        "score": 66,
         "source": "rss"
       },
       {
-        "company": "DealerCopilot.ai, Inc.",
+        "company": "Vertical",
         "score": 73,
-        "source": "edgar"
-      },
-      {
-        "company": "Orchestra",
-        "score": 61,
-        "source": "yc"
-      },
-      {
-        "company": "Dominion Dynamics",
-        "score": 61,
         "source": "rss"
+      },
+      {
+        "company": "Pave Robotics",
+        "score": 52,
+        "source": "yc"
       }
     ],
     "updated": [
       {
-        "company": "Discovery Loop",
-        "score": 66,
-        "score_before": 89,
+        "company": "Edelbyte",
+        "score": 83,
+        "score_before": 85,
         "source": "web"
       }
     ]
   },
-  "watchlist_hits": []
+  "watchlist_hits": [
+    {
+      "company": "Edelbyte",
+      "why": [
+        "keyword: vector search"
+      ]
+    }
+  ]
 }
