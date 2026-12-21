@@ -1,195 +1,65 @@
 {
-  "generated_at": "2026-12-19T11:42:23+00:00",
+  "generated_at": "2026-12-21T14:36:57+00:00",
   "findings": [
     {
-      "company_name": "KIME",
-      "core_product": "An agentic operating system that provides AI search analytics and execution capabilities for enterprises and agencies.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the Agentic Workforce Execution (AWX) layer to handle high‑volume, real‑time AI agent interactions across multiple platforms.",
-      "value_prop_pitch": "I can refactor your AWX layer with a Next.js front‑end backed by a vector‑semantic search engine to serve low‑latency, context‑aware recommendations at scale. This will let you handle millions of concurrent AI agent queries while keeping the execution logic fast and maintainable.",
+      "company_name": "Desert Ant Labs",
+      "core_product": "An intelligence layer SDK and engine (Ant Kernels) that runs task‑specific AI models on‑device across phones, browsers, desktops and edge boards.",
+      "tech_stack": [
+        "iOS Neural Engine",
+        "Metal",
+        "CUDA",
+        "Vulkan",
+        "WebAssembly",
+        "native CPU instructions"
+      ],
+      "likely_bottleneck": "Achieving optimal cross‑platform performance and memory efficiency for diverse on‑device hardware while keeping the SDK easy to integrate.",
+      "value_prop_pitch": "You could replace the custom hardware routing layer with a Next.js front‑end that leverages vector semantic search to pre‑select the optimal model variant for each device, dramatically simplifying integration. This would let you focus on model innovation while we handle the scaling and discovery layer with zero latency overhead.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "€5.8M",
-      "hq": "Copenhagen and Stockholm",
-      "website": "",
-      "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-      "discovered_at": "2026-12-19T11:40:55+00:00",
+      "funding_amount": "€21 million",
+      "hq": "Netherlands",
+      "website": "https://desertant.com",
+      "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "discovered_at": "2026-12-21T14:35:21+00:00",
       "source": "rss",
-      "score": 66,
+      "score": 92,
       "gaps": [
-        "website",
-        "tech stack",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-19T11:42:09+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Thu, 17 Dec 2026 14:16:47 +0000",
-          "seen_at": "2026-12-19T11:41:58+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Vasilij Brandt",
-          "role": "Co‑founder & CEO",
-          "org": "KIME",
-          "evidence": "Vasilij Brandt, co‑founder and CEO",
-          "linkedin": "https://www.linkedin.com/in/vasilij-brandt",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Nikolaj Reissmann",
-          "role": "Co‑founder",
-          "org": "KIME",
-          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Daniel Stein",
-          "role": "Co‑founder",
-          "org": "KIME",
-          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "PSV Tech",
-          "role": "Investor",
-          "org": "",
-          "evidence": "participation from existing investors PSV Tech",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Riccardo Zacconi",
-          "role": "Angel Investor",
-          "org": "",
-          "evidence": "angel investors that include Riccardo Zacconi, founder of King",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Vasilij Brandt",
-          "rel": "founded",
-          "dst": "KIME",
-          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
-        },
-        {
-          "src": "Nikolaj Reissmann",
-          "rel": "cofounded",
-          "dst": "KIME",
-          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
-        },
-        {
-          "src": "Daniel Stein",
-          "rel": "cofounded",
-          "dst": "KIME",
-          "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein"
-        },
-        {
-          "src": "Seed Capital",
-          "rel": "invested_in",
-          "dst": "KIME",
-          "evidence": "led by Seed Capital"
-        },
-        {
-          "src": "PSV Tech",
-          "rel": "invested_in",
-          "dst": "KIME",
-          "evidence": "participation from existing investors PSV Tech"
-        },
-        {
-          "src": "Riccardo Zacconi",
-          "rel": "invested_in",
-          "dst": "KIME",
-          "evidence": "angel investors that include Riccardo Zacconi, founder of King"
-        }
-      ]
-    },
-    {
-      "company_name": "Vertical",
-      "core_product": "AI‑powered autonomous engineering technology that automates design, simulation and refinement across aerospace, defence, advanced energy and robotics.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling autonomous AI agents to handle increasingly complex, multi‑physics simulations while keeping latency low.",
-      "value_prop_pitch": "You can wrap each simulation result in a searchable vector space and expose it through a Next.js front‑end, letting engineers instantly retrieve the most relevant prior runs. A semantic search layer will cut down iteration time and let the autonomous engineer focus on novel design work.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$15 million",
-      "hq": "",
-      "website": "https://buildvertical.ai",
-      "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-      "discovered_at": "2026-12-19T11:40:55+00:00",
-      "source": "rss",
-      "score": 73,
-      "gaps": [
-        "location",
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://buildvertical.ai",
-        "emails": [],
+        "website": "https://desertant.com",
+        "emails": [
+          {
+            "value": "contact@desertant.com",
+            "kind": "general",
+            "source_url": "https://desertant.com/"
+          }
+        ],
         "phones": [],
         "socials": {
-          "twitter": "https://x.com/VerticalxAI",
-          "linkedin": "https://www.linkedin.com/company/vertical-ai-labs"
+          "github": "https://github.com/Desert-Ant-Labs",
+          "linkedin": "https://www.linkedin.com/company/desert-ant-labs"
         },
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://buildvertical.ai/",
-          "https://buildvertical.ai/about/"
+        "contact_page": "https://desertant.com/contact/",
+        "product_access": [
+          {
+            "label": "Docs",
+            "url": "https://desertant.com/docs/"
+          }
         ],
-        "enriched_at": "2026-12-19T11:42:11+00:00",
+        "pages_crawled": [
+          "https://desertant.com/",
+          "https://desertant.com/about/",
+          "https://desertant.com/contact/"
+        ],
+        "enriched_at": "2026-12-21T14:36:13+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Cloudflare",
+            "category": "hosting"
           }
         ]
       },
@@ -197,318 +67,63 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Thu, 17 Dec 2026 12:00:00 +0000",
-          "seen_at": "2026-12-19T11:41:58+00:00"
+          "posted_at": "Mon, 21 Dec 2026 10:27:15 +0000",
+          "seen_at": "2026-12-21T14:36:10+00:00"
         }
       ],
       "people": [
         {
-          "name": "Peter Dolan",
+          "name": "Paul Veugen",
           "role": "co‑founder and CEO",
-          "org": "Vertical",
-          "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid",
-          "linkedin": "https://www.linkedin.com/in/peter-dolan-vert/",
+          "org": "Desert Ant Labs",
+          "evidence": "Paul Veugen , co‑founder and CEO of Desert Ant Labs, says:",
+          "linkedin": "https://www.linkedin.com/in/pveugen",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+          "link_source": "search"
         },
         {
-          "name": "Gaëtan Didier",
+          "name": "Laurier Rochon",
           "role": "co‑founder",
-          "org": "Vertical",
-          "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1 and has more than 15 years of Formula 1 experience",
-          "linkedin": "https://www.linkedin.com/in/ga%C3%A9tan-d-80815043/",
+          "org": "Desert Ant Labs",
+          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+          "link_source": ""
         },
         {
-          "name": "David Khosid",
+          "name": "Fredrik Wallin",
           "role": "co‑founder",
-          "org": "Vertical",
-          "evidence": "Khosid is a former Google DeepMind researcher",
-          "linkedin": "https://www.linkedin.com/in/davidkhosid/",
+          "org": "Desert Ant Labs",
+          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin",
+          "linkedin": "https://www.linkedin.com/in/fredrikk",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Peter Dolan",
-          "rel": "founded",
-          "dst": "Vertical",
-          "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid"
+          "link_source": "search"
         },
         {
-          "src": "Gaëtan Didier",
-          "rel": "cofounded",
-          "dst": "Vertical",
-          "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1"
-        },
-        {
-          "src": "David Khosid",
-          "rel": "cofounded",
-          "dst": "Vertical",
-          "evidence": "Khosid is a former Google DeepMind researcher"
-        },
-        {
-          "src": "Founders Fund",
-          "rel": "invested_in",
-          "dst": "Vertical",
-          "evidence": "seed funding led by Founders Fund and Creandum"
-        },
-        {
-          "src": "Creandum",
-          "rel": "invested_in",
-          "dst": "Vertical",
-          "evidence": "seed funding led by Founders Fund and Creandum"
-        },
-        {
-          "src": "Gigascale Capital",
-          "rel": "invested_in",
-          "dst": "Vertical",
-          "evidence": "with participation from Gigascale Capital"
-        },
-        {
-          "src": "Hedosophia",
-          "rel": "invested_in",
-          "dst": "Vertical",
-          "evidence": "with participation from ... Hedosophia"
-        }
-      ]
-    },
-    {
-      "company_name": "Edelbyte",
-      "core_product": "A big‑data analytics engine for AI agents that combines search, analytical queries, vector, graph and geospatial data to deliver answers in under 100 ms at petabyte scale.",
-      "tech_stack": [
-        "Azure Data Explorer",
-        "vector search",
-        "graph database",
-        "geospatial analytics",
-        "cloud"
-      ],
-      "likely_bottleneck": "Keeping sub‑100 ms query latency while scaling to hundreds of petabytes of heterogeneous data.",
-      "value_prop_pitch": "I can help you build a high‑performance front‑end with Next.js that caches query results and pre‑fetches data to keep latency under 100 ms. Coupled with a vector‑based semantic search layer, you’ll get instant, relevant answers even at petabyte scale.",
-      "is_relevant": true,
-      "funding_stage": "seed & Series A",
-      "funding_amount": "$70M",
-      "hq": "Israel",
-      "website": "https://edelbyte.io",
-      "source_url": "https://dailyaibrief.com/news/edelbyte-raises-70-million-ai-agent-analytics-F7AHc4dK",
-      "discovered_at": "2026-12-19T11:40:55+00:00",
-      "source": "web",
-      "score": 83,
-      "gaps": [
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://edelbyte.io",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/edelbyte-io",
-          "twitter": "https://x.com/edelbyte_io"
-        },
-        "contact_page": "https://edelbyte.io/contact",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://edelbyte.io/pricing"
-          }
-        ],
-        "pages_crawled": [
-          "https://edelbyte.io/",
-          "https://edelbyte.io/contact",
-          "https://edelbyte.io/about"
-        ],
-        "enriched_at": "2026-12-19T11:42:16+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://dailyaibrief.com/news/edelbyte-raises-70-million-ai-agent-analytics-F7AHc4dK",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-19T11:41:58+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Avner Aharoni",
-          "role": "Co-founder & CEO",
-          "org": "Edelbyte",
-          "evidence": "Co-founder & CEO",
-          "linkedin": "https://www.linkedin.com/in/avner-aharoni-b826065/",
+          "name": "Sten Tamkivi",
+          "role": "partner at Plural",
+          "org": "Plural",
+          "evidence": "Sten Tamkivi , partner at Plural, adds:",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": ""
         },
         {
-          "name": "Evgeney Ryzhyk",
-          "role": "Co-founder & CTO",
-          "org": "Edelbyte",
-          "evidence": "Co-founder & CTO",
-          "linkedin": "https://www.linkedin.com/in/evgeney-ryzhyk-2417a96/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Alexander Sloutsky",
-          "role": "Co-founder & VP Engineering",
-          "org": "Edelbyte",
-          "evidence": "Co-founder & VP Engineering",
-          "linkedin": "https://www.linkedin.com/in/sloutsky/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Yoni Leibowitz",
-          "role": "Co-founder & VP Platform Engineering",
-          "org": "Edelbyte",
-          "evidence": "Co-founder & VP Platform Engineering",
-          "linkedin": "https://www.linkedin.com/in/y0nil/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Sequoia Capital",
-          "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "led by Sequoia and Quiet Capital"
-        },
-        {
-          "src": "Quiet Capital",
-          "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "led by Sequoia and Quiet Capital"
-        },
-        {
-          "src": "Greenoaks",
-          "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "with Greenoaks and Swish Ventures"
-        },
-        {
-          "src": "Swish Ventures",
-          "rel": "invested_in",
-          "dst": "Edelbyte",
-          "evidence": "with Greenoaks and Swish Ventures"
-        },
-        {
-          "src": "Avner Aharoni",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "Co-founder & CEO"
-        },
-        {
-          "src": "Evgeney Ryzhyk",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "Co-founder & CTO"
-        },
-        {
-          "src": "Alexander Sloutsky",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "Co-founder & VP Engineering"
-        },
-        {
-          "src": "Yoni Leibowitz",
-          "rel": "founded",
-          "dst": "Edelbyte",
-          "evidence": "Co-founder & VP Platform Engineering"
-        }
-      ]
-    },
-    {
-      "company_name": "Pave Robotics",
-      "core_product": "Tracer 125 is an autonomous robot that detects and seals cracks in asphalt using a telescoping gantry, cameras and lidar.",
-      "tech_stack": [
-        "cameras",
-        "lidar",
-        "robotics",
-        "3D printing"
-      ],
-      "likely_bottleneck": "robust perception and navigation across diverse road conditions",
-      "value_prop_pitch": "I can build a Next.js dashboard that surfaces real‑time sensor data and alerts you when the perception pipeline drifts, letting you focus on hardware improvements. Coupled with a vector‑based semantic search over your road‑image database, you’ll instantly retrieve similar past fixes to fine‑tune sealing parameters.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://pave-robotics.com",
-      "source_url": "https://www.ycombinator.com/launches/aCD-pave-robotics-robots-that-fix-roads",
-      "discovered_at": "2026-12-19T11:40:55+00:00",
-      "source": "yc",
-      "score": 52,
-      "gaps": [
-        "location",
-        "funding amount",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://pave-robotics.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/pave-robotics"
-        },
-        "contact_page": "https://pave-robotics.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://pave-robotics.com/",
-          "https://pave-robotics.com/about",
-          "https://pave-robotics.com/contact",
-          "https://pave-robotics.com/team"
-        ],
-        "enriched_at": "2026-12-19T11:42:20+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/aCD-pave-robotics-robots-that-fix-roads",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-19T11:41:58+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Josh Kelly",
-          "role": "Founder",
-          "org": "Pave Robotics",
-          "evidence": "I’m stoked to announce our new product: Tracer 125.",
+          "name": "Eric Gundersen",
+          "role": "partner at Relentless",
+          "org": "Relentless",
+          "evidence": "Eric Gundersen , Relentless, said:",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -518,10 +133,546 @@
       ],
       "edges": [
         {
-          "src": "Josh Kelly",
+          "src": "Paul Veugen",
           "rel": "founded",
-          "dst": "Pave Robotics",
-          "evidence": "I’m stoked to announce our new product: Tracer 125."
+          "dst": "Desert Ant Labs",
+          "evidence": "Paul Veugen , co‑founder and CEO of Desert Ant Labs"
+        },
+        {
+          "src": "Laurier Rochon",
+          "rel": "founded",
+          "dst": "Desert Ant Labs",
+          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin"
+        },
+        {
+          "src": "Fredrik Wallin",
+          "rel": "founded",
+          "dst": "Desert Ant Labs",
+          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin"
+        },
+        {
+          "src": "Plural",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "The investment was co‑led by Plural and Relentless"
+        },
+        {
+          "src": "Relentless",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "The investment was co‑led by Plural and Relentless"
+        },
+        {
+          "src": "Speedinvest",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "Additional investors included Speedinvest"
+        },
+        {
+          "src": "NP-Hard Ventures",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "Additional investors included ... NP‑Hard Ventures"
+        },
+        {
+          "src": "TQ Ventures",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "Additional investors included ... TQ Ventures"
+        },
+        {
+          "src": "Point Nine",
+          "rel": "invested_in",
+          "dst": "Desert Ant Labs",
+          "evidence": "Additional investors included ... Point Nine"
+        }
+      ]
+    },
+    {
+      "company_name": "TekSiC",
+      "core_product": "Developer of silicon carbide crystal growth systems and semi‑insulating SiC wafers.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling high‑temperature crystal growth equipment manufacturing and ensuring reliability at volume.",
+      "value_prop_pitch": "You can accelerate your production scaling by building a unified dashboard with Next.js that lets engineers monitor equipment health in real time. Adding a vector‑based semantic search layer will let your team instantly retrieve past failure analyses and design docs, cutting troubleshooting time dramatically.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "€978.14k",
+      "hq": "Linköping, Sweden",
+      "website": "https://www.teksic.com",
+      "source_url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+      "discovered_at": "2026-12-21T14:35:21+00:00",
+      "source": "rss",
+      "score": 57,
+      "gaps": [
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors"
+      ],
+      "contact": {
+        "website": "https://www.teksic.com",
+        "emails": [
+          {
+            "value": "info@teksic.com",
+            "kind": "general",
+            "source_url": "https://www.teksic.com/"
+          },
+          {
+            "value": "joachim@teksic.se",
+            "kind": "person",
+            "source_url": "https://www.teksic.com/company/"
+          }
+        ],
+        "phones": [
+          {
+            "value": "+461350000",
+            "kind": "main",
+            "source_url": "https://www.teksic.com/"
+          },
+          {
+            "value": "+4655555555",
+            "kind": "main",
+            "source_url": "https://www.teksic.com/company/"
+          }
+        ],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/teksic"
+        },
+        "contact_page": "https://www.teksic.com/contact/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.teksic.com/",
+          "https://www.teksic.com/company/",
+          "https://www.teksic.com/company/",
+          "https://www.teksic.com/contact/"
+        ],
+        "enriched_at": "2026-12-21T14:36:28+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "WordPress",
+            "category": "cms"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Mon, 21 Dec 2026 07:30:57 +0000",
+          "seen_at": "2026-12-21T14:36:10+00:00"
+        }
+      ],
+      "people": [],
+      "edges": []
+    },
+    {
+      "company_name": "Discovery Loop",
+      "core_product": "AI agents that automate research cycles by proposing, running, and analyzing experiments in machine learning, science, and engineering.",
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Kubernetes",
+        "Git"
+      ],
+      "likely_bottleneck": "scaling distributed experiment execution and efficiently searching experiment metadata across thousands of loops",
+      "value_prop_pitch": "You can streamline your experiment metadata search by building a Next.js dashboard backed by a vector semantic search layer, letting researchers instantly find relevant runs across thousands of loops. This reduces the overhead of navigating your custom version‑control and scheduler, accelerating the feedback cycle.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$1.2B",
+      "hq": "",
+      "website": "https://www.discoveryloop.com",
+      "source_url": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+      "discovered_at": "2026-12-21T14:35:21+00:00",
+      "source": "web",
+      "score": 94,
+      "gaps": [
+        "location",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.discoveryloop.com",
+        "emails": [
+          {
+            "value": "info@discoveryloop.com",
+            "kind": "general",
+            "source_url": "https://www.discoveryloop.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/discoveryloop"
+        },
+        "contact_page": "https://www.discoveryloop.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.discoveryloop.com/",
+          "https://www.discoveryloop.com/about",
+          "https://www.discoveryloop.com/contact",
+          "https://www.discoveryloop.com/team"
+        ],
+        "enriched_at": "2026-12-21T14:36:30+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Ashby",
+            "category": "hiring"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-21T14:36:10+00:00"
+        },
+        {
+          "type": "hiring",
+          "source": "ashby",
+          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
+          "roles": [
+            "Member of Technical Staff"
+          ],
+          "role_kinds": [
+            "other"
+          ],
+          "posted_at": "2026-08-04T16:50:46.457+00:00",
+          "seen_at": "2026-12-21T14:36:57+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jeff Dean",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Discovery Loop, founded in August by former Google AI leaders including Jeff Dean",
+          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Sanjay Ghemawat",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Quoc Le",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Oriol Vinyals",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Jeff Dean",
+          "rel": "founded",
+          "dst": "Discovery Loop",
+          "evidence": "Discovery Loop, founded in August by former Google AI leaders including Jeff Dean"
+        },
+        {
+          "src": "Sanjay Ghemawat",
+          "rel": "cofounded",
+          "dst": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
+        },
+        {
+          "src": "Quoc Le",
+          "rel": "cofounded",
+          "dst": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
+        },
+        {
+          "src": "Oriol Vinyals",
+          "rel": "cofounded",
+          "dst": "Discovery Loop",
+          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
+        },
+        {
+          "src": "Radical Ventures",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Radical Ventures and Khosla Ventures led the round"
+        },
+        {
+          "src": "Khosla Ventures",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Radical Ventures and Khosla Ventures led the round"
+        },
+        {
+          "src": "Lightspeed",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
+        },
+        {
+          "src": "Kleiner Perkins",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
+        },
+        {
+          "src": "Doerr Capital",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
+        },
+        {
+          "src": "Alphabet",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
+        },
+        {
+          "src": "Jeff Dean",
+          "rel": "previously_at",
+          "dst": "Google",
+          "evidence": "former Google AI leaders including Jeff Dean"
+        }
+      ]
+    },
+    {
+      "company_name": "Discovery Loop",
+      "core_product": "AI agents that run experiments, study results, and decide what to try next, initially targeting machine learning research and later expanding to chip design, materials, and drug discovery.",
+      "tech_stack": [],
+      "likely_bottleneck": "building and scaling custom internal tools for orchestrating massive experiment pipelines across heterogeneous compute resources",
+      "value_prop_pitch": "You could replace a lot of that bespoke orchestration with a Next.js front‑end backed by a vector‑semantic search layer that lets researchers instantly retrieve relevant prior experiments and results. That would cut down on engineering overhead and let the team focus on the core AI agent logic instead of building internal search infrastructure.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$1.2B",
+      "hq": "",
+      "website": "https://www.discoveryloop.com",
+      "source_url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
+      "discovered_at": "2026-12-21T14:35:21+00:00",
+      "source": "web",
+      "score": 86,
+      "gaps": [
+        "location",
+        "tech stack",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.discoveryloop.com",
+        "emails": [
+          {
+            "value": "info@discoveryloop.com",
+            "kind": "general",
+            "source_url": "https://www.discoveryloop.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/discoveryloop"
+        },
+        "contact_page": "https://www.discoveryloop.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.discoveryloop.com/",
+          "https://www.discoveryloop.com/about",
+          "https://www.discoveryloop.com/team",
+          "https://www.discoveryloop.com/contact"
+        ],
+        "enriched_at": "2026-12-21T14:36:45+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Ashby",
+            "category": "hiring"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-21T14:36:10+00:00"
+        },
+        {
+          "type": "hiring",
+          "source": "ashby",
+          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
+          "roles": [
+            "Member of Technical Staff"
+          ],
+          "role_kinds": [
+            "other"
+          ],
+          "posted_at": "2026-08-04T16:50:46.457+00:00",
+          "seen_at": "2026-12-21T14:36:57+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jeff Dean",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Discovery Loop, the AI startup founded by former Google chief scientist Jeff Dean",
+          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Sanjay Ghemawat",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Quoc Le",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Oriol Vinyals",
+          "role": "Co‑founder",
+          "org": "Discovery Loop",
+          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "linkedin": "https://www.linkedin.com/in/oriol-vinyals-00b3366",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Jordan Jacobs",
+          "role": "Board member",
+          "org": "Discovery Loop",
+          "evidence": "Radical Ventures co‑founder Jordan Jacobs joined the board",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Kleiner Perkins",
+          "role": "Investor",
+          "org": "",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Jeff Dean",
+          "rel": "founded",
+          "dst": "Discovery Loop",
+          "evidence": "Discovery Loop, the AI startup founded by former Google chief scientist Jeff Dean"
+        },
+        {
+          "src": "Sanjay Ghemawat",
+          "rel": "cofounded",
+          "dst": "Discovery Loop",
+          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat"
+        },
+        {
+          "src": "Jordan Jacobs",
+          "rel": "works_at",
+          "dst": "Discovery Loop",
+          "evidence": "Radical Ventures co‑founder Jordan Jacobs joined the board"
+        },
+        {
+          "src": "Radical Ventures",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Radical Ventures and Khosla Ventures led the round"
+        },
+        {
+          "src": "Khosla Ventures",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Radical Ventures and Khosla Ventures led the round"
+        },
+        {
+          "src": "Lightspeed",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
+        },
+        {
+          "src": "Kleiner Perkins",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
+        },
+        {
+          "src": "Doerr Capital",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
+        },
+        {
+          "src": "Alphabet",
+          "rel": "invested_in",
+          "dst": "Discovery Loop",
+          "evidence": "Alphabet, Google's parent company, made a minority investment"
         }
       ]
     }
@@ -529,36 +680,30 @@
   "diff": {
     "added": [
       {
-        "company": "KIME",
-        "score": 66,
+        "company": "Desert Ant Labs",
+        "score": 92,
         "source": "rss"
       },
       {
-        "company": "Vertical",
-        "score": 73,
+        "company": "TekSiC",
+        "score": 57,
         "source": "rss"
-      },
-      {
-        "company": "Pave Robotics",
-        "score": 52,
-        "source": "yc"
       }
     ],
     "updated": [
       {
-        "company": "Edelbyte",
-        "score": 83,
-        "score_before": 85,
+        "company": "Discovery Loop",
+        "score": 94,
+        "score_before": 86,
+        "source": "web"
+      },
+      {
+        "company": "Discovery Loop",
+        "score": 86,
+        "score_before": 86,
         "source": "web"
       }
     ]
   },
-  "watchlist_hits": [
-    {
-      "company": "Edelbyte",
-      "why": [
-        "keyword: vector search"
-      ]
-    }
-  ]
+  "watchlist_hits": []
 }
