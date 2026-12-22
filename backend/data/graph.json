@@ -475,14 +475,6 @@
       "score": 92
     },
     {
-      "id": "vertical",
-      "label": "Vertical",
-      "type": "startup",
-      "degree": 7,
-      "website": "https://buildvertical.ai",
-      "score": 73
-    },
-    {
       "id": "halter",
       "label": "Halter",
       "type": "startup",
@@ -497,6 +489,14 @@
       "degree": 7,
       "website": "https://www.oasysnow.com",
       "score": 83
+    },
+    {
+      "id": "vertical",
+      "label": "Vertical",
+      "type": "startup",
+      "degree": 7,
+      "website": "https://buildvertical.ai",
+      "score": 73
     },
     {
       "id": "pedestal",
@@ -719,14 +719,6 @@
       "score": 46
     },
     {
-      "id": "kime",
-      "label": "KIME",
-      "type": "startup",
-      "degree": 6,
-      "website": "",
-      "score": 66
-    },
-    {
       "id": "earendil",
       "label": "Earendil",
       "type": "startup",
@@ -740,7 +732,15 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 72
+      "score": 87
+    },
+    {
+      "id": "kime",
+      "label": "KIME",
+      "type": "startup",
+      "degree": 6,
+      "website": "https://kime.ai",
+      "score": 80
     },
     {
       "id": "elman bio ltd",
@@ -3340,12 +3340,6 @@
       "degree": 2
     },
     {
-      "id": "radar",
-      "label": "Radar",
-      "type": "org",
-      "degree": 2
-    },
-    {
       "id": "tigergraph",
       "label": "TigerGraph",
       "type": "org",
@@ -3516,6 +3510,12 @@
     {
       "id": "founders fund",
       "label": "Founders Fund",
+      "type": "org",
+      "degree": 2
+    },
+    {
+      "id": "radar",
+      "label": "Radar",
       "type": "org",
       "degree": 2
     },
@@ -6251,22 +6251,6 @@
       "type": "person",
       "degree": 1,
       "role": "",
-      "links": {}
-    },
-    {
-      "id": "coby berman",
-      "label": "Coby Berman",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-Founder and Chief Business Development Officer",
-      "links": {}
-    },
-    {
-      "id": "nick patrick",
-      "label": "Nick Patrick",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-Founder and Chief Executive Officer",
       "links": {}
     },
     {
@@ -10126,64 +10110,6 @@
       "links": {}
     },
     {
-      "id": "peter dolan",
-      "label": "Peter Dolan",
-      "type": "person",
-      "degree": 1,
-      "role": "co‑founder and CEO",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/peter-dolan-vert/"
-      }
-    },
-    {
-      "id": "gaëtan didier",
-      "label": "Gaëtan Didier",
-      "type": "person",
-      "degree": 1,
-      "role": "co‑founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/ga%C3%A9tan-d-80815043/"
-      }
-    },
-    {
-      "id": "david khosid",
-      "label": "David Khosid",
-      "type": "person",
-      "degree": 1,
-      "role": "co‑founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/davidkhosid/"
-      }
-    },
-    {
-      "id": "vasilij brandt",
-      "label": "Vasilij Brandt",
-      "type": "person",
-      "degree": 1,
-      "role": "Co‑founder & CEO",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/vasilij-brandt"
-      }
-    },
-    {
-      "id": "nikolaj reissmann",
-      "label": "Nikolaj Reissmann",
-      "type": "person",
-      "degree": 1,
-      "role": "Co‑founder",
-      "links": {}
-    },
-    {
-      "id": "daniel stein",
-      "label": "Daniel Stein",
-      "type": "person",
-      "degree": 1,
-      "role": "Co‑founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/danielsteinotto"
-      }
-    },
-    {
       "id": "ajinkya nene",
       "label": "Ajinkya Nene",
       "type": "person",
@@ -10329,32 +10255,6 @@
       "type": "person",
       "degree": 1,
       "role": "Investor",
-      "links": {}
-    },
-    {
-      "id": "arvid lithander",
-      "label": "Arvid Lithander",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {}
-    },
-    {
-      "id": "bjorn bergstrom",
-      "label": "Bjorn Bergstrom",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/bergstrombjorn"
-      }
-    },
-    {
-      "id": "shannon cullum",
-      "label": "Shannon Cullum",
-      "type": "person",
-      "degree": 1,
-      "role": "Co-founder",
       "links": {}
     },
     {
@@ -10507,6 +10407,106 @@
       "type": "person",
       "degree": 1,
       "role": "Board member",
+      "links": {}
+    },
+    {
+      "id": "arvid lithander",
+      "label": "Arvid Lithander",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "bjorn bergstrom",
+      "label": "Bjorn Bergstrom",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "shannon cullum",
+      "label": "Shannon Cullum",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "peter dolan",
+      "label": "Peter Dolan",
+      "type": "person",
+      "degree": 1,
+      "role": "co‑founder and CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/peter-dolan-vert/"
+      }
+    },
+    {
+      "id": "gaëtan didier",
+      "label": "Gaëtan Didier",
+      "type": "person",
+      "degree": 1,
+      "role": "co‑founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/ga%C3%A9tan-d-80815043/"
+      }
+    },
+    {
+      "id": "david khosid",
+      "label": "David Khosid",
+      "type": "person",
+      "degree": 1,
+      "role": "co‑founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/davidkhosid/"
+      }
+    },
+    {
+      "id": "vasilij brandt",
+      "label": "Vasilij Brandt",
+      "type": "person",
+      "degree": 1,
+      "role": "Co‑founder & CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/vasilij-brandt"
+      }
+    },
+    {
+      "id": "nikolaj reissmann",
+      "label": "Nikolaj Reissmann",
+      "type": "person",
+      "degree": 1,
+      "role": "Co‑founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/nikolaj-lokdam-reissmann-54156aaa"
+      }
+    },
+    {
+      "id": "daniel stein",
+      "label": "Daniel Stein",
+      "type": "person",
+      "degree": 1,
+      "role": "Co‑founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/danielsteinotto"
+      }
+    },
+    {
+      "id": "coby berman",
+      "label": "Coby Berman",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-Founder and Chief Business Development Officer",
+      "links": {}
+    },
+    {
+      "id": "nick patrick",
+      "label": "Nick Patrick",
+      "type": "person",
+      "degree": 1,
+      "role": "Co-Founder and Chief Executive Officer",
       "links": {}
     },
     {
@@ -12718,24 +12718,6 @@
       "degree": 1
     },
     {
-      "id": "gigascale capital",
-      "label": "Gigascale Capital",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "hedosophia",
-      "label": "Hedosophia",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "seed capital",
-      "label": "Seed Capital",
-      "type": "org",
-      "degree": 1
-    },
-    {
       "id": "blackbird",
       "label": "Blackbird",
       "type": "org",
@@ -12804,18 +12786,6 @@
     {
       "id": "alphabet",
       "label": "Alphabet",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "beenext ventures",
-      "label": "Beenext Ventures",
-      "type": "org",
-      "degree": 1
-    },
-    {
-      "id": "lotus",
-      "label": "Lotus",
       "type": "org",
       "degree": 1
     },
@@ -12922,6 +12892,36 @@
       "degree": 1
     },
     {
+      "id": "beenext ventures",
+      "label": "Beenext Ventures",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "lotus",
+      "label": "Lotus",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "gigascale capital",
+      "label": "Gigascale Capital",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "hedosophia",
+      "label": "Hedosophia",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "seed capital",
+      "label": "Seed Capital",
+      "type": "org",
+      "degree": 1
+    },
+    {
       "id": "quantufai, inc",
       "label": "QuantufAi, Inc",
       "type": "startup",
@@ -13000,14 +13000,6 @@
       "degree": 0,
       "website": "https://opsfleet.site",
       "score": 21
-    },
-    {
-      "id": "radar labs",
-      "label": "Radar Labs",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://radar.com",
-      "score": 42
     },
     {
       "id": "sunsave",
@@ -14146,22 +14138,6 @@
       "score": 62
     },
     {
-      "id": "aspire fiber",
-      "label": "Aspire Fiber",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://www.aspirefiber.com",
-      "score": 41
-    },
-    {
-      "id": "bitonic",
-      "label": "Bitonic",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://bitonic.nl",
-      "score": 41
-    },
-    {
       "id": "linkit",
       "label": "LINKIT",
       "type": "startup",
@@ -14282,14 +14258,6 @@
       "score": 33
     },
     {
-      "id": "transcore",
-      "label": "TransCore",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://transcore.com",
-      "score": 41
-    },
-    {
       "id": "machina",
       "label": "Machina",
       "type": "startup",
@@ -14392,14 +14360,6 @@
       "degree": 0,
       "website": "https://synder.com",
       "score": 60
-    },
-    {
-      "id": "trivium china",
-      "label": "Trivium China",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://triviumchina.com",
-      "score": 41
     },
     {
       "id": "perry street software",
@@ -14576,14 +14536,6 @@
       "degree": 0,
       "website": "https://hire.thesmythgroup.com",
       "score": 21
-    },
-    {
-      "id": "saf group",
-      "label": "SAF Group",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://safgroup.ca",
-      "score": 41
     },
     {
       "id": "agentjam",
@@ -14786,14 +14738,6 @@
       "score": 45
     },
     {
-      "id": "elman",
-      "label": "Elman",
-      "type": "startup",
-      "degree": 0,
-      "website": "https://elman.ai",
-      "score": 51
-    },
-    {
       "id": "new lantern",
       "label": "New Lantern",
       "type": "startup",
@@ -14896,6 +14840,62 @@
       "degree": 0,
       "website": "https://amododesign.com",
       "score": 43
+    },
+    {
+      "id": "elman",
+      "label": "Elman",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://elman.ai",
+      "score": 51
+    },
+    {
+      "id": "radar labs",
+      "label": "Radar Labs",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://radar.com",
+      "score": 42
+    },
+    {
+      "id": "saf group",
+      "label": "SAF Group",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://safgroup.ca",
+      "score": 33
+    },
+    {
+      "id": "trivium china",
+      "label": "Trivium China",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://triviumchina.com",
+      "score": 41
+    },
+    {
+      "id": "transcore",
+      "label": "TransCore",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://transcore.com",
+      "score": 41
+    },
+    {
+      "id": "aspire fiber",
+      "label": "Aspire Fiber",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://www.aspirefiber.com",
+      "score": 41
+    },
+    {
+      "id": "bitonic",
+      "label": "Bitonic",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://bitonic.nl",
+      "score": 41
     },
     {
       "id": "kevin hartz",
@@ -17328,22 +17328,6 @@
       "links": {}
     },
     {
-      "id": "moustafa khedr",
-      "label": "Moustafa Khedr",
-      "type": "person",
-      "degree": 0,
-      "role": "",
-      "links": {}
-    },
-    {
-      "id": "francesco moramarco",
-      "label": "Francesco Moramarco",
-      "type": "person",
-      "degree": 0,
-      "role": "",
-      "links": {}
-    },
-    {
       "id": "craig bonnoit",
       "label": "Craig Bonnoit",
       "type": "person",
@@ -18315,6 +18299,22 @@
     {
       "id": "melissa welburn",
       "label": "Melissa Welburn",
+      "type": "person",
+      "degree": 0,
+      "role": "",
+      "links": {}
+    },
+    {
+      "id": "moustafa khedr",
+      "label": "Moustafa Khedr",
+      "type": "person",
+      "degree": 0,
+      "role": "",
+      "links": {}
+    },
+    {
+      "id": "francesco moramarco",
+      "label": "Francesco Moramarco",
       "type": "person",
       "degree": 0,
       "role": "",
@@ -24502,34 +24502,6 @@
           "run_id": "20261110T143246Z",
           "first_seen": "2026-11-10T14:35:37+00:00",
           "last_seen": "2026-11-10T14:35:37+00:00"
-        }
-      ]
-    },
-    {
-      "source": "nick patrick",
-      "target": "radar",
-      "rel": "founded",
-      "evidence": "Nick Patrick\nCo-Founder and Chief Executive Officer",
-      "sources": [
-        {
-          "source_url": "https://radar.com",
-          "run_id": "backfill-2026-11-10",
-          "first_seen": "2026-11-10T16:21:03+00:00",
-          "last_seen": "2026-11-10T16:21:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "coby berman",
-      "target": "radar",
-      "rel": "founded",
-      "evidence": "Coby Berman\nCo-Founder and Chief Business Development Officer",
-      "sources": [
-        {
-          "source_url": "https://radar.com",
-          "run_id": "backfill-2026-11-10",
-          "first_seen": "2026-11-10T16:21:03+00:00",
-          "last_seen": "2026-11-10T16:21:03+00:00"
         }
       ]
     },
@@ -37668,216 +37640,6 @@
       ]
     },
     {
-      "source": "peter dolan",
-      "target": "vertical",
-      "rel": "founded",
-      "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "gaëtan didier",
-      "target": "vertical",
-      "rel": "cofounded",
-      "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "david khosid",
-      "target": "vertical",
-      "rel": "cofounded",
-      "evidence": "Khosid is a former Google DeepMind researcher",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "founders fund",
-      "target": "vertical",
-      "rel": "invested_in",
-      "evidence": "seed funding led by Founders Fund and Creandum",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "creandum",
-      "target": "vertical",
-      "rel": "invested_in",
-      "evidence": "seed funding led by Founders Fund and Creandum",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "gigascale capital",
-      "target": "vertical",
-      "rel": "invested_in",
-      "evidence": "with participation from Gigascale Capital",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "hedosophia",
-      "target": "vertical",
-      "rel": "invested_in",
-      "evidence": "with participation from ... Hedosophia",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T11:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "source": "vasilij brandt",
-      "target": "kime",
-      "rel": "founded",
-      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "nikolaj reissmann",
-      "target": "kime",
-      "rel": "cofounded",
-      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "daniel stein",
-      "target": "kime",
-      "rel": "cofounded",
-      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "seed capital",
-      "target": "kime",
-      "rel": "invested_in",
-      "evidence": "led by Seed Capital",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "psv tech",
-      "target": "kime",
-      "rel": "invested_in",
-      "evidence": "participation from existing investors PSV Tech",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "riccardo zacconi",
-      "target": "kime",
-      "rel": "invested_in",
-      "evidence": "angel investors that include Riccardo Zacconi, founder of King",
-      "sources": [
-        {
-          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-12-19T11:42:23+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "dr. moustafa khedr",
-      "target": "elman bio ltd",
-      "rel": "founded",
-      "evidence": "Co-founder · biology + architecture",
-      "sources": [
-        {
-          "source_url": "https://elman.ai/preprint",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-11-10T16:21:03+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
-      "source": "dr. francesco moramarco",
-      "target": "elman bio ltd",
-      "rel": "founded",
-      "evidence": "Co-founder · AI / engineering + architecture",
-      "sources": [
-        {
-          "source_url": "https://elman.ai/preprint",
-          "run_id": "backfill-2026-12-19",
-          "first_seen": "2026-11-10T16:21:03+00:00",
-          "last_seen": "2026-12-19T13:59:36+00:00"
-        }
-      ]
-    },
-    {
       "source": "blackbird",
       "target": "halter",
       "rel": "invested_in",
@@ -38588,132 +38350,6 @@
       ]
     },
     {
-      "source": "beenext ventures",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "lotus",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "stefan lindeberg",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "alex bouaziz",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "thomas ekman",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "hedda båverud olsson",
-      "target": "miracly.ai",
-      "rel": "invested_in",
-      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "arvid lithander",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Arvid Lithander\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "bjorn bergstrom",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Bjorn Bergstrom\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
-      "source": "shannon cullum",
-      "target": "miracly",
-      "rel": "founded",
-      "evidence": "Shannon Cullum\nCo-founder",
-      "sources": [
-        {
-          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "run_id": "backfill-2026-12-21",
-          "first_seen": "2026-10-24T01:57:30+00:00",
-          "last_seen": "2026-12-21T17:47:03+00:00"
-        }
-      ]
-    },
-    {
       "source": "leen meyer",
       "target": "policybook",
       "rel": "founded",
@@ -39284,6 +38920,370 @@
           "run_id": "backfill-2026-12-22",
           "first_seen": "2026-12-22T13:43:36+00:00",
           "last_seen": "2026-12-22T13:43:36+00:00"
+        }
+      ]
+    },
+    {
+      "source": "beenext ventures",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lotus",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stefan lindeberg",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alex bouaziz",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thomas ekman",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hedda båverud olsson",
+      "target": "miracly.ai",
+      "rel": "invested_in",
+      "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arvid lithander",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Arvid Lithander\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bjorn bergstrom",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Bjorn Bergstrom\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shannon cullum",
+      "target": "miracly",
+      "rel": "founded",
+      "evidence": "Shannon Cullum\nCo-founder",
+      "sources": [
+        {
+          "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-10-24T01:57:30+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "peter dolan",
+      "target": "vertical",
+      "rel": "founded",
+      "evidence": "Peter Dolan, a Cambridge‑trained physicist who spent six years investing in deeptech at Hedosophia, alongside Gaëtan Didier and David Khosid",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gaëtan didier",
+      "target": "vertical",
+      "rel": "cofounded",
+      "evidence": "Didier previously served as head of computational fluid dynamics at Aston Martin F1",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "david khosid",
+      "target": "vertical",
+      "rel": "cofounded",
+      "evidence": "Khosid is a former Google DeepMind researcher",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "founders fund",
+      "target": "vertical",
+      "rel": "invested_in",
+      "evidence": "seed funding led by Founders Fund and Creandum",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "creandum",
+      "target": "vertical",
+      "rel": "invested_in",
+      "evidence": "seed funding led by Founders Fund and Creandum",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gigascale capital",
+      "target": "vertical",
+      "rel": "invested_in",
+      "evidence": "with participation from Gigascale Capital",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hedosophia",
+      "target": "vertical",
+      "rel": "invested_in",
+      "evidence": "with participation from ... Hedosophia",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vasilij brandt",
+      "target": "kime",
+      "rel": "founded",
+      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nikolaj reissmann",
+      "target": "kime",
+      "rel": "cofounded",
+      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "daniel stein",
+      "target": "kime",
+      "rel": "cofounded",
+      "evidence": "founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "seed capital",
+      "target": "kime",
+      "rel": "invested_in",
+      "evidence": "led by Seed Capital",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "psv tech",
+      "target": "kime",
+      "rel": "invested_in",
+      "evidence": "participation from existing investors PSV Tech",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "riccardo zacconi",
+      "target": "kime",
+      "rel": "invested_in",
+      "evidence": "angel investors that include Riccardo Zacconi, founder of King",
+      "sources": [
+        {
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-12-19T11:42:23+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dr. moustafa khedr",
+      "target": "elman bio ltd",
+      "rel": "founded",
+      "evidence": "Co-founder · biology + architecture",
+      "sources": [
+        {
+          "source_url": "https://elman.ai/preprint",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-11-10T16:21:03+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dr. francesco moramarco",
+      "target": "elman bio ltd",
+      "rel": "founded",
+      "evidence": "Co-founder · AI / engineering + architecture",
+      "sources": [
+        {
+          "source_url": "https://elman.ai/preprint",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-11-10T16:21:03+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nick patrick",
+      "target": "radar",
+      "rel": "founded",
+      "evidence": "Nick Patrick\nCo-Founder and Chief Executive Officer",
+      "sources": [
+        {
+          "source_url": "https://radar.com",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-11-10T16:21:03+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coby berman",
+      "target": "radar",
+      "rel": "founded",
+      "evidence": "Coby Berman\nCo-Founder and Chief Business Development Officer",
+      "sources": [
+        {
+          "source_url": "https://radar.com",
+          "run_id": "backfill-2026-12-22",
+          "first_seen": "2026-11-10T16:21:03+00:00",
+          "last_seen": "2026-12-22T15:44:27+00:00"
         }
       ]
     }
