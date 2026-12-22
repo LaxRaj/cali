@@ -1,0 +1,443 @@
+{
+  "run_id": "20261222T134141Z",
+  "started_at": "2026-12-22T13:41:41+00:00",
+  "duration_s": 129.8,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 212,
+    "selected": 7,
+    "crawled": 6,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4
+  },
+  "tokens": 18575,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "hiring": 120,
+    "rss": 31,
+    "hn": 31,
+    "edgar": 0,
+    "web": 18
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "pre-seed startup launches AI-powered semantic search platform funding round July 2026",
+      "Series A round for developer tooling startup building vector search API next.js integration",
+      "seed funding announced for retrieval-augmented generation web app startup founded by ex\u2011Google engineer",
+      "early-stage company raises capital for data\u2011heavy knowledge base SaaS using vector embeddings",
+      "founder interview with startup offering RAG search for low\u2011code platforms series A July 2026"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG tooling",
+      "vector database",
+      "developer search API",
+      "next.js integration"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 33,
+        "accepted": 29,
+        "score_sum": 2156,
+        "yield": 0.879,
+        "avg_score": 74.3
+      },
+      "edgar": {
+        "crawled": 27,
+        "accepted": 3,
+        "score_sum": 215,
+        "yield": 0.111,
+        "avg_score": 71.7
+      },
+      "yc": {
+        "crawled": 14,
+        "accepted": 14,
+        "score_sum": 862,
+        "yield": 1.0,
+        "avg_score": 61.6
+      },
+      "web": {
+        "crawled": 17,
+        "accepted": 15,
+        "score_sum": 1084,
+        "yield": 0.882,
+        "avg_score": 72.3
+      },
+      "hiring": {
+        "crawled": 60,
+        "accepted": 59,
+        "score_sum": 1839,
+        "yield": 0.983,
+        "avg_score": 31.2
+      },
+      "hn": {
+        "crawled": 3,
+        "accepted": 2,
+        "score_sum": 60,
+        "yield": 0.667,
+        "avg_score": 30.0
+      },
+      "launch_hn": {
+        "crawled": 1,
+        "accepted": 1,
+        "score_sum": 38,
+        "yield": 1.0,
+        "avg_score": 38.0
+      }
+    },
+    "caps": {
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 3,
+      "web": 3,
+      "yc": 3
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 61,
+    "fallbacks": 0,
+    "avg_latency_ms": 81.1,
+    "jev_input_tokens": 29056,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-22T13:41:41+00:00",
+      "offset_s": 0.0,
+      "duration_s": 17.3,
+      "status": "ok",
+      "counts": {
+        "candidates": 212,
+        "src_hn": 30,
+        "src_launch_hn": 1,
+        "src_rss": 31,
+        "src_yc": 12,
+        "src_web": 18,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-22T13:41:59+00:00",
+      "offset_s": 17.3,
+      "duration_s": 4.53,
+      "status": "ok",
+      "counts": {
+        "in": 212,
+        "selected": 7,
+        "hiring_lane": 0,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 3, 'web': 3, 'yc': 3}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-22T13:42:03+00:00",
+      "offset_s": 21.83,
+      "duration_s": 6.69,
+      "status": "ok",
+      "counts": {
+        "requested": 7,
+        "crawled": 6
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-22T13:42:10+00:00",
+      "offset_s": 28.51,
+      "duration_s": 54.21,
+      "status": "ok",
+      "counts": {
+        "extracted": 5,
+        "relevant": 4,
+        "valid": 4
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-22T13:43:04+00:00",
+      "offset_s": 82.72,
+      "duration_s": 29.9,
+      "status": "ok",
+      "counts": {
+        "startups": 4,
+        "websites": 3,
+        "emails": 0,
+        "phones": 0
+      },
+      "notes": [
+        "no website found",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges",
+        "structured data: 2 people"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-22T13:43:34+00:00",
+      "offset_s": 112.62,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 61
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-22T13:43:34+00:00",
+      "offset_s": 112.62,
+      "duration_s": 1.64,
+      "status": "ok",
+      "counts": {
+        "startups": 4,
+        "people": 7,
+        "edges": 15
+      },
+      "notes": []
+    },
+    {
+      "name": "backfill",
+      "started_at": "2026-12-22T13:43:36+00:00",
+      "offset_s": 114.27,
+      "duration_s": 11.06,
+      "status": "ok",
+      "counts": {
+        "startups": 1,
+        "emails": 1
+      },
+      "notes": [
+        "CytaCoat: ok, score 60"
+      ]
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.4,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 0.89,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 31,
+      "seconds": 1.38,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 31,
+      "seconds": 1.71,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 0,
+      "seconds": 9.39,
+      "error": ""
+    },
+    "web": {
+      "candidates": 18,
+      "seconds": 17.29,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 14388,
+    "completion_tokens": 4187,
+    "total_tokens": 18575,
+    "calls": 7,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 11804,
+        "completion_tokens": 3519,
+        "total_tokens": 15323,
+        "calls": 5
+      },
+      "team": {
+        "prompt_tokens": 2584,
+        "completion_tokens": 668,
+        "total_tokens": 3252,
+        "calls": 2
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 14388,
+        "completion_tokens": 4187,
+        "total_tokens": 18575,
+        "calls": 7
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 14388,
+        "completion_tokens": 4187,
+        "total_tokens": 18575,
+        "calls": 7
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 212,
+    "crawled": 6,
+    "extracted": 5,
+    "relevant": 4,
+    "valid": 4,
+    "sources": {
+      "rss": 3,
+      "yc": 1
+    },
+    "people": 7,
+    "edges": 15,
+    "dropped_ungrounded": 15,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 3,
+    "with_website": 3,
+    "with_email": 0,
+    "with_phone": 0,
+    "people_linked": 2,
+    "avg_score": 61.5,
+    "qualified": 3,
+    "avg_qualified_score": 71.7,
+    "issues": {
+      "warn: empty tech_stack": 3,
+      "not a relevant startup page": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [
+      "ycombinator.com/companies/captain"
+    ],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "CytaCoat",
+      "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+      "source": "rss",
+      "people": 0,
+      "edges": 0,
+      "score": 31,
+      "gaps": [
+        "website",
+        "tech stack",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "OASYS NOW",
+      "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+      "source": "rss",
+      "people": 3,
+      "edges": 7,
+      "score": 83,
+      "gaps": [
+        "email",
+        "phone"
+      ],
+      "website": "https://www.oasysnow.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Earendil",
+      "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "source": "rss",
+      "people": 2,
+      "edges": 6,
+      "score": 75,
+      "gaps": [
+        "tech stack",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "website": "https://earendil.com",
+      "emails": 0,
+      "phones": 0
+    },
+    {
+      "company": "Kilvin",
+      "url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together",
+      "source": "yc",
+      "people": 2,
+      "edges": 2,
+      "score": 57,
+      "gaps": [
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://www.kilvin.ai",
+      "emails": 0,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://vespin.dev/",
+      "source": "hn",
+      "reasons": [
+        "not a relevant startup page"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "CytaCoat",
+        "score": 31,
+        "source": "rss"
+      },
+      {
+        "company": "OASYS NOW",
+        "score": 83,
+        "source": "rss"
+      },
+      {
+        "company": "Earendil",
+        "score": 75,
+        "source": "rss"
+      },
+      {
+        "company": "Kilvin",
+        "score": 57,
+        "source": "yc"
+      }
+    ],
+    "updated": []
+  }
+}

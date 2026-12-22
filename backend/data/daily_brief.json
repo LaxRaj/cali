@@ -1,400 +1,160 @@
 {
-  "generated_at": "2026-12-21T14:36:57+00:00",
+  "generated_at": "2026-12-22T13:43:34+00:00",
   "findings": [
     {
-      "company_name": "Desert Ant Labs",
-      "core_product": "An intelligence layer SDK and engine (Ant Kernels) that runs task‑specific AI models on‑device across phones, browsers, desktops and edge boards.",
-      "tech_stack": [
-        "iOS Neural Engine",
-        "Metal",
-        "CUDA",
-        "Vulkan",
-        "WebAssembly",
-        "native CPU instructions"
-      ],
-      "likely_bottleneck": "Achieving optimal cross‑platform performance and memory efficiency for diverse on‑device hardware while keeping the SDK easy to integrate.",
-      "value_prop_pitch": "You could replace the custom hardware routing layer with a Next.js front‑end that leverages vector semantic search to pre‑select the optimal model variant for each device, dramatically simplifying integration. This would let you focus on model innovation while we handle the scaling and discovery layer with zero latency overhead.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€21 million",
-      "hq": "Netherlands",
-      "website": "https://desertant.com",
-      "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
-      "discovered_at": "2026-12-21T14:35:21+00:00",
-      "source": "rss",
-      "score": 92,
-      "gaps": [
-        "phone"
-      ],
-      "contact": {
-        "website": "https://desertant.com",
-        "emails": [
-          {
-            "value": "contact@desertant.com",
-            "kind": "general",
-            "source_url": "https://desertant.com/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/Desert-Ant-Labs",
-          "linkedin": "https://www.linkedin.com/company/desert-ant-labs"
-        },
-        "contact_page": "https://desertant.com/contact/",
-        "product_access": [
-          {
-            "label": "Docs",
-            "url": "https://desertant.com/docs/"
-          }
-        ],
-        "pages_crawled": [
-          "https://desertant.com/",
-          "https://desertant.com/about/",
-          "https://desertant.com/contact/"
-        ],
-        "enriched_at": "2026-12-21T14:36:13+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Cloudflare",
-            "category": "hosting"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Mon, 21 Dec 2026 10:27:15 +0000",
-          "seen_at": "2026-12-21T14:36:10+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Paul Veugen",
-          "role": "co‑founder and CEO",
-          "org": "Desert Ant Labs",
-          "evidence": "Paul Veugen , co‑founder and CEO of Desert Ant Labs, says:",
-          "linkedin": "https://www.linkedin.com/in/pveugen",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Laurier Rochon",
-          "role": "co‑founder",
-          "org": "Desert Ant Labs",
-          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Fredrik Wallin",
-          "role": "co‑founder",
-          "org": "Desert Ant Labs",
-          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin",
-          "linkedin": "https://www.linkedin.com/in/fredrikk",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Sten Tamkivi",
-          "role": "partner at Plural",
-          "org": "Plural",
-          "evidence": "Sten Tamkivi , partner at Plural, adds:",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Eric Gundersen",
-          "role": "partner at Relentless",
-          "org": "Relentless",
-          "evidence": "Eric Gundersen , Relentless, said:",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Paul Veugen",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Paul Veugen , co‑founder and CEO of Desert Ant Labs"
-        },
-        {
-          "src": "Laurier Rochon",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin"
-        },
-        {
-          "src": "Fredrik Wallin",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Founded in 2026 by Paul Veugen, Laurier Rochon and Fredrik Wallin"
-        },
-        {
-          "src": "Plural",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "The investment was co‑led by Plural and Relentless"
-        },
-        {
-          "src": "Relentless",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "The investment was co‑led by Plural and Relentless"
-        },
-        {
-          "src": "Speedinvest",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "Additional investors included Speedinvest"
-        },
-        {
-          "src": "NP-Hard Ventures",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "Additional investors included ... NP‑Hard Ventures"
-        },
-        {
-          "src": "TQ Ventures",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "Additional investors included ... TQ Ventures"
-        },
-        {
-          "src": "Point Nine",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "Additional investors included ... Point Nine"
-        }
-      ]
-    },
-    {
-      "company_name": "TekSiC",
-      "core_product": "Developer of silicon carbide crystal growth systems and semi‑insulating SiC wafers.",
+      "company_name": "CytaCoat",
+      "core_product": "LubriShield® is a hydrophilic, non‑biocidal coating that covalently bonds to medical device surfaces to prevent biofilm formation.",
       "tech_stack": [],
-      "likely_bottleneck": "Scaling high‑temperature crystal growth equipment manufacturing and ensuring reliability at volume.",
-      "value_prop_pitch": "You can accelerate your production scaling by building a unified dashboard with Next.js that lets engineers monitor equipment health in real time. Adding a vector‑based semantic search layer will let your team instantly retrieve past failure analyses and design docs, cutting troubleshooting time dramatically.",
+      "likely_bottleneck": "scaling industrial‑scale manufacturing while meeting stringent regulatory requirements",
+      "value_prop_pitch": "I can help you build a Next.js dashboard that visualizes production metrics in real time, letting you spot capacity constraints before they become bottlenecks. Coupled with a vector‑based semantic search over your process documentation, your engineers will instantly find the SOPs they need to accelerate scale‑up.",
       "is_relevant": true,
       "funding_stage": "Series A",
-      "funding_amount": "€978.14k",
-      "hq": "Linköping, Sweden",
-      "website": "https://www.teksic.com",
-      "source_url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
-      "discovered_at": "2026-12-21T14:35:21+00:00",
+      "funding_amount": "€6.23 million",
+      "hq": "Solna, Stockholm",
+      "website": "",
+      "source_url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+      "discovered_at": "2026-12-22T13:42:10+00:00",
       "source": "rss",
-      "score": 57,
+      "score": 31,
       "gaps": [
+        "website",
         "tech stack",
         "founder",
         "people profiles",
-        "investors"
+        "investors",
+        "email",
+        "phone"
       ],
       "contact": {
-        "website": "https://www.teksic.com",
-        "emails": [
-          {
-            "value": "info@teksic.com",
-            "kind": "general",
-            "source_url": "https://www.teksic.com/"
-          },
-          {
-            "value": "joachim@teksic.se",
-            "kind": "person",
-            "source_url": "https://www.teksic.com/company/"
-          }
-        ],
-        "phones": [
-          {
-            "value": "+461350000",
-            "kind": "main",
-            "source_url": "https://www.teksic.com/"
-          },
-          {
-            "value": "+4655555555",
-            "kind": "main",
-            "source_url": "https://www.teksic.com/company/"
-          }
-        ],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/teksic"
-        },
-        "contact_page": "https://www.teksic.com/contact/",
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
         "product_access": [],
-        "pages_crawled": [
-          "https://www.teksic.com/",
-          "https://www.teksic.com/company/",
-          "https://www.teksic.com/company/",
-          "https://www.teksic.com/contact/"
-        ],
-        "enriched_at": "2026-12-21T14:36:28+00:00",
-        "status": "ok",
+        "pages_crawled": [],
+        "enriched_at": "2026-12-22T13:43:08+00:00",
+        "status": "no_website",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "WordPress",
-            "category": "cms"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+          "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Mon, 21 Dec 2026 07:30:57 +0000",
-          "seen_at": "2026-12-21T14:36:10+00:00"
+          "posted_at": "Tue, 22 Dec 2026 06:00:22 +0000",
+          "seen_at": "2026-12-22T13:43:04+00:00"
         }
       ],
       "people": [],
       "edges": []
     },
     {
-      "company_name": "Discovery Loop",
-      "core_product": "AI agents that automate research cycles by proposing, running, and analyzing experiments in machine learning, science, and engineering.",
+      "company_name": "OASYS NOW",
+      "core_product": "A health data intelligence platform that lets hospitals draw insights from patient records without moving identifiable data, using an on‑premise Privacy Mirror and AI tools for trial pre‑screening and cohort search.",
       "tech_stack": [
         "Python",
         "TensorFlow",
-        "PyTorch",
         "Kubernetes",
-        "Git"
+        "Docker"
       ],
-      "likely_bottleneck": "scaling distributed experiment execution and efficiently searching experiment metadata across thousands of loops",
-      "value_prop_pitch": "You can streamline your experiment metadata search by building a Next.js dashboard backed by a vector semantic search layer, letting researchers instantly find relevant runs across thousands of loops. This reduces the overhead of navigating your custom version‑control and scheduler, accelerating the feedback cycle.",
+      "likely_bottleneck": "Scaling secure, on‑premise data processing pipelines while maintaining strict privacy guarantees",
+      "value_prop_pitch": "You could offload the heavy lifting of secure data indexing to a Next.js front‑end that talks to a vector‑semantic search layer, letting clinicians query pseudonymised records instantly. This removes the scaling bottleneck by caching embeddings and serving low‑latency results without exposing raw data.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$1.2B",
-      "hq": "",
-      "website": "https://www.discoveryloop.com",
-      "source_url": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
-      "discovered_at": "2026-12-21T14:35:21+00:00",
-      "source": "web",
-      "score": 94,
+      "funding_amount": "€3 million",
+      "hq": "Delft, Netherlands",
+      "website": "https://www.oasysnow.com",
+      "source_url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "source": "rss",
+      "score": 83,
       "gaps": [
-        "location",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.discoveryloop.com",
-        "emails": [
-          {
-            "value": "info@discoveryloop.com",
-            "kind": "general",
-            "source_url": "https://www.discoveryloop.com/"
-          }
-        ],
+        "website": "https://www.oasysnow.com",
+        "emails": [],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/discoveryloop"
+          "linkedin": "https://www.linkedin.com/company/oasysnow",
+          "twitter": "https://x.com/oasysnow"
         },
-        "contact_page": "https://www.discoveryloop.com/contact",
+        "contact_page": "https://www.oasysnow.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://www.discoveryloop.com/",
-          "https://www.discoveryloop.com/about",
-          "https://www.discoveryloop.com/contact",
-          "https://www.discoveryloop.com/team"
+          "https://www.oasysnow.com/",
+          "https://www.oasysnow.com/about",
+          "https://www.oasysnow.com/team",
+          "https://www.oasysnow.com/contact"
         ],
-        "enriched_at": "2026-12-21T14:36:30+00:00",
+        "enriched_at": "2026-12-22T13:43:11+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Google Analytics",
+            "name": "Framer",
+            "category": "cms"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "PostHog",
             "category": "analytics"
           },
           {
-            "name": "Ashby",
-            "category": "hiring"
+            "name": "Google Analytics",
+            "category": "analytics"
           }
         ]
       },
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-21T14:36:10+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
-          "roles": [
-            "Member of Technical Staff"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-08-04T16:50:46.457+00:00",
-          "seen_at": "2026-12-21T14:36:57+00:00"
+          "posted_at": "Tue, 22 Dec 2026 07:00:43 +0000",
+          "seen_at": "2026-12-22T13:43:04+00:00"
         }
       ],
       "people": [
         {
-          "name": "Jeff Dean",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Discovery Loop, founded in August by former Google AI leaders including Jeff Dean",
-          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555",
+          "name": "Nima Salami",
+          "role": "Co‑founder & CEO",
+          "org": "OASYS NOW",
+          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen",
+          "linkedin": "https://www.linkedin.com/in/nima-salami",
           "twitter": "",
           "github": "",
           "homepage": "",
           "link_source": "search"
         },
         {
-          "name": "Sanjay Ghemawat",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
-          "linkedin": "",
+          "name": "Sara Okhuijsen",
+          "role": "Co‑founder & CTO",
+          "org": "OASYS NOW",
+          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen",
+          "linkedin": "https://www.linkedin.com/in/sara-okhuijsen",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "search"
         },
         {
-          "name": "Quoc Le",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Oriol Vinyals",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "name": "Ludo Baauw",
+          "role": "Founder",
+          "org": "Intermax Group",
+          "evidence": "Intermax Group founder Ludo Baauw also joined the round",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -404,170 +164,108 @@
       ],
       "edges": [
         {
-          "src": "Jeff Dean",
+          "src": "Royalis Investments",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "The round was led by Royalis Investments and InnovationQuarter Capital"
+        },
+        {
+          "src": "InnovationQuarter Capital",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "The round was led by Royalis Investments and InnovationQuarter Capital"
+        },
+        {
+          "src": "General Catalyst",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "with participation from General Catalyst"
+        },
+        {
+          "src": "TenNine VC",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "with participation from ... TenNine VC"
+        },
+        {
+          "src": "Ludo Baauw",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "Intermax Group founder Ludo Baauw also joined the round"
+        },
+        {
+          "src": "Nima Salami",
           "rel": "founded",
-          "dst": "Discovery Loop",
-          "evidence": "Discovery Loop, founded in August by former Google AI leaders including Jeff Dean"
+          "dst": "OASYS NOW",
+          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen"
         },
         {
-          "src": "Sanjay Ghemawat",
+          "src": "Sara Okhuijsen",
           "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
-        },
-        {
-          "src": "Quoc Le",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
-        },
-        {
-          "src": "Oriol Vinyals",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Dean left Google with three fellow veterans: Sanjay Ghemawat, Quoc Le and Oriol Vinyals"
-        },
-        {
-          "src": "Radical Ventures",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Radical Ventures and Khosla Ventures led the round"
-        },
-        {
-          "src": "Khosla Ventures",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Radical Ventures and Khosla Ventures led the round"
-        },
-        {
-          "src": "Lightspeed",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
-        },
-        {
-          "src": "Kleiner Perkins",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
-        },
-        {
-          "src": "Doerr Capital",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
-        },
-        {
-          "src": "Alphabet",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "joined by Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet"
-        },
-        {
-          "src": "Jeff Dean",
-          "rel": "previously_at",
-          "dst": "Google",
-          "evidence": "former Google AI leaders including Jeff Dean"
+          "dst": "OASYS NOW",
+          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen"
         }
       ]
     },
     {
-      "company_name": "Discovery Loop",
-      "core_product": "AI agents that run experiments, study results, and decide what to try next, initially targeting machine learning research and later expanding to chip design, materials, and drug discovery.",
+      "company_name": "Earendil",
+      "core_product": "Pi open-source software that enables AI agents to carry out complex tasks, including the Pi Roam operating system for building, running and sharing agentic applications.",
       "tech_stack": [],
-      "likely_bottleneck": "building and scaling custom internal tools for orchestrating massive experiment pipelines across heterogeneous compute resources",
-      "value_prop_pitch": "You could replace a lot of that bespoke orchestration with a Next.js front‑end backed by a vector‑semantic search layer that lets researchers instantly retrieve relevant prior experiments and results. That would cut down on engineering overhead and let the team focus on the core AI agent logic instead of building internal search infrastructure.",
+      "likely_bottleneck": "scaling and orchestrating distributed AI agent workloads on user‑controlled hardware",
+      "value_prop_pitch": "You can eliminate the scaling bottleneck by building a Next.js front‑end that queries a vector‑semantic index of agent capabilities, letting users discover and invoke the right agents instantly. This approach offloads heavy orchestration to a searchable knowledge layer while keeping the core runtime lightweight.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$1.2B",
-      "hq": "",
-      "website": "https://www.discoveryloop.com",
-      "source_url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
-      "discovered_at": "2026-12-21T14:35:21+00:00",
-      "source": "web",
-      "score": 86,
+      "funding_amount": "€23 million",
+      "hq": "Vienna, Austria",
+      "website": "https://earendil.com",
+      "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "source": "rss",
+      "score": 75,
       "gaps": [
-        "location",
         "tech stack",
+        "people profiles",
+        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.discoveryloop.com",
-        "emails": [
-          {
-            "value": "info@discoveryloop.com",
-            "kind": "general",
-            "source_url": "https://www.discoveryloop.com/"
-          }
-        ],
+        "website": "https://earendil.com",
+        "emails": [],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/discoveryloop"
+          "github": "https://github.com/earendil-works"
         },
-        "contact_page": "https://www.discoveryloop.com/contact",
+        "contact_page": "https://earendil.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://www.discoveryloop.com/",
-          "https://www.discoveryloop.com/about",
-          "https://www.discoveryloop.com/team",
-          "https://www.discoveryloop.com/contact"
+          "https://earendil.com/",
+          "https://earendil.com/about",
+          "https://earendil.com/contact",
+          "https://earendil.com/team"
         ],
-        "enriched_at": "2026-12-21T14:36:45+00:00",
+        "enriched_at": "2026-12-22T13:43:19+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Ashby",
-            "category": "hiring"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-21T14:36:10+00:00"
-        },
-        {
-          "type": "hiring",
-          "source": "ashby",
-          "url": "https://jobs.ashbyhq.com/Discovery-Loop",
-          "roles": [
-            "Member of Technical Staff"
-          ],
-          "role_kinds": [
-            "other"
-          ],
-          "posted_at": "2026-08-04T16:50:46.457+00:00",
-          "seen_at": "2026-12-21T14:36:57+00:00"
+          "posted_at": "Tue, 22 Dec 2026 10:29:33 +0000",
+          "seen_at": "2026-12-22T13:43:04+00:00"
         }
       ],
       "people": [
         {
-          "name": "Jeff Dean",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Discovery Loop, the AI startup founded by former Google chief scientist Jeff Dean",
-          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Sanjay Ghemawat",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
+          "name": "Armin Ronacher",
+          "role": "founder",
+          "org": "Earendil",
+          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond as a public benefit corporation (PBC)",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -575,43 +273,10 @@
           "link_source": ""
         },
         {
-          "name": "Quoc Le",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Oriol Vinyals",
-          "role": "Co‑founder",
-          "org": "Discovery Loop",
-          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat, Quoc Le and Oriol Vinyals",
-          "linkedin": "https://www.linkedin.com/in/oriol-vinyals-00b3366",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Jordan Jacobs",
-          "role": "Board member",
-          "org": "Discovery Loop",
-          "evidence": "Radical Ventures co‑founder Jordan Jacobs joined the board",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Kleiner Perkins",
-          "role": "Investor",
-          "org": "",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms",
+          "name": "Colin Daymond",
+          "role": "founder",
+          "org": "Earendil",
+          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond as a public benefit corporation (PBC)",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -621,58 +286,153 @@
       ],
       "edges": [
         {
-          "src": "Jeff Dean",
+          "src": "Armin Ronacher",
           "rel": "founded",
-          "dst": "Discovery Loop",
-          "evidence": "Discovery Loop, the AI startup founded by former Google chief scientist Jeff Dean"
+          "dst": "Earendil",
+          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond"
         },
         {
-          "src": "Sanjay Ghemawat",
-          "rel": "cofounded",
-          "dst": "Discovery Loop",
-          "evidence": "Dean launched it in August with three other longtime Google researchers: Sanjay Ghemawat"
+          "src": "Colin Daymond",
+          "rel": "founded",
+          "dst": "Earendil",
+          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond"
         },
         {
-          "src": "Jordan Jacobs",
+          "src": "Colin Hannah",
           "rel": "works_at",
-          "dst": "Discovery Loop",
-          "evidence": "Radical Ventures co‑founder Jordan Jacobs joined the board"
+          "dst": "Earendil",
+          "evidence": "Colin Hannah , partner and CEO of Earendil"
         },
         {
-          "src": "Radical Ventures",
+          "src": "Union Square Ventures",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Radical Ventures and Khosla Ventures led the round"
+          "dst": "Earendil",
+          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
         },
         {
-          "src": "Khosla Ventures",
+          "src": "Accel",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Radical Ventures and Khosla Ventures led the round"
+          "dst": "Earendil",
+          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
         },
         {
-          "src": "Lightspeed",
+          "src": "Balderton",
           "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
+          "dst": "Earendil",
+          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
+        }
+      ]
+    },
+    {
+      "company_name": "Kilvin",
+      "core_product": "A virtual desktop platform that lets teams build, host, and run internal tools together in a shared, secure workspace.",
+      "tech_stack": [],
+      "likely_bottleneck": "Keeping a shared data layer consistently synchronized in real‑time across many low‑code internal apps.",
+      "value_prop_pitch": "You could eliminate the real‑time sync pain by moving the UI to a Next.js front‑end that talks to a vector‑based semantic store, giving each app instant, context‑aware access to shared data. That way your team’s internal tools stay fast, consistent, and easy to extend without building custom sync pipelines.",
+      "is_relevant": true,
+      "funding_stage": "YC",
+      "funding_amount": "",
+      "hq": "New York, US",
+      "website": "https://www.kilvin.ai",
+      "source_url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together",
+      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "source": "yc",
+      "score": 57,
+      "gaps": [
+        "funding amount",
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.kilvin.ai",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/kilvin-ai",
+          "twitter": "https://x.com/cschlaep"
+        },
+        "contact_page": "https://www.kilvin.ai/contact",
+        "product_access": [
+          {
+            "label": "Get started",
+            "url": "https://desktop.kilvin.ai/signup"
+          },
+          {
+            "label": "Demo",
+            "url": "https://cal.com/team/kilvin/intro"
+          }
+        ],
+        "pages_crawled": [
+          "https://www.kilvin.ai/",
+          "https://www.kilvin.ai/contact",
+          "https://www.kilvin.ai/about",
+          "https://www.kilvin.ai/team"
+        ],
+        "enriched_at": "2026-12-22T13:43:28+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Framer",
+            "category": "cms"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "launch",
+          "source": "yc",
+          "url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-22T13:43:04+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Christopher Schlaepfer",
+          "role": "co‑founder",
+          "org": "Kilvin",
+          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
         },
         {
-          "src": "Kleiner Perkins",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
+          "name": "Jorrie Brettin",
+          "role": "co‑founder",
+          "org": "Kilvin",
+          "evidence": "schema.org Person markup",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.kilvin.ai/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Christopher Schlaepfer",
+          "rel": "founded",
+          "dst": "Kilvin",
+          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin."
         },
         {
-          "src": "Doerr Capital",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined the two lead firms"
-        },
-        {
-          "src": "Alphabet",
-          "rel": "invested_in",
-          "dst": "Discovery Loop",
-          "evidence": "Alphabet, Google's parent company, made a minority investment"
+          "src": "Jorrie Brettin",
+          "rel": "founded",
+          "dst": "Kilvin",
+          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin."
         }
       ]
     }
@@ -680,30 +440,27 @@
   "diff": {
     "added": [
       {
-        "company": "Desert Ant Labs",
-        "score": 92,
+        "company": "CytaCoat",
+        "score": 31,
         "source": "rss"
       },
       {
-        "company": "TekSiC",
-        "score": 57,
+        "company": "OASYS NOW",
+        "score": 83,
         "source": "rss"
+      },
+      {
+        "company": "Earendil",
+        "score": 75,
+        "source": "rss"
+      },
+      {
+        "company": "Kilvin",
+        "score": 57,
+        "source": "yc"
       }
     ],
-    "updated": [
-      {
-        "company": "Discovery Loop",
-        "score": 94,
-        "score_before": 86,
-        "source": "web"
-      },
-      {
-        "company": "Discovery Loop",
-        "score": 86,
-        "score_before": 86,
-        "source": "web"
-      }
-    ]
+    "updated": []
   },
   "watchlist_hits": []
 }
