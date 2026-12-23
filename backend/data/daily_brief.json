@@ -1,79 +1,153 @@
 {
-  "generated_at": "2026-12-22T13:43:34+00:00",
+  "generated_at": "2026-12-23T13:22:18+00:00",
   "findings": [
     {
-      "company_name": "CytaCoat",
-      "core_product": "LubriShield® is a hydrophilic, non‑biocidal coating that covalently bonds to medical device surfaces to prevent biofilm formation.",
+      "company_name": "Petrichor",
+      "core_product": "A unified AI revenue memory platform that consolidates customer and sales data across CRM, email, calls and meetings to automate next‑step actions for sales, marketing and customer success.",
       "tech_stack": [],
-      "likely_bottleneck": "scaling industrial‑scale manufacturing while meeting stringent regulatory requirements",
-      "value_prop_pitch": "I can help you build a Next.js dashboard that visualizes production metrics in real time, letting you spot capacity constraints before they become bottlenecks. Coupled with a vector‑based semantic search over your process documentation, your engineers will instantly find the SOPs they need to accelerate scale‑up.",
+      "likely_bottleneck": "Scaling real‑time integration of heterogeneous data sources and providing fast, semantically relevant retrieval across the unified revenue memory layer.",
+      "value_prop_pitch": "You can replace the custom data‑pipeline with a Next.js front‑end backed by a vector‑based semantic search engine to instantly surface relevant customer signals. This will cut integration latency and let your AI agents retrieve the right context in milliseconds, eliminating the scaling bottleneck.",
       "is_relevant": true,
-      "funding_stage": "Series A",
-      "funding_amount": "€6.23 million",
-      "hq": "Solna, Stockholm",
-      "website": "",
-      "source_url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
-      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "funding_stage": "pre-Seed",
+      "funding_amount": "€2.6 million",
+      "hq": "Belgrade",
+      "website": "https://trypetrichor.com",
+      "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "discovered_at": "2026-12-23T13:20:50+00:00",
       "source": "rss",
-      "score": 31,
+      "score": 76,
       "gaps": [
-        "website",
         "tech stack",
-        "founder",
-        "people profiles",
-        "investors",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "",
+        "website": "https://trypetrichor.com",
         "emails": [],
         "phones": [],
-        "socials": {},
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/trypetrichor",
+          "twitter": "https://x.com/ptrchr_ai"
+        },
         "contact_page": "",
         "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-22T13:43:08+00:00",
-        "status": "no_website",
+        "pages_crawled": [
+          "https://trypetrichor.com/"
+        ],
+        "enriched_at": "2026-12-23T13:22:06+00:00",
+        "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": []
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
       },
       "signals": [
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+          "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 22 Dec 2026 06:00:22 +0000",
-          "seen_at": "2026-12-22T13:43:04+00:00"
+          "posted_at": "Tue, 22 Dec 2026 15:39:21 +0000",
+          "seen_at": "2026-12-23T13:22:01+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Aleksa Lukić",
+          "role": "Co‑founder",
+          "org": "Petrichor",
+          "evidence": "Founding team includes Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams; Viktor Vujičić, formerly at Microsoft; and Aleksa Lukić, formerly at JetBrains.",
+          "linkedin": "https://www.linkedin.com/in/alukic7",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        }
+      ],
+      "edges": [
+        {
+          "src": "LAUNCHub Ventures",
+          "rel": "invested_in",
+          "dst": "Petrichor",
+          "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital."
+        },
+        {
+          "src": "Day One Capital",
+          "rel": "invested_in",
+          "dst": "Petrichor",
+          "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital."
+        },
+        {
+          "src": "Igor Radošević",
+          "rel": "previously_at",
+          "dst": "Native Teams",
+          "evidence": "Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams"
+        },
+        {
+          "src": "Viktor Vujičić",
+          "rel": "previously_at",
+          "dst": "Microsoft",
+          "evidence": "Viktor Vujičić, formerly at Microsoft"
+        },
+        {
+          "src": "Aleksa Lukić",
+          "rel": "previously_at",
+          "dst": "JetBrains",
+          "evidence": "Aleksa Lukić, formerly at JetBrains"
+        },
+        {
+          "src": "Rewardful",
+          "rel": "customer_of",
+          "dst": "Petrichor",
+          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
+        },
+        {
+          "src": "Squaretalk",
+          "rel": "customer_of",
+          "dst": "Petrichor",
+          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
+        },
+        {
+          "src": "Insightful",
+          "rel": "customer_of",
+          "dst": "Petrichor",
+          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
+        },
+        {
+          "src": "CW Carriers",
+          "rel": "customer_of",
+          "dst": "Petrichor",
+          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
+        }
+      ]
     },
     {
       "company_name": "OASYS NOW",
-      "core_product": "A health data intelligence platform that lets hospitals draw insights from patient records without moving identifiable data, using an on‑premise Privacy Mirror and AI tools for trial pre‑screening and cohort search.",
-      "tech_stack": [
-        "Python",
-        "TensorFlow",
-        "Kubernetes",
-        "Docker"
-      ],
-      "likely_bottleneck": "Scaling secure, on‑premise data processing pipelines while maintaining strict privacy guarantees",
-      "value_prop_pitch": "You could offload the heavy lifting of secure data indexing to a Next.js front‑end that talks to a vector‑semantic search layer, letting clinicians query pseudonymised records instantly. This removes the scaling bottleneck by caching embeddings and serving low‑latency results without exposing raw data.",
+      "core_product": "Technology that enables hospitals to use patient record information for care and research without directly identifiable data leaving the hospital.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling secure on‑prem processing and fast search over heterogeneous PDF and scanned documents.",
+      "value_prop_pitch": "You can speed up record search by building a Next.js front‑end that queries a vector‑semantic index of the pseudonymised documents, letting clinicians find relevant records instantly. This also offloads heavy NLP work to a scalable backend, reducing your on‑prem compute load.",
       "is_relevant": true,
       "funding_stage": "seed",
       "funding_amount": "€3 million",
-      "hq": "Delft, Netherlands",
+      "hq": "",
       "website": "https://www.oasysnow.com",
-      "source_url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
-      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "source_url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+      "discovered_at": "2026-12-23T13:20:50+00:00",
       "source": "rss",
-      "score": 83,
+      "score": 77,
       "gaps": [
+        "location",
+        "tech stack",
         "email",
         "phone"
       ],
@@ -89,11 +163,11 @@
         "product_access": [],
         "pages_crawled": [
           "https://www.oasysnow.com/",
-          "https://www.oasysnow.com/about",
           "https://www.oasysnow.com/team",
+          "https://www.oasysnow.com/about",
           "https://www.oasysnow.com/contact"
         ],
-        "enriched_at": "2026-12-22T13:43:11+00:00",
+        "enriched_at": "2026-12-23T13:22:10+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -101,10 +175,6 @@
           {
             "name": "Framer",
             "category": "cms"
-          },
-          {
-            "name": "HubSpot",
-            "category": "marketing"
           },
           {
             "name": "PostHog",
@@ -120,347 +190,314 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+          "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 22 Dec 2026 07:00:43 +0000",
-          "seen_at": "2026-12-22T13:43:04+00:00"
+          "posted_at": "Tue, 22 Dec 2026 08:00:00 +0000",
+          "seen_at": "2026-12-23T13:22:01+00:00"
         }
       ],
       "people": [
         {
           "name": "Nima Salami",
-          "role": "Co‑founder & CEO",
+          "role": "co‑founder and CEO",
           "org": "OASYS NOW",
-          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen",
-          "linkedin": "https://www.linkedin.com/in/nima-salami",
+          "evidence": "OASYS NOW’s mission to make personalised healthcare accessible worldwide stems from the personal experience of co‑founder and CEO Nima Salami",
+          "linkedin": "https://www.linkedin.com/in/nima-salami/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
+          "link_source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
         },
         {
           "name": "Sara Okhuijsen",
-          "role": "Co‑founder & CTO",
+          "role": "co‑founder and CTO",
           "org": "OASYS NOW",
-          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen",
-          "linkedin": "https://www.linkedin.com/in/sara-okhuijsen",
+          "evidence": "Sara Okhuijsen, co‑founder and CTO of OASYS NOW, explained that every additional system that receives directly identifiable patient data creates another potential security risk",
+          "linkedin": "https://www.linkedin.com/in/sara-okhuijsen/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Ludo Baauw",
-          "role": "Founder",
-          "org": "Intermax Group",
-          "evidence": "Intermax Group founder Ludo Baauw also joined the round",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
+          "link_source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
         }
       ],
       "edges": [
         {
-          "src": "Royalis Investments",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "The round was led by Royalis Investments and InnovationQuarter Capital"
-        },
-        {
-          "src": "InnovationQuarter Capital",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "The round was led by Royalis Investments and InnovationQuarter Capital"
-        },
-        {
-          "src": "General Catalyst",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "with participation from General Catalyst"
-        },
-        {
-          "src": "TenNine VC",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "with participation from ... TenNine VC"
-        },
-        {
-          "src": "Ludo Baauw",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "Intermax Group founder Ludo Baauw also joined the round"
-        },
-        {
           "src": "Nima Salami",
           "rel": "founded",
           "dst": "OASYS NOW",
-          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen"
+          "evidence": "OASYS NOW’s mission ... co‑founder and CEO Nima Salami"
         },
         {
           "src": "Sara Okhuijsen",
           "rel": "cofounded",
           "dst": "OASYS NOW",
-          "evidence": "Founded in 2021 by Nima Salami and Sara Okhuijsen"
+          "evidence": "Sara Okhuijsen, co‑founder and CTO of OASYS NOW"
+        },
+        {
+          "src": "Royalis Investments",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "seed funding round led by Royalis Investments and InnovationQuarter Capital"
+        },
+        {
+          "src": "InnovationQuarter Capital",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "seed funding round led by Royalis Investments and InnovationQuarter Capital"
+        },
+        {
+          "src": "General Catalyst",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "General Catalyst first backed the company after it won the international startup competition Slush 100"
+        },
+        {
+          "src": "TenNine VC",
+          "rel": "invested_in",
+          "dst": "OASYS NOW",
+          "evidence": "seed funding round ... with participation from existing investors General Catalyst and TenNine VC"
         }
       ]
     },
     {
-      "company_name": "Earendil",
-      "core_product": "Pi open-source software that enables AI agents to carry out complex tasks, including the Pi Roam operating system for building, running and sharing agentic applications.",
-      "tech_stack": [],
-      "likely_bottleneck": "scaling and orchestrating distributed AI agent workloads on user‑controlled hardware",
-      "value_prop_pitch": "You can eliminate the scaling bottleneck by building a Next.js front‑end that queries a vector‑semantic index of agent capabilities, letting users discover and invoke the right agents instantly. This approach offloads heavy orchestration to a searchable knowledge layer while keeping the core runtime lightweight.",
+      "company_name": "Desert Ant Labs",
+      "core_product": "Ant Kernels is an AI engine that runs on‑device models up to three times faster while using up to 75 % less memory, plus a suite of tiny specialised models such as the speech‑to‑text model Voz.",
+      "tech_stack": [
+        "on‑device AI inference",
+        "SDK",
+        "C++/Rust (implied)"
+      ],
+      "likely_bottleneck": "efficiently abstracting and dispatching workloads across a huge variety of heterogeneous chips and browsers",
+      "value_prop_pitch": "I can build a Next.js front‑end that wraps your SDK and adds a vector‑semantic search layer so developers can query and retrieve the right model for each device instantly. This removes the manual hardware‑dispatch bottleneck and lets you scale model selection without rewriting core inference code.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "€23 million",
-      "hq": "Vienna, Austria",
-      "website": "https://earendil.com",
-      "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
-      "discovered_at": "2026-12-22T13:42:10+00:00",
+      "funding_amount": "€21M",
+      "hq": "",
+      "website": "https://desertant.com",
+      "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+      "discovered_at": "2026-12-23T13:20:50+00:00",
       "source": "rss",
-      "score": 75,
+      "score": 89,
       "gaps": [
-        "tech stack",
-        "people profiles",
-        "email",
+        "location",
         "phone"
       ],
       "contact": {
-        "website": "https://earendil.com",
-        "emails": [],
+        "website": "https://desertant.com",
+        "emails": [
+          {
+            "value": "contact@desertant.com",
+            "kind": "general",
+            "source_url": "https://desertant.com/"
+          }
+        ],
         "phones": [],
         "socials": {
-          "github": "https://github.com/earendil-works"
+          "github": "https://github.com/Desert-Ant-Labs",
+          "linkedin": "https://www.linkedin.com/company/desert-ant-labs"
         },
-        "contact_page": "https://earendil.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://earendil.com/",
-          "https://earendil.com/about",
-          "https://earendil.com/contact",
-          "https://earendil.com/team"
+        "contact_page": "https://desertant.com/contact/",
+        "product_access": [
+          {
+            "label": "Docs Guides and API reference",
+            "url": "https://desertant.com/docs/"
+          }
         ],
-        "enriched_at": "2026-12-22T13:43:19+00:00",
+        "pages_crawled": [
+          "https://desertant.com/",
+          "https://desertant.com/about/",
+          "https://desertant.com/contact/"
+        ],
+        "enriched_at": "2026-12-23T13:22:13+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": []
+        "site_tech": [
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
       },
       "signals": [
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+          "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 22 Dec 2026 10:29:33 +0000",
-          "seen_at": "2026-12-22T13:43:04+00:00"
+          "posted_at": "Mon, 21 Dec 2026 10:09:45 +0000",
+          "seen_at": "2026-12-23T13:22:01+00:00"
         }
       ],
       "people": [
         {
-          "name": "Armin Ronacher",
-          "role": "founder",
-          "org": "Earendil",
-          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond as a public benefit corporation (PBC)",
-          "linkedin": "",
+          "name": "Paul Veugen",
+          "role": "Co‑founder & CEO",
+          "org": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
+          "linkedin": "https://www.linkedin.com/in/pveugen/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
         },
         {
-          "name": "Colin Daymond",
-          "role": "founder",
-          "org": "Earendil",
-          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond as a public benefit corporation (PBC)",
-          "linkedin": "",
+          "name": "Laurier Rochon",
+          "role": "Co‑founder",
+          "org": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
+          "linkedin": "https://www.linkedin.com/in/laurier-rochon/",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+        },
+        {
+          "name": "Fredrik Wallin",
+          "role": "Co‑founder",
+          "org": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
+          "linkedin": "https://www.linkedin.com/in/fredrikk/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
         }
       ],
       "edges": [
         {
-          "src": "Armin Ronacher",
+          "src": "Paul Veugen",
           "rel": "founded",
-          "dst": "Earendil",
-          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond"
+          "dst": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
         },
         {
-          "src": "Colin Daymond",
+          "src": "Laurier Rochon",
           "rel": "founded",
-          "dst": "Earendil",
-          "evidence": "Founded in 2025 in Vienna by Armin Ronacher and Colin Daymond"
+          "dst": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
         },
         {
-          "src": "Colin Hannah",
-          "rel": "works_at",
-          "dst": "Earendil",
-          "evidence": "Colin Hannah , partner and CEO of Earendil"
+          "src": "Fredrik Wallin",
+          "rel": "founded",
+          "dst": "Desert Ant Labs",
+          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
         },
         {
-          "src": "Union Square Ventures",
+          "src": "Plural",
           "rel": "invested_in",
-          "dst": "Earendil",
-          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
+          "dst": "Desert Ant Labs",
+          "evidence": "seed round, co‑led by Plural and Relentless"
         },
         {
-          "src": "Accel",
+          "src": "Relentless",
           "rel": "invested_in",
-          "dst": "Earendil",
-          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
-        },
-        {
-          "src": "Balderton",
-          "rel": "invested_in",
-          "dst": "Earendil",
-          "evidence": "The round was led by Union Square Ventures (USV), Accel and Balderton"
+          "dst": "Desert Ant Labs",
+          "evidence": "seed round, co‑led by Plural and Relentless"
         }
       ]
     },
     {
-      "company_name": "Kilvin",
-      "core_product": "A virtual desktop platform that lets teams build, host, and run internal tools together in a shared, secure workspace.",
-      "tech_stack": [],
-      "likely_bottleneck": "Keeping a shared data layer consistently synchronized in real‑time across many low‑code internal apps.",
-      "value_prop_pitch": "You could eliminate the real‑time sync pain by moving the UI to a Next.js front‑end that talks to a vector‑based semantic store, giving each app instant, context‑aware access to shared data. That way your team’s internal tools stay fast, consistent, and easy to extend without building custom sync pipelines.",
+      "company_name": "ThreeDotsLabs",
+      "core_product": "Bento is an agent multiplexer and full IDE that lets backend engineers develop with AI agents in a single window.",
+      "tech_stack": [
+        "Go",
+        "Docker"
+      ],
+      "likely_bottleneck": "Coordinating many AI agents efficiently and keeping the IDE responsive as codebases grow",
+      "value_prop_pitch": "We can integrate a Next.js front‑end with a vector‑semantic search layer to cache and retrieve agent suggestions instantly, slashing latency for large codebases. This will let Bento scale to dozens of concurrent agents without slowing the IDE UI.",
       "is_relevant": true,
-      "funding_stage": "YC",
+      "funding_stage": "",
       "funding_amount": "",
-      "hq": "New York, US",
-      "website": "https://www.kilvin.ai",
-      "source_url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together",
-      "discovered_at": "2026-12-22T13:42:10+00:00",
-      "source": "yc",
-      "score": 57,
+      "hq": "",
+      "website": "https://bento.threedots.tech",
+      "source_url": "https://bento.threedots.tech/",
+      "discovered_at": "2026-12-23T13:20:50+00:00",
+      "source": "hn",
+      "score": 28,
       "gaps": [
+        "funding stage",
+        "location",
         "funding amount",
-        "tech stack",
+        "founder",
         "people profiles",
         "investors",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "https://www.kilvin.ai",
+        "website": "https://bento.threedots.tech",
         "emails": [],
         "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/kilvin-ai",
-          "twitter": "https://x.com/cschlaep"
-        },
-        "contact_page": "https://www.kilvin.ai/contact",
+        "socials": {},
+        "contact_page": "https://bento.threedots.tech/contact",
         "product_access": [
           {
-            "label": "Get started",
-            "url": "https://desktop.kilvin.ai/signup"
-          },
-          {
-            "label": "Demo",
-            "url": "https://cal.com/team/kilvin/intro"
+            "label": "Docs",
+            "url": "https://bento.threedots.tech/docs/"
           }
         ],
         "pages_crawled": [
-          "https://www.kilvin.ai/",
-          "https://www.kilvin.ai/contact",
-          "https://www.kilvin.ai/about",
-          "https://www.kilvin.ai/team"
+          "https://bento.threedots.tech/",
+          "https://bento.threedots.tech/about",
+          "https://bento.threedots.tech/contact",
+          "https://bento.threedots.tech/team"
         ],
-        "enriched_at": "2026-12-22T13:43:28+00:00",
+        "enriched_at": "2026-12-23T13:22:15+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "Astro",
+            "category": "framework"
           }
         ]
       },
       "signals": [
         {
           "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together",
+          "source": "hn",
+          "url": "https://bento.threedots.tech/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-22T13:43:04+00:00"
+          "posted_at": "2026-12-22T14:18:34Z",
+          "seen_at": "2026-12-23T13:22:01+00:00"
         }
       ],
-      "people": [
-        {
-          "name": "Christopher Schlaepfer",
-          "role": "co‑founder",
-          "org": "Kilvin",
-          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Jorrie Brettin",
-          "role": "co‑founder",
-          "org": "Kilvin",
-          "evidence": "schema.org Person markup",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.kilvin.ai/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Christopher Schlaepfer",
-          "rel": "founded",
-          "dst": "Kilvin",
-          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin."
-        },
-        {
-          "src": "Jorrie Brettin",
-          "rel": "founded",
-          "dst": "Kilvin",
-          "evidence": "Hi everyone, we’re Chris and Jorrie, co‑founders of Kilvin."
-        }
-      ]
+      "people": [],
+      "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "CytaCoat",
-        "score": 31,
+        "company": "Petrichor",
+        "score": 76,
         "source": "rss"
       },
       {
-        "company": "OASYS NOW",
-        "score": 83,
-        "source": "rss"
-      },
-      {
-        "company": "Earendil",
-        "score": 75,
-        "source": "rss"
-      },
-      {
-        "company": "Kilvin",
-        "score": 57,
-        "source": "yc"
+        "company": "ThreeDotsLabs",
+        "score": 28,
+        "source": "hn"
       }
     ],
-    "updated": []
+    "updated": [
+      {
+        "company": "OASYS NOW",
+        "score": 77,
+        "score_before": 83,
+        "source": "rss"
+      },
+      {
+        "company": "Desert Ant Labs",
+        "score": 89,
+        "score_before": 92,
+        "source": "rss"
+      }
+    ]
   },
   "watchlist_hits": []
 }
