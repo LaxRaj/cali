@@ -1,184 +1,92 @@
 {
-  "generated_at": "2026-12-23T13:22:18+00:00",
+  "generated_at": "2026-12-24T13:31:34+00:00",
   "findings": [
     {
-      "company_name": "Petrichor",
-      "core_product": "A unified AI revenue memory platform that consolidates customer and sales data across CRM, email, calls and meetings to automate next‑step actions for sales, marketing and customer success.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling real‑time integration of heterogeneous data sources and providing fast, semantically relevant retrieval across the unified revenue memory layer.",
-      "value_prop_pitch": "You can replace the custom data‑pipeline with a Next.js front‑end backed by a vector‑based semantic search engine to instantly surface relevant customer signals. This will cut integration latency and let your AI agents retrieve the right context in milliseconds, eliminating the scaling bottleneck.",
+      "company_name": "BionIT Labs",
+      "core_product": "BionIT Labs designs and manufactures bionic hands for prosthetic users and robotic applications.",
+      "tech_stack": [
+        "embedded C/C++",
+        "edge AI",
+        "sensor fusion",
+        "mechanical design"
+      ],
+      "likely_bottleneck": "scaling manufacturing while integrating advanced sensing and AI into the hardware",
+      "value_prop_pitch": "You could streamline your product portal with a Next.js front‑end that pulls in all device specs and documentation instantly, while a vector‑based semantic search layer lets engineers find the exact sensor or motor data they need in seconds. This removes the friction of hunting through scattered CAD files and test logs, accelerating both hardware iteration and customer support.",
       "is_relevant": true,
-      "funding_stage": "pre-Seed",
-      "funding_amount": "€2.6 million",
-      "hq": "Belgrade",
-      "website": "https://trypetrichor.com",
-      "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-      "discovered_at": "2026-12-23T13:20:50+00:00",
+      "funding_stage": "Series A",
+      "funding_amount": "€6.7 million",
+      "hq": "province of Lecce, Italy",
+      "website": "https://bionitlabs.com",
+      "source_url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+      "discovered_at": "2026-12-24T13:29:50+00:00",
       "source": "rss",
-      "score": 76,
+      "score": 60,
       "gaps": [
-        "tech stack",
-        "email",
-        "phone"
+        "founder",
+        "people profiles",
+        "investors"
       ],
       "contact": {
-        "website": "https://trypetrichor.com",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/trypetrichor",
-          "twitter": "https://x.com/ptrchr_ai"
-        },
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [
-          "https://trypetrichor.com/"
-        ],
-        "enriched_at": "2026-12-23T13:22:06+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
+        "website": "https://bionitlabs.com",
+        "emails": [
           {
-            "name": "Next.js",
-            "category": "framework"
+            "value": "info@bionitlabs.com",
+            "kind": "general",
+            "source_url": "https://bionitlabs.com/fr/contact/"
           },
           {
-            "name": "React",
-            "category": "framework"
+            "value": "sales@bionitlabs.com",
+            "kind": "sales",
+            "source_url": "https://bionitlabs.com/fr/contact/"
+          },
+          {
+            "value": "support@bionitlabs.com",
+            "kind": "support",
+            "source_url": "https://bionitlabs.com/fr/contact/"
+          },
+          {
+            "value": "pressoffice@bionitlabs.com",
+            "kind": "person",
+            "source_url": "https://bionitlabs.com/fr/contact/"
+          },
+          {
+            "value": "jobs@bionitlabs.com",
+            "kind": "other",
+            "source_url": "https://bionitlabs.com/fr/contact/"
           }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Tue, 22 Dec 2026 15:39:21 +0000",
-          "seen_at": "2026-12-23T13:22:01+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Aleksa Lukić",
-          "role": "Co‑founder",
-          "org": "Petrichor",
-          "evidence": "Founding team includes Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams; Viktor Vujičić, formerly at Microsoft; and Aleksa Lukić, formerly at JetBrains.",
-          "linkedin": "https://www.linkedin.com/in/alukic7",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "LAUNCHub Ventures",
-          "rel": "invested_in",
-          "dst": "Petrichor",
-          "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital."
-        },
-        {
-          "src": "Day One Capital",
-          "rel": "invested_in",
-          "dst": "Petrichor",
-          "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital."
-        },
-        {
-          "src": "Igor Radošević",
-          "rel": "previously_at",
-          "dst": "Native Teams",
-          "evidence": "Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams"
-        },
-        {
-          "src": "Viktor Vujičić",
-          "rel": "previously_at",
-          "dst": "Microsoft",
-          "evidence": "Viktor Vujičić, formerly at Microsoft"
-        },
-        {
-          "src": "Aleksa Lukić",
-          "rel": "previously_at",
-          "dst": "JetBrains",
-          "evidence": "Aleksa Lukić, formerly at JetBrains"
-        },
-        {
-          "src": "Rewardful",
-          "rel": "customer_of",
-          "dst": "Petrichor",
-          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
-        },
-        {
-          "src": "Squaretalk",
-          "rel": "customer_of",
-          "dst": "Petrichor",
-          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
-        },
-        {
-          "src": "Insightful",
-          "rel": "customer_of",
-          "dst": "Petrichor",
-          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
-        },
-        {
-          "src": "CW Carriers",
-          "rel": "customer_of",
-          "dst": "Petrichor",
-          "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers."
-        }
-      ]
-    },
-    {
-      "company_name": "OASYS NOW",
-      "core_product": "Technology that enables hospitals to use patient record information for care and research without directly identifiable data leaving the hospital.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling secure on‑prem processing and fast search over heterogeneous PDF and scanned documents.",
-      "value_prop_pitch": "You can speed up record search by building a Next.js front‑end that queries a vector‑semantic index of the pseudonymised documents, letting clinicians find relevant records instantly. This also offloads heavy NLP work to a scalable backend, reducing your on‑prem compute load.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€3 million",
-      "hq": "",
-      "website": "https://www.oasysnow.com",
-      "source_url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
-      "discovered_at": "2026-12-23T13:20:50+00:00",
-      "source": "rss",
-      "score": 77,
-      "gaps": [
-        "location",
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.oasysnow.com",
-        "emails": [],
-        "phones": [],
+        ],
+        "phones": [
+          {
+            "value": "+3908361946903",
+            "kind": "main",
+            "source_url": "https://bionitlabs.com/?bionit_lang_switch=en"
+          },
+          {
+            "value": "+18774246648",
+            "kind": "main",
+            "source_url": "https://bionitlabs.com/?bionit_lang_switch=en"
+          }
+        ],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/oasysnow",
-          "twitter": "https://x.com/oasysnow"
+          "linkedin": "https://www.linkedin.com/company/11140256",
+          "twitter": "https://x.com/Adams_Hand_"
         },
-        "contact_page": "https://www.oasysnow.com/contact",
+        "contact_page": "https://bionitlabs.com/fr/contact/",
         "product_access": [],
         "pages_crawled": [
-          "https://www.oasysnow.com/",
-          "https://www.oasysnow.com/team",
-          "https://www.oasysnow.com/about",
-          "https://www.oasysnow.com/contact"
+          "https://bionitlabs.com/?bionit_lang_switch=en",
+          "https://bionitlabs.com/about",
+          "https://bionitlabs.com/team",
+          "https://bionitlabs.com/fr/contact/"
         ],
-        "enriched_at": "2026-12-23T13:22:10+00:00",
+        "enriched_at": "2026-12-24T13:31:00+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Framer",
+            "name": "WordPress",
             "category": "cms"
-          },
-          {
-            "name": "PostHog",
-            "category": "analytics"
           },
           {
             "name": "Google Analytics",
@@ -190,130 +98,174 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+          "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Tue, 22 Dec 2026 08:00:00 +0000",
-          "seen_at": "2026-12-23T13:22:01+00:00"
+          "posted_at": "Wed, 23 Dec 2026 11:18:16 +0000",
+          "seen_at": "2026-12-24T13:30:53+00:00"
         }
       ],
-      "people": [
-        {
-          "name": "Nima Salami",
-          "role": "co‑founder and CEO",
-          "org": "OASYS NOW",
-          "evidence": "OASYS NOW’s mission to make personalised healthcare accessible worldwide stems from the personal experience of co‑founder and CEO Nima Salami",
-          "linkedin": "https://www.linkedin.com/in/nima-salami/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
-        },
-        {
-          "name": "Sara Okhuijsen",
-          "role": "co‑founder and CTO",
-          "org": "OASYS NOW",
-          "evidence": "Sara Okhuijsen, co‑founder and CTO of OASYS NOW, explained that every additional system that receives directly identifiable patient data creates another potential security risk",
-          "linkedin": "https://www.linkedin.com/in/sara-okhuijsen/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Nima Salami",
-          "rel": "founded",
-          "dst": "OASYS NOW",
-          "evidence": "OASYS NOW’s mission ... co‑founder and CEO Nima Salami"
-        },
-        {
-          "src": "Sara Okhuijsen",
-          "rel": "cofounded",
-          "dst": "OASYS NOW",
-          "evidence": "Sara Okhuijsen, co‑founder and CTO of OASYS NOW"
-        },
-        {
-          "src": "Royalis Investments",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "seed funding round led by Royalis Investments and InnovationQuarter Capital"
-        },
-        {
-          "src": "InnovationQuarter Capital",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "seed funding round led by Royalis Investments and InnovationQuarter Capital"
-        },
-        {
-          "src": "General Catalyst",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "General Catalyst first backed the company after it won the international startup competition Slush 100"
-        },
-        {
-          "src": "TenNine VC",
-          "rel": "invested_in",
-          "dst": "OASYS NOW",
-          "evidence": "seed funding round ... with participation from existing investors General Catalyst and TenNine VC"
-        }
-      ]
+      "people": [],
+      "edges": []
     },
     {
-      "company_name": "Desert Ant Labs",
-      "core_product": "Ant Kernels is an AI engine that runs on‑device models up to three times faster while using up to 75 % less memory, plus a suite of tiny specialised models such as the speech‑to‑text model Voz.",
+      "company_name": "Levven Electronics",
+      "core_product": "Switched Right, a radio‑frequency‑controlled lighting switch system managed via a mobile app that replaces traditional residential wiring",
       "tech_stack": [
-        "on‑device AI inference",
-        "SDK",
-        "C++/Rust (implied)"
+        "RF communication",
+        "mobile app",
+        "cloud services"
       ],
-      "likely_bottleneck": "efficiently abstracting and dispatching workloads across a huge variety of heterogeneous chips and browsers",
-      "value_prop_pitch": "I can build a Next.js front‑end that wraps your SDK and adds a vector‑semantic search layer so developers can query and retrieve the right model for each device instantly. This removes the manual hardware‑dispatch bottleneck and lets you scale model selection without rewriting core inference code.",
+      "likely_bottleneck": "scaling firmware updates and cloud integration across thousands of devices while maintaining manufacturing throughput",
+      "value_prop_pitch": "I can build a Next.js dashboard that lets you push OTA firmware updates and view device telemetry in real time, cutting your release cycle from weeks to days. Coupled with a vector‑semantic search layer over your logs, you’ll instantly surface issues across thousands of switches without building a custom backend.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€21M",
-      "hq": "",
-      "website": "https://desertant.com",
-      "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
-      "discovered_at": "2026-12-23T13:20:50+00:00",
+      "funding_stage": "Series A",
+      "funding_amount": "$6.56M",
+      "hq": "Edmonton, Canada",
+      "website": "https://levven.com",
+      "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+      "discovered_at": "2026-12-24T13:29:50+00:00",
       "source": "rss",
-      "score": 89,
+      "score": 63,
       "gaps": [
-        "location",
-        "phone"
+        "founder",
+        "people profiles"
       ],
       "contact": {
-        "website": "https://desertant.com",
+        "website": "https://levven.com",
         "emails": [
           {
-            "value": "contact@desertant.com",
+            "value": "info@levven.com",
             "kind": "general",
-            "source_url": "https://desertant.com/"
+            "source_url": "https://levven.com/"
           }
         ],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/Desert-Ant-Labs",
-          "linkedin": "https://www.linkedin.com/company/desert-ant-labs"
-        },
-        "contact_page": "https://desertant.com/contact/",
+        "phones": [
+          {
+            "value": "+18445538836",
+            "kind": "main",
+            "source_url": "https://levven.com/"
+          }
+        ],
+        "socials": {},
+        "contact_page": "",
         "product_access": [
           {
-            "label": "Docs Guides and API reference",
-            "url": "https://desertant.com/docs/"
+            "label": "Get Started",
+            "url": "https://levven.com/builder"
+          },
+          {
+            "label": "Get Started",
+            "url": "https://levven.com/electrical-contractors"
+          },
+          {
+            "label": "Get Started",
+            "url": "https://levven.com/home-buyer"
+          },
+          {
+            "label": "Get Started",
+            "url": "https://levven.com/shop"
           }
         ],
         "pages_crawled": [
-          "https://desertant.com/",
-          "https://desertant.com/about/",
-          "https://desertant.com/contact/"
+          "https://levven.com/",
+          "https://levven.com/about-us"
         ],
-        "enriched_at": "2026-12-23T13:22:13+00:00",
+        "enriched_at": "2026-12-24T13:31:05+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Wed, 23 Dec 2026 12:00:00 +0000",
+          "seen_at": "2026-12-24T13:30:53+00:00"
+        }
+      ],
+      "people": [],
+      "edges": [
+        {
+          "src": "BDC Climate Tech and Sustainability Venture Fund",
+          "rel": "invested_in",
+          "dst": "Levven Electronics",
+          "evidence": "\"With a proven product, strong customer traction, and clear path to lowering the … emissions of new homes, [Levven] aligns with our fund’s focus on scaling Canadian climate innovations,\" Anamika Mukherjee, a partner with BDC’s sustainability venture fund, said in a press release."
+        },
+        {
+          "src": "Groundbreak Ventures",
+          "rel": "invested_in",
+          "dst": "Levven Electronics",
+          "evidence": "The round was led by BDC’s Climate Tech and Sustainability Venture Fund with additional participation from Toronto‑based Groundbreak Ventures."
+        }
+      ]
+    },
+    {
+      "company_name": "Qilimanjaro Quantum Tech",
+      "core_product": "Full‑stack quantum computing systems that combine custom quantum chips, software and cloud‑based access to analogue quantum computers.",
+      "tech_stack": [
+        "quantum chips",
+        "quantum algorithms",
+        "cloud platform",
+        "analogue quantum computing"
+      ],
+      "likely_bottleneck": "scaling the manufacturing and error‑correction of analogue quantum hardware while integrating it with cloud services",
+      "value_prop_pitch": "We can build a Next.js front‑end that lets your engineers query hardware performance data with instant, semantic search, cutting down debugging time dramatically. Coupled with a vector‑based knowledge base, your team will locate root‑cause patterns across chip runs without writing custom scripts.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "€19.6M",
+      "hq": "Barcelona, Spain",
+      "website": "https://qilimanjaro.tech",
+      "source_url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+      "discovered_at": "2026-12-24T13:29:50+00:00",
+      "source": "rss",
+      "score": 92,
+      "gaps": [
+        "phone"
+      ],
+      "contact": {
+        "website": "https://qilimanjaro.tech",
+        "emails": [
+          {
+            "value": "info@qilimanjaro.tech",
+            "kind": "general",
+            "source_url": "https://qilimanjaro.tech/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "github": "https://github.com/qilimanjaro-tech",
+          "linkedin": "https://www.linkedin.com/company/qilimanjaro"
+        },
+        "contact_page": "https://qilimanjaro.tech/contact/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://qilimanjaro.tech/",
+          "https://qilimanjaro.tech/company/",
+          "https://qilimanjaro.tech/contact/"
+        ],
+        "enriched_at": "2026-12-24T13:31:19+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "WordPress",
+            "category": "cms"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
           {
             "name": "Cloudflare",
             "category": "hosting"
@@ -324,180 +276,323 @@
         {
           "type": "funding",
           "source": "rss",
-          "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+          "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "Mon, 21 Dec 2026 10:09:45 +0000",
-          "seen_at": "2026-12-23T13:22:01+00:00"
+          "posted_at": "Wed, 23 Dec 2026 13:48:05 +0000",
+          "seen_at": "2026-12-24T13:30:53+00:00"
         }
       ],
       "people": [
         {
-          "name": "Paul Veugen",
-          "role": "Co‑founder & CEO",
-          "org": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
-          "linkedin": "https://www.linkedin.com/in/pveugen/",
+          "name": "Marta P. Estarellas",
+          "role": "CEO",
+          "org": "Qilimanjaro Quantum Tech",
+          "evidence": "Led by CEO Marta P. Estarellas, the company positions itself as Spain’s only full‑stack quantum computing provider",
+          "linkedin": "https://www.linkedin.com/in/mpestarellas",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+          "link_source": "search"
         },
         {
-          "name": "Laurier Rochon",
-          "role": "Co‑founder",
-          "org": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
-          "linkedin": "https://www.linkedin.com/in/laurier-rochon/",
+          "name": "Spanish Society for Technological Transformation (SETT)",
+          "role": "Investor",
+          "org": "",
+          "evidence": "alongside €9.6 million from the Spanish Society for Technological Transformation (SETT)",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
-        },
-        {
-          "name": "Fredrik Wallin",
-          "role": "Co‑founder",
-          "org": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin",
-          "linkedin": "https://www.linkedin.com/in/fredrikk/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+          "link_source": ""
         }
       ],
       "edges": [
         {
-          "src": "Paul Veugen",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
+          "src": "Marta P. Estarellas",
+          "rel": "works_at",
+          "dst": "Qilimanjaro Quantum Tech",
+          "evidence": "Led by CEO Marta P. Estarellas, the company positions itself as Spain’s only full‑stack quantum computing provider"
         },
         {
-          "src": "Laurier Rochon",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
-        },
-        {
-          "src": "Fredrik Wallin",
-          "rel": "founded",
-          "dst": "Desert Ant Labs",
-          "evidence": "Founded by Paul Veugen, Laurier Rochon and Fredrik Wallin"
-        },
-        {
-          "src": "Plural",
+          "src": "Spanish Society for Technological Transformation (SETT)",
           "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "seed round, co‑led by Plural and Relentless"
+          "dst": "Qilimanjaro Quantum Tech",
+          "evidence": "alongside €9.6 million from the Spanish Society for Technological Transformation (SETT)"
         },
         {
-          "src": "Relentless",
-          "rel": "invested_in",
-          "dst": "Desert Ant Labs",
-          "evidence": "seed round, co‑led by Plural and Relentless"
+          "src": "Qilimanjaro Quantum Tech",
+          "rel": "backed_by",
+          "dst": "Catalonia Government",
+          "evidence": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million"
         }
       ]
     },
     {
-      "company_name": "ThreeDotsLabs",
-      "core_product": "Bento is an agent multiplexer and full IDE that lets backend engineers develop with AI agents in a single window.",
-      "tech_stack": [
-        "Go",
-        "Docker"
-      ],
-      "likely_bottleneck": "Coordinating many AI agents efficiently and keeping the IDE responsive as codebases grow",
-      "value_prop_pitch": "We can integrate a Next.js front‑end with a vector‑semantic search layer to cache and retrieve agent suggestions instantly, slashing latency for large codebases. This will let Bento scale to dozens of concurrent agents without slowing the IDE UI.",
+      "company_name": "Henosis Technologies LLC",
+      "core_product": "Henosis REP is an AI‑powered CRM that consolidates sales, proposals, e‑signatures, and automation into a single platform for fund managers.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the AI‑driven data ingestion and real‑time semantic search across growing client records.",
+      "value_prop_pitch": "I can refactor your front‑end with Next.js to give you fast, SEO‑friendly pages and a unified component library, while adding a vector‑based semantic search layer to instantly surface relevant CRM records. This will cut latency on AI‑generated insights and let your engineers focus on core business features instead of building custom search pipelines.",
       "is_relevant": true,
-      "funding_stage": "",
-      "funding_amount": "",
-      "hq": "",
-      "website": "https://bento.threedots.tech",
-      "source_url": "https://bento.threedots.tech/",
-      "discovered_at": "2026-12-23T13:20:50+00:00",
-      "source": "hn",
-      "score": 28,
+      "funding_stage": "seed",
+      "funding_amount": "$175K",
+      "hq": "Grand Prairie, Texas",
+      "website": "https://henosis.solutions",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/",
+      "discovered_at": "2026-12-24T13:29:50+00:00",
+      "source": "edgar",
+      "score": 74,
       "gaps": [
-        "funding stage",
-        "location",
-        "funding amount",
-        "founder",
-        "people profiles",
+        "tech stack",
         "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://bento.threedots.tech",
-        "emails": [],
+        "website": "https://henosis.solutions",
+        "emails": [
+          {
+            "value": "info@henosis.solutions",
+            "kind": "general",
+            "source_url": "https://henosis.solutions/contact"
+          }
+        ],
         "phones": [],
-        "socials": {},
-        "contact_page": "https://bento.threedots.tech/contact",
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/henosissolutions"
+        },
+        "contact_page": "https://henosis.solutions/contact",
         "product_access": [
           {
-            "label": "Docs",
-            "url": "https://bento.threedots.tech/docs/"
+            "label": "Pricing",
+            "url": "https://henosis.solutions/pricing"
+          },
+          {
+            "label": "Start free",
+            "url": "https://app.henosis.solutions/auth?mode=signup"
           }
         ],
         "pages_crawled": [
-          "https://bento.threedots.tech/",
-          "https://bento.threedots.tech/about",
-          "https://bento.threedots.tech/contact",
-          "https://bento.threedots.tech/team"
+          "https://henosis.solutions/",
+          "https://henosis.solutions/about",
+          "https://henosis.solutions/contact"
         ],
-        "enriched_at": "2026-12-23T13:22:15+00:00",
+        "enriched_at": "2026-12-24T13:31:23+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
         "site_tech": [
           {
-            "name": "Astro",
-            "category": "framework"
+            "name": "Vercel",
+            "category": "hosting"
           }
         ]
       },
       "signals": [
         {
-          "type": "launch",
-          "source": "hn",
-          "url": "https://bento.threedots.tech/",
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "2026-12-22T14:18:34Z",
-          "seen_at": "2026-12-23T13:22:01+00:00"
+          "posted_at": "2026-12-23T17:00:17-05:00",
+          "seen_at": "2026-12-24T13:30:53+00:00"
         }
       ],
-      "people": [],
-      "edges": []
+      "people": [
+        {
+          "name": "Will Fordyce",
+          "role": "Founder & CEO",
+          "org": "Henosis Technologies LLC",
+          "evidence": "schema.org Person markup",
+          "linkedin": "https://www.linkedin.com/in/will-fordyce-67209833",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://henosis.solutions/"
+        },
+        {
+          "name": "Mark William Fordyce II",
+          "role": "Chief Executive Officer",
+          "org": "Henosis Technologies LLC",
+          "evidence": "Signed by Mark William Fordyce II, Sole Manager and Chief Executive Officer.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Mark William Fordyce II",
+          "rel": "founded",
+          "dst": "Henosis Technologies LLC",
+          "evidence": "Signed by Mark William Fordyce II, Sole Manager and Chief Executive Officer."
+        }
+      ]
+    },
+    {
+      "company_name": "Jedify",
+      "core_product": "Jedify builds a real‑time context graph from an enterprise’s databases, SaaS apps, and unstructured sources so AI agents can access up‑to‑date, permission‑aware business knowledge.",
+      "tech_stack": [
+        "APIs",
+        "Graph databases",
+        "Cloud infrastructure",
+        "Snowflake",
+        "AI model integration"
+      ],
+      "likely_bottleneck": "scaling real‑time data ingestion and permission enforcement across heterogeneous data sources",
+      "value_prop_pitch": "You can eliminate the ingestion bottleneck by using Next.js to create a unified front‑end that streams data through a vector‑semantic search layer, instantly surfacing the right context for each request. This approach lets your context graph stay fresh and permission‑aware without building custom pipelines for every source.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "$24M",
+      "hq": "New York, USA",
+      "website": "https://jedify.com",
+      "source_url": "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/",
+      "discovered_at": "2026-12-24T13:29:50+00:00",
+      "source": "web",
+      "score": 78,
+      "gaps": [
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://jedify.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/jedifyai",
+          "linkedin": "https://www.linkedin.com/company/jedify-com"
+        },
+        "contact_page": "https://jedify.com/contact/",
+        "product_access": [
+          {
+            "label": "Start building",
+            "url": "https://app.jedify.com/sign-up"
+          }
+        ],
+        "pages_crawled": [
+          "https://jedify.com/",
+          "https://jedify.com/about/",
+          "https://jedify.com/contact/"
+        ],
+        "enriched_at": "2026-12-24T13:31:32+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "WordPress",
+            "category": "cms"
+          },
+          {
+            "name": "HubSpot",
+            "category": "marketing"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-24T13:30:53+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Assaf Henkin",
+          "role": "Co‑founder & CEO",
+          "org": "Jedify",
+          "evidence": "Co‑founder and CEO Assaf Henkin (pictured above, on the far right)",
+          "linkedin": "https://www.linkedin.com/in/ahenkin",
+          "twitter": "https://x.com/ahenkin",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://jedify.com/about/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Assaf Henkin",
+          "rel": "founded",
+          "dst": "Jedify",
+          "evidence": "Co‑founder and CEO Assaf Henkin (pictured above, on the far right)"
+        },
+        {
+          "src": "Norwest",
+          "rel": "invested_in",
+          "dst": "Jedify",
+          "evidence": "Series A funding round led by Norwest"
+        },
+        {
+          "src": "S Capital VC",
+          "rel": "invested_in",
+          "dst": "Jedify",
+          "evidence": "participation from returning backers S Capital VC"
+        },
+        {
+          "src": "Cerca Partners",
+          "rel": "invested_in",
+          "dst": "Jedify",
+          "evidence": "participation from returning backers ... Cerca Partners"
+        },
+        {
+          "src": "Oceans Ventures",
+          "rel": "invested_in",
+          "dst": "Jedify",
+          "evidence": "new investor Oceans Ventures"
+        },
+        {
+          "src": "Snowflake",
+          "rel": "invested_in",
+          "dst": "Jedify",
+          "evidence": "Data giant Snowflake also participated as a strategic investor"
+        }
+      ]
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Petrichor",
-        "score": 76,
+        "company": "BionIT Labs",
+        "score": 60,
         "source": "rss"
       },
       {
-        "company": "ThreeDotsLabs",
-        "score": 28,
-        "source": "hn"
+        "company": "Levven Electronics",
+        "score": 63,
+        "source": "rss"
+      },
+      {
+        "company": "Qilimanjaro Quantum Tech",
+        "score": 92,
+        "source": "rss"
+      },
+      {
+        "company": "Henosis Technologies LLC",
+        "score": 74,
+        "source": "edgar"
+      },
+      {
+        "company": "Jedify",
+        "score": 78,
+        "source": "web"
       }
     ],
-    "updated": [
-      {
-        "company": "OASYS NOW",
-        "score": 77,
-        "score_before": 83,
-        "source": "rss"
-      },
-      {
-        "company": "Desert Ant Labs",
-        "score": 89,
-        "score_before": 92,
-        "source": "rss"
-      }
-    ]
+    "updated": []
   },
   "watchlist_hits": []
 }
