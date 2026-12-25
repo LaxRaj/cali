@@ -1985,6 +1985,32 @@
         "web": 30
       },
       "failures": []
+    },
+    {
+      "run_id": "20261225T131813Z",
+      "started_at": "2026-12-25T13:18:13+00:00",
+      "duration_s": 80.4,
+      "passed": true,
+      "status": "passed",
+      "funnel": {
+        "candidates": 230,
+        "selected": 6,
+        "crawled": 3,
+        "extracted": 3,
+        "relevant": 3,
+        "valid": 3
+      },
+      "tokens": 12459,
+      "token_budget": 400000,
+      "sources": {
+        "yc": 12,
+        "hiring": 120,
+        "rss": 27,
+        "hn": 37,
+        "edgar": 10,
+        "web": 24
+      },
+      "failures": []
     }
   ]
 }

@@ -756,7 +756,15 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 87
+      "score": 72
+    },
+    {
+      "id": "grapple",
+      "label": "Grapple",
+      "type": "startup",
+      "degree": 6,
+      "website": "https://askgrapple.com",
+      "score": 71
     },
     {
       "id": "elman bio ltd",
@@ -1868,14 +1876,6 @@
       }
     },
     {
-      "id": "richard song",
-      "label": "Richard Song",
-      "type": "person",
-      "degree": 3,
-      "role": "Co‑founder",
-      "links": {}
-    },
-    {
       "id": "koji wakayama",
       "label": "Koji Wakayama",
       "type": "person",
@@ -1924,6 +1924,14 @@
       "links": {
         "linkedin": "https://www.linkedin.com/in/leenmeyer"
       }
+    },
+    {
+      "id": "richard song",
+      "label": "Richard Song",
+      "type": "person",
+      "degree": 3,
+      "role": "Co‑founder",
+      "links": {}
     },
     {
       "id": "lightspeed venture partners",
@@ -2362,14 +2370,6 @@
       "score": 62
     },
     {
-      "id": "harnessrouter",
-      "label": "HarnessRouter",
-      "type": "startup",
-      "degree": 2,
-      "website": "https://harnessrouter.ai",
-      "score": 72
-    },
-    {
       "id": "hestus",
       "label": "Hestus",
       "type": "startup",
@@ -2408,6 +2408,14 @@
       "degree": 2,
       "website": "https://levven.com",
       "score": 63
+    },
+    {
+      "id": "harnessrouter",
+      "label": "HarnessRouter",
+      "type": "startup",
+      "degree": 2,
+      "website": "https://harnessrouter.ai",
+      "score": 67
     },
     {
       "id": "aravind srinivas",
@@ -3186,6 +3194,14 @@
       }
     },
     {
+      "id": "jack sellwood",
+      "label": "Jack Sellwood",
+      "type": "person",
+      "degree": 2,
+      "role": "Founder & CEO",
+      "links": {}
+    },
+    {
       "id": "abstract ventures",
       "label": "Abstract Ventures",
       "type": "org",
@@ -3554,6 +3570,12 @@
     {
       "id": "radar",
       "label": "Radar",
+      "type": "org",
+      "degree": 2
+    },
+    {
+      "id": "move venture capital",
+      "label": "MOVE Venture Capital",
       "type": "org",
       "degree": 2
     },
@@ -9788,16 +9810,6 @@
       "links": {}
     },
     {
-      "id": "kuanze ma",
-      "label": "Kuanze Ma",
-      "type": "person",
-      "degree": 1,
-      "role": "Co‑founder",
-      "links": {
-        "linkedin": "https://www.linkedin.com/in/kuanzema"
-      }
-    },
-    {
       "id": "jorge zamora",
       "label": "Jorge Zamora",
       "type": "person",
@@ -10602,6 +10614,22 @@
       "type": "person",
       "degree": 1,
       "role": "Co-founder",
+      "links": {}
+    },
+    {
+      "id": "charlie cuddy",
+      "label": "Charlie Cuddy",
+      "type": "person",
+      "degree": 1,
+      "role": "Managing Partner",
+      "links": {}
+    },
+    {
+      "id": "kuanze ma",
+      "label": "Kuanze Ma",
+      "type": "person",
+      "degree": 1,
+      "role": "Co‑founder",
       "links": {}
     },
     {
@@ -13107,6 +13135,36 @@
       "degree": 1
     },
     {
+      "id": "flywheel",
+      "label": "Flywheel",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "invest nebraska",
+      "label": "Invest Nebraska",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "nelnet",
+      "label": "Nelnet",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "nebraska angels",
+      "label": "Nebraska Angels",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "guardify",
+      "label": "Guardify",
+      "type": "org",
+      "degree": 1
+    },
+    {
       "id": "quantufai, inc",
       "label": "QuantufAi, Inc",
       "type": "startup",
@@ -15097,6 +15155,14 @@
       "degree": 0,
       "website": "https://www.theraplug.health",
       "score": 41
+    },
+    {
+      "id": "einride",
+      "label": "Einride",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://www.einride.tech",
+      "score": 53
     },
     {
       "id": "kevin hartz",
@@ -18556,6 +18622,26 @@
       "degree": 0,
       "role": "CCO",
       "links": {}
+    },
+    {
+      "id": "ben jackson",
+      "label": "Ben Jackson",
+      "type": "person",
+      "degree": 0,
+      "role": "CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/ben-jackson-8575b261"
+      }
+    },
+    {
+      "id": "roozbeh charli",
+      "label": "Roozbeh Charli",
+      "type": "person",
+      "degree": 0,
+      "role": "CEO",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/roozbeh-charli-81a802a"
+      }
     }
   ],
   "edges": [
@@ -36723,34 +36809,6 @@
       ]
     },
     {
-      "source": "kuanze ma",
-      "target": "harnessrouter",
-      "rel": "cofounded",
-      "evidence": "**Kuanze Ma, Co‑founder**",
-      "sources": [
-        {
-          "source_url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
-          "run_id": "20261216T020242Z",
-          "first_seen": "2026-12-16T02:05:32+00:00",
-          "last_seen": "2026-12-16T02:05:32+00:00"
-        }
-      ]
-    },
-    {
-      "source": "richard song",
-      "target": "harnessrouter",
-      "rel": "cofounded",
-      "evidence": "**Richard Song, Co‑founder**",
-      "sources": [
-        {
-          "source_url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
-          "run_id": "20261216T020242Z",
-          "first_seen": "2026-12-16T02:05:32+00:00",
-          "last_seen": "2026-12-16T02:05:32+00:00"
-        }
-      ]
-    },
-    {
       "source": "richard song",
       "target": "tigergraph",
       "rel": "previously_at",
@@ -39881,6 +39939,158 @@
           "run_id": "backfill-2026-12-24",
           "first_seen": "2026-11-12T14:53:38+00:00",
           "last_seen": "2026-12-24T15:37:31+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jack sellwood",
+      "target": "grapple",
+      "rel": "founded",
+      "evidence": "Jack Sellwood, Grapple founder and CEO, announced that the startup has raised $1 million",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jack sellwood",
+      "target": "flywheel",
+      "rel": "previously_at",
+      "evidence": "Sellwood, who came to Omaha from Minnesota to work for the prominent startup Flywheel",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "invest nebraska",
+      "target": "grapple",
+      "rel": "invested_in",
+      "evidence": "Invest Nebraska and Nelnet led the round",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nelnet",
+      "target": "grapple",
+      "rel": "invested_in",
+      "evidence": "Invest Nebraska and Nelnet led the round",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "move venture capital",
+      "target": "grapple",
+      "rel": "invested_in",
+      "evidence": "Other investors include MOVE Venture Capital",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nebraska angels",
+      "target": "grapple",
+      "rel": "invested_in",
+      "evidence": "Other investors include ... Nebraska Angels",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "charlie cuddy",
+      "target": "move venture capital",
+      "rel": "works_at",
+      "evidence": "MOVE VC Managing Partner Charlie Cuddy said in an email to SPN",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "guardify",
+      "target": "grapple",
+      "rel": "customer_of",
+      "evidence": "early customers ... including Guardify",
+      "sources": [
+        {
+          "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kuanze ma",
+      "target": "harnessrouter",
+      "rel": "cofounded",
+      "evidence": "**Kuanze Ma, Co‑founder**",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
+          "run_id": "20261216T020242Z",
+          "first_seen": "2026-12-16T02:05:32+00:00",
+          "last_seen": "2026-12-16T02:05:32+00:00"
+        },
+        {
+          "source_url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "source": "richard song",
+      "target": "harnessrouter",
+      "rel": "cofounded",
+      "evidence": "**Richard Song, Co‑founder**",
+      "sources": [
+        {
+          "source_url": "https://www.ycombinator.com/launches/ZaR-memoon-by-harnessrouter-the-1-memory-for-ai-agents",
+          "run_id": "20261216T020242Z",
+          "first_seen": "2026-12-16T02:05:32+00:00",
+          "last_seen": "2026-12-16T02:05:32+00:00"
+        },
+        {
+          "source_url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
+          "run_id": "20261225T131813Z",
+          "first_seen": "2026-12-25T13:19:21+00:00",
+          "last_seen": "2026-12-25T13:19:21+00:00"
         }
       ]
     }
