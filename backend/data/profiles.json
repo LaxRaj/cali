@@ -1211,7 +1211,7 @@
       {
         "company_name": "ObsessionDB",
         "slug": "obsessiondb",
-        "similarity": 0.588
+        "similarity": 0.587
       },
       {
         "company_name": "Grapple",
@@ -1470,7 +1470,7 @@
       "reasons": [
         "lead score 97",
         "signal strength 2.4/10: funding",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -4708,7 +4708,7 @@
       "reasons": [
         "lead score 95",
         "signal strength 2.4/10: funding",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -10328,7 +10328,7 @@
       "reasons": [
         "lead score 92",
         "signal strength 2.4/10: funding",
-        "found 34 day(s) ago (cold)",
+        "found 35 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -11445,7 +11445,7 @@
       "reasons": [
         "lead score 92",
         "signal strength 1.4/10: funding",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -13601,7 +13601,7 @@
       "reasons": [
         "lead score 92",
         "signal strength 2.4/10: funding",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -14528,7 +14528,7 @@
       "reasons": [
         "lead score 92",
         "signal strength 2.4/10: funding",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -16862,6 +16862,715 @@
     "outreach": []
   },
   {
+    "company_name": "Miracly.ai",
+    "core_product": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+    "tech_stack": [
+      "ChatGPT",
+      "Claude",
+      "Copilot",
+      "LLMs",
+      "vector embeddings"
+    ],
+    "likely_bottleneck": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+    "value_prop_pitch": "You could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service. This lets you focus on the AI content generation while we take care of the scaling and relevance tuning of the semantic index.",
+    "is_relevant": true,
+    "funding_stage": "pre-seed",
+    "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+    "discovered_at": "2026-10-24T01:54:29+00:00",
+    "funding_amount": "$2M",
+    "hq": "Stockholm",
+    "website": "https://www.miracly.ai",
+    "score": 92,
+    "last_seen": "2026-10-24T01:57:30+00:00",
+    "slug": "miracly-ai",
+    "score_parts": {
+      "fit": 25,
+      "identity": 15,
+      "people": 20,
+      "connections": 15,
+      "contact": 17
+    },
+    "gaps": [
+      "phone"
+    ],
+    "axes": {
+      "fit": 100,
+      "reach": 100,
+      "evidence": 91
+    },
+    "qualified": true,
+    "contact": {
+      "website": "https://www.miracly.ai",
+      "emails": [
+        {
+          "value": "hello@miracly.ai",
+          "kind": "general",
+          "source_url": "https://www.miracly.ai/contact"
+        }
+      ],
+      "phones": [],
+      "socials": {
+        "linkedin": "https://www.linkedin.com/company/miracly",
+        "twitter": "https://x.com/miraclyai"
+      },
+      "contact_page": "https://www.miracly.ai/contact",
+      "product_access": [
+        {
+          "label": "Pricing",
+          "url": "https://www.miracly.ai/pricing"
+        },
+        {
+          "label": "Get started",
+          "url": "https://www.miracly.ai/sign-up"
+        }
+      ],
+      "pages_crawled": [
+        "https://www.miracly.ai/",
+        "https://www.miracly.ai/contact",
+        "https://www.miracly.ai/about"
+      ],
+      "enriched_at": "2026-12-26T14:49:51+00:00",
+      "status": "ok",
+      "attempts": 0,
+      "last_attempt": "",
+      "site_tech": [
+        {
+          "name": "Next.js",
+          "category": "framework"
+        },
+        {
+          "name": "Google Analytics",
+          "category": "analytics"
+        },
+        {
+          "name": "Plausible",
+          "category": "analytics"
+        },
+        {
+          "name": "React",
+          "category": "framework"
+        }
+      ]
+    },
+    "signals": [
+      {
+        "type": "funding",
+        "source": "web",
+        "url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "roles": [],
+        "role_kinds": [],
+        "posted_at": "",
+        "seen_at": "2026-10-24T01:55:31+00:00"
+      }
+    ],
+    "people": [],
+    "edges": [
+      {
+        "src": "Beenext Ventures",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
+      },
+      {
+        "src": "Lotus",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
+      },
+      {
+        "src": "Stefan Lindeberg",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Alex Bouaziz",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Thomas Ekman",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      },
+      {
+        "src": "Hedda Båverud Olsson",
+        "rel": "invested_in",
+        "dst": "Miracly.ai",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
+      }
+    ],
+    "outcome": null,
+    "decision": {
+      "action": "watch",
+      "urgency": "cold",
+      "priority": 66.4,
+      "reasons": [
+        "lead score 92",
+        "signal strength 0.7/10: funding",
+        "found 63 day(s) ago (cold)",
+        "good fit but the news is old"
+      ],
+      "next_step": "Revisit when there is fresh news",
+      "provider": "policy",
+      "score": 94
+    },
+    "trackbacks": [
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "funding_stage",
+        "label": "funding_stage: pre-seed",
+        "value": "pre-seed",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "funding_amount",
+        "label": "funding_amount: $2M",
+        "value": "$2M",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "hq",
+        "label": "hq: Stockholm",
+        "value": "Stockholm",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "website",
+        "label": "website: https://www.miracly.ai",
+        "value": "https://www.miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "core_product",
+        "label": "core_product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+        "value": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "miracly.ai",
+        "field": "likely_bottleneck",
+        "label": "likely_bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+        "value": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "arvid lithander|miracly",
+        "field": "role",
+        "label": "Arvid Lithander · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Arvid Lithander\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "bjorn bergstrom|miracly",
+        "field": "role",
+        "label": "Bjorn Bergstrom · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "bjorn bergstrom|miracly",
+        "field": "linkedin",
+        "label": "Bjorn Bergstrom · linkedin",
+        "value": "https://www.linkedin.com/in/bergstrombjorn",
+        "source_url": "search",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-11-12T16:44:50+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 16,
+        "confidence": 0.6
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "shannon cullum|miracly",
+        "field": "role",
+        "label": "Shannon Cullum · Co-founder",
+        "value": "Co-founder",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "beenext ventures|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Beenext Ventures invested in Miracly.ai",
+        "value": "Beenext Ventures invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "lotus|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Lotus invested in Miracly.ai",
+        "value": "Lotus invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "stefan lindeberg|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Stefan Lindeberg invested in Miracly.ai",
+        "value": "Stefan Lindeberg invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "alex bouaziz|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Alex Bouaziz invested in Miracly.ai",
+        "value": "Alex Bouaziz invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "thomas ekman|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Thomas Ekman invested in Miracly.ai",
+        "value": "Thomas Ekman invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "hedda båverud olsson|invested_in|miracly.ai",
+        "field": "invested_in",
+        "label": "Hedda Båverud Olsson invested in Miracly.ai",
+        "value": "Hedda Båverud Olsson invested_in Miracly.ai",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 47,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "arvid lithander|founded|miracly",
+        "field": "founded",
+        "label": "Arvid Lithander founded Miracly",
+        "value": "Arvid Lithander founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Arvid Lithander\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 46,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "bjorn bergstrom|founded|miracly",
+        "field": "founded",
+        "label": "Bjorn Bergstrom founded Miracly",
+        "value": "Bjorn Bergstrom founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Bjorn Bergstrom\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 46,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "edge",
+        "entity_key": "shannon cullum|founded|miracly",
+        "field": "founded",
+        "label": "Shannon Cullum founded Miracly",
+        "value": "Shannon Cullum founded Miracly",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 46,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 35,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "linkedin",
+        "label": "linkedin: https://www.linkedin.com/company/miracly",
+        "value": "https://www.linkedin.com/company/miracly",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 46,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "twitter",
+        "label": "twitter: https://x.com/miraclyai",
+        "value": "https://x.com/miraclyai",
+        "source_url": "https://www.miracly.ai/contact",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-11-07T14:51:23+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 46,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/about",
+        "evidence": "",
+        "run_id": "backfill-2026-12-22",
+        "first_seen": "2026-11-16T18:17:32+00:00",
+        "last_seen": "2026-12-22T15:44:27+00:00",
+        "seen_count": 11,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "shannon cullum|miracly",
+        "field": "linkedin",
+        "label": "Shannon Cullum · linkedin",
+        "value": "https://www.linkedin.com/in/shannoncullum",
+        "source_url": "search",
+        "evidence": "Shannon Cullum\nCo-founder",
+        "run_id": "backfill-2026-12-06",
+        "first_seen": "2026-12-06T16:57:30+00:00",
+        "last_seen": "2026-12-06T16:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 0.6
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "stefan lindeberg|miracly.ai",
+        "field": "role",
+        "label": "Stefan Lindeberg · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "alex bouaziz|miracly.ai",
+        "field": "role",
+        "label": "Alex Bouaziz · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "thomas ekman|miracly.ai",
+        "field": "role",
+        "label": "Thomas Ekman · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "person",
+        "entity_key": "hedda båverud olsson|miracly.ai",
+        "field": "role",
+        "label": "Hedda Båverud Olsson · Investor",
+        "value": "Investor",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "email",
+        "label": "email: hello@miracly.ai",
+        "value": "hello@miracly.ai",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "linkedin",
+        "label": "linkedin: https://www.linkedin.com/company/miracly",
+        "value": "https://www.linkedin.com/company/miracly",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "miracly.ai",
+        "field": "twitter",
+        "label": "twitter: https://x.com/miraclyai",
+        "value": "https://x.com/miraclyai",
+        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
+        "evidence": "",
+        "run_id": "20261024T015344Z",
+        "first_seen": "2026-10-24T01:57:30+00:00",
+        "last_seen": "2026-10-24T01:57:30+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      }
+    ],
+    "similar": [
+      {
+        "company_name": "Gushwork",
+        "slug": "gushwork",
+        "similarity": 0.701
+      },
+      {
+        "company_name": "ChatFeatured",
+        "slug": "chatfeatured",
+        "similarity": 0.674
+      },
+      {
+        "company_name": "AgentDesk",
+        "slug": "agentdesk",
+        "similarity": 0.667
+      },
+      {
+        "company_name": "Seltz",
+        "slug": "seltz",
+        "similarity": 0.62
+      },
+      {
+        "company_name": "Runable",
+        "slug": "runable",
+        "similarity": 0.578
+      }
+    ],
+    "timeline": [
+      {
+        "at": "2026-12-06T16:57:30+00:00",
+        "kind": "learned",
+        "items": [
+          "Profile link: https://www.linkedin.com/in/shannoncullum"
+        ],
+        "source_urls": [
+          "search"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-11-16T18:17:32+00:00",
+        "kind": "learned",
+        "items": [
+          "Published email: hello@miracly.ai"
+        ],
+        "source_urls": [
+          "https://www.miracly.ai/about"
+        ],
+        "count": 1
+      },
+      {
+        "at": "2026-10-24T01:57:30+00:00",
+        "kind": "discovered",
+        "items": [
+          "Stage: pre-seed",
+          "Raised: $2M",
+          "HQ: Stockholm",
+          "Website: https://www.miracly.ai",
+          "Product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to i",
+          "Bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections."
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "search",
+          "https://www.miracly.ai/contact"
+        ],
+        "count": 20
+      },
+      {
+        "at": "2026-10-24T01:57:30+00:00",
+        "kind": "learned",
+        "items": [
+          "Person: Investor",
+          "Published email: hello@miracly.ai",
+          "linkedin: https://www.linkedin.com/company/miracly",
+          "twitter: https://x.com/miraclyai"
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
+          "https://www.miracly.ai/contact?__clerk_synced=true"
+        ],
+        "count": 4
+      },
+      {
+        "at": "2026-10-24T01:55:31+00:00",
+        "kind": "funding",
+        "items": [
+          "Funding"
+        ],
+        "source_urls": [
+          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
+        ],
+        "count": 1
+      }
+    ],
+    "watch": [],
+    "why_now": [
+      {
+        "signal": "funding",
+        "text": "Raised money (63d ago)",
+        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
+      }
+    ],
+    "warm_path": null,
+    "email_draft": {
+      "intent": "build_for",
+      "intent_reason": "a concrete bottleneck on a stack you can work with",
+      "to": "hello@miracly.ai",
+      "to_source_url": "https://www.miracly.ai/contact",
+      "subject": "Miracly.ai: a thought on Scaling and maintaining low‑latency vector semantic search a",
+      "body": "Hi Miracly.ai team,\n\nCongrats on the new funding (https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform).\n\nI came across Miracly.ai: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve.\nOne thing I noticed: scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.\n\nYou could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service.\n\nWould a short trial project to tackle this be useful?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
+      "mailto": "mailto:hello%40miracly.ai?subject=Miracly.ai%3A%20a%20thought%20on%20Scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20a&body=Hi%20Miracly.ai%20team%2C%0A%0ACongrats%20on%20the%20new%20funding%20%28https%3A//www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform%29.%0A%0AI%20came%20across%20Miracly.ai%3A%20An%20AI%20search%20visibility%20and%20marketing%20platform%20that%20shows%20companies%20how%20they%20appear%20in%20AI%20search%20results%20and%20generates%20content%20to%20improve.%0AOne%20thing%20I%20noticed%3A%20scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20across%20rapidly%20growing%20content%20collections.%0A%0AYou%20could%20dramatically%20cut%20down%20on%20latency%20and%20engineering%20overhead%20by%20building%20the%20front%E2%80%91end%20with%20Next.js%20and%20handling%20the%20similarity%20queries%20with%20a%20managed%20vector%20search%20service.%0A%0AWould%20a%20short%20trial%20project%20to%20tackle%20this%20be%20useful%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
+      "needs_human": false,
+      "needs_human_reason": ""
+    },
+    "outreach": []
+  },
+  {
     "company_name": "Discovery Loop",
     "core_product": "AI agents that run experiments, study results, and decide what to try next, initially targeting machine learning research and later expanding to chip design, materials, and drug discovery.",
     "tech_stack": [],
@@ -18484,7 +19193,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (4d ago)",
+        "text": "Raised money (5d ago)",
         "source_url": "https://www.vcpost.com/articles/131247/20261210/former-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-massive-12-billion.htm"
       },
       {
@@ -19535,7 +20244,7 @@
       {
         "company_name": "Vasona / HiringCafe",
         "slug": "vasona-hiringcafe",
-        "similarity": 0.444
+        "similarity": 0.445
       },
       {
         "company_name": "AetherGrid",
@@ -23283,7 +23992,7 @@
       "reasons": [
         "lead score 89",
         "signal strength 2.4/10: funding",
-        "found 4 day(s) ago (hot)",
+        "found 5 day(s) ago (hot)",
         "fresh, strong fit and a company-published address"
       ],
       "next_step": "Email contact@desertant.com with the pitch",
@@ -33898,7 +34607,7 @@
       "reasons": [
         "lead score 87",
         "signal strength 2.4/10: funding",
-        "found 1 day(s) ago (hot)",
+        "found 2 day(s) ago (hot)",
         "fresh, strong fit and a company-published address"
       ],
       "next_step": "Email info@qilimanjaro.tech with the pitch",
@@ -37099,7 +37808,7 @@
       "reasons": [
         "lead score 87",
         "signal strength 2.4/10: funding",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -39740,7 +40449,7 @@
       "reasons": [
         "lead score 86",
         "signal strength 1.4/10: funding",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -40387,7 +41096,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (21d ago)",
+        "text": "Raised money (22d ago)",
         "source_url": "https://www.axeleo.com/blog/linkup-raises-10m-seed-round-building-the-search-engine-for-the-ai-era/"
       }
     ],
@@ -43418,7 +44127,7 @@
       "reasons": [
         "lead score 85",
         "signal strength 2.4/10: funding",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -45880,7 +46589,7 @@
       "reasons": [
         "lead score 84",
         "signal strength 0.5/10: launch",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -46328,7 +47037,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (42d ago)",
+        "text": "Launched (43d ago)",
         "source_url": "https://www.ycombinator.com/launches/XP3-ailit-electrifying-freight-rail-with-swappable-batteries"
       }
     ],
@@ -50691,7 +51400,7 @@
       "reasons": [
         "lead score 82",
         "signal strength 2.4/10: funding",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -52140,7 +52849,7 @@
       "reasons": [
         "lead score 81",
         "signal strength 2.4/10: funding",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -52837,7 +53546,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (48d ago)",
+        "text": "Raised money (49d ago)",
         "source_url": "https://getcoai.com/news/ai-search-startup-genspark-secures-100m-to-challenge-google/"
       }
     ],
@@ -57028,7 +57737,7 @@
       "reasons": [
         "lead score 80",
         "signal strength 2.9/10: funding, hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -59724,7 +60433,7 @@
       "reasons": [
         "lead score 79",
         "signal strength 2.4/10: funding",
-        "found 33 day(s) ago (cold)",
+        "found 34 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -62459,7 +63168,7 @@
       "reasons": [
         "lead score 79",
         "signal strength 0.7/10: funding",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: email, phone",
@@ -62937,7 +63646,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (50d ago)",
+        "text": "Raised money (51d ago)",
         "source_url": "https://www.prnewswire.com/news-releases/onix-expands-its-trusted-ai-platform-with-5-million-usd-pre-seed-round-302873369.html"
       }
     ],
@@ -64346,7 +65055,7 @@
       "reasons": [
         "lead score 78",
         "signal strength 2.4/10: funding",
-        "found 1 day(s) ago (hot)",
+        "found 2 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Assaf Henkin via https://jedify.com/contact/",
@@ -64660,7 +65369,7 @@
       },
       {
         "signal": "funding",
-        "text": "Raised money (1d ago)",
+        "text": "Raised money (2d ago)",
         "source_url": "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/"
       }
     ],
@@ -66866,7 +67575,7 @@
       "reasons": [
         "lead score 77",
         "signal strength 2.4/10: funding",
-        "found 3 day(s) ago (hot)",
+        "found 4 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Nima Salami via https://www.oasysnow.com/contact",
@@ -68761,7 +69470,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (43d ago)",
+        "text": "Raised money (44d ago)",
         "source_url": "https://www.sec.gov/Archives/edgar/data/2164264/000216426426000001/"
       }
     ],
@@ -68920,7 +69629,7 @@
       "reasons": [
         "lead score 77",
         "signal strength 0.5/10: launch",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -69229,7 +69938,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (45d ago)",
+        "text": "Launched (46d ago)",
         "source_url": "https://www.ycombinator.com/launches/Wp5-boxes-dev-move-your-ai-coding-to-the-cloud"
       }
     ],
@@ -69448,7 +70157,7 @@
       "reasons": [
         "lead score 77",
         "signal strength 1.4/10: funding",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: tech stack, email, phone",
@@ -70695,10 +71404,10 @@
       "pages_crawled": [
         "https://trypetrichor.com/"
       ],
-      "enriched_at": "2026-12-23T13:22:26+00:00",
+      "enriched_at": "2026-12-26T14:50:08+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-23T13:22:21+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Next.js",
@@ -70780,7 +71489,7 @@
       "reasons": [
         "lead score 76",
         "signal strength 2.4/10: funding",
-        "found 2 day(s) ago (hot)",
+        "found 3 day(s) ago (hot)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: tech stack, email, phone",
@@ -70791,15 +71500,29 @@
       {
         "entity_type": "startup",
         "entity_key": "petrichor",
+        "field": "funding_stage",
+        "label": "funding_stage: pre-seed",
+        "value": "pre-seed",
+        "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-12-23T13:22:21+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 2,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "petrichor",
         "field": "funding_amount",
         "label": "funding_amount: €2.6 million",
         "value": "€2.6 million",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -70810,10 +71533,10 @@
         "value": "Belgrade",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -70824,10 +71547,10 @@
         "value": "https://trypetrichor.com",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -70838,10 +71561,10 @@
         "value": "A unified AI revenue memory platform that consolidates customer and sales data across CRM, email, calls and meetings to automate next‑step actions for sales, marketing and customer success.",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -70852,10 +71575,10 @@
         "value": "Scaling real‑time integration of heterogeneous data sources and providing fast, semantically relevant retrieval across the unified revenue memory layer.",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -70866,10 +71589,10 @@
         "value": "Co‑founder",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Founding team includes Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams; Viktor Vujičić, formerly at Microsoft; and Aleksa Lukić, formerly at JetBrains.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70880,10 +71603,10 @@
         "value": "https://www.linkedin.com/in/alukic7",
         "source_url": "search",
         "evidence": "Founding team includes Igor Radošević, former Chief Sales Officer and Managing Director at Native Teams; Viktor Vujičić, formerly at Microsoft; and Aleksa Lukić, formerly at JetBrains.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.6
       },
       {
@@ -70894,10 +71617,10 @@
         "value": "LAUNCHub Ventures invested_in Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70908,10 +71631,10 @@
         "value": "Day One Capital invested_in Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "The round was co‑led by LAUNCHub Ventures and Day One Capital.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70922,10 +71645,10 @@
         "value": "Aleksa Lukić previously_at JetBrains",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Aleksa Lukić, formerly at JetBrains",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70936,10 +71659,10 @@
         "value": "Rewardful customer_of Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70950,10 +71673,10 @@
         "value": "Squaretalk customer_of Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70964,10 +71687,10 @@
         "value": "Insightful customer_of Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70978,10 +71701,10 @@
         "value": "CW Carriers customer_of Petrichor",
         "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
         "evidence": "Customers include Rewardful, Squaretalk, Insightful, and CW Carriers.",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -70992,10 +71715,10 @@
         "value": "https://www.linkedin.com/company/trypetrichor",
         "source_url": "https://trypetrichor.com",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -71006,25 +71729,11 @@
         "value": "https://x.com/ptrchr_ai",
         "source_url": "https://trypetrichor.com",
         "evidence": "",
-        "run_id": "backfill-2026-12-23",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-23T13:22:18+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "petrichor",
-        "field": "funding_stage",
-        "label": "funding_stage: pre-seed",
-        "value": "pre-seed",
-        "source_url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-        "evidence": "",
-        "run_id": "backfill-2026-12-23",
-        "first_seen": "2026-12-23T13:22:21+00:00",
-        "last_seen": "2026-12-23T13:22:21+00:00",
-        "seen_count": 1,
-        "confidence": 0.4
       },
       {
         "entity_type": "startup",
@@ -71101,12 +71810,12 @@
         "at": "2026-12-23T13:22:18+00:00",
         "kind": "discovered",
         "items": [
+          "Stage: pre-seed",
           "Raised: €2.6 million",
           "HQ: Belgrade",
           "Website: https://trypetrichor.com",
           "Product: A unified AI revenue memory platform that consolidates customer and sales data across CRM, email, calls and meetings to automate ne",
-          "Bottleneck: Scaling real‑time integration of heterogeneous data sources and providing fast, semantically relevant retrieval across the unifi",
-          "Person: Co‑founder"
+          "Bottleneck: Scaling real‑time integration of heterogeneous data sources and providing fast, semantically relevant retrieval across the unifi"
         ],
         "source_urls": [
           "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
@@ -71903,7 +72612,7 @@
       "reasons": [
         "lead score 76",
         "signal strength 1.4/10: funding",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -74616,7 +75325,7 @@
       "reasons": [
         "lead score 75",
         "signal strength 2.4/10: funding",
-        "found 3 day(s) ago (hot)",
+        "found 4 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Armin Ronacher via https://earendil.com/contact",
@@ -75079,7 +75788,7 @@
       "reasons": [
         "lead score 75",
         "signal strength 2.4/10: funding",
-        "found 3 day(s) ago (hot)",
+        "found 4 day(s) ago (hot)",
         "fresh, strong fit and a company-published address"
       ],
       "next_step": "Email info@cytacoat.se with the pitch",
@@ -76696,7 +77405,7 @@
       "reasons": [
         "lead score 75",
         "signal strength 0.5/10: launch",
-        "found 34 day(s) ago (cold)",
+        "found 35 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -77018,7 +77727,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (34d ago)",
+        "text": "Launched (35d ago)",
         "source_url": "https://www.ycombinator.com/launches/Xpo-morphy-a-system-one-model-that-outperforms-jev-clef-etc-on-fraud-prediction"
       }
     ],
@@ -77155,7 +77864,7 @@
       "reasons": [
         "lead score 75",
         "signal strength 0.5/10: launch",
-        "found 49 day(s) ago (cold)",
+        "found 50 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -77450,7 +78159,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (49d ago)",
+        "text": "Launched (50d ago)",
         "source_url": "https://www.ycombinator.com/launches/WpY-hesper-ai-ai-agents-that-work-every-insurance-claim-end-to-end"
       }
     ],
@@ -77579,7 +78288,7 @@
       "reasons": [
         "lead score 75",
         "signal strength 2.4/10: funding",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -78479,7 +79188,7 @@
       "reasons": [
         "lead score 74",
         "signal strength 2.4/10: funding",
-        "found 1 day(s) ago (hot)",
+        "found 2 day(s) ago (hot)",
         "fresh, strong fit and a company-published address"
       ],
       "next_step": "Email info@henosis.solutions with the pitch",
@@ -78718,7 +79427,7 @@
     "why_now": [
       {
         "signal": "form_d",
-        "text": "Filed an SEC Form D 1d ago: money just came in",
+        "text": "Filed an SEC Form D 2d ago: money just came in",
         "source_url": "https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/"
       },
       {
@@ -79790,7 +80499,7 @@
       "reasons": [
         "lead score 74",
         "signal strength 0.5/10: launch",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -80028,7 +80737,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (41d ago)",
+        "text": "Launched (42d ago)",
         "source_url": "https://www.ycombinator.com/launches/XSv-antimattr-voice-first-hardware-interface-for-human-agent-interaction"
       }
     ],
@@ -80193,7 +80902,7 @@
       "reasons": [
         "lead score 74",
         "signal strength 2.4/10: funding",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -83777,7 +84486,7 @@
       "reasons": [
         "lead score 73",
         "signal strength 0.5/10: launch",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -84030,7 +84739,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (45d ago)",
+        "text": "Launched (46d ago)",
         "source_url": "https://www.ycombinator.com/launches/Wr8-nodus-compute-get-more-ai-from-the-gpus-that-already-exist"
       }
     ],
@@ -84169,7 +84878,7 @@
       "reasons": [
         "lead score 73",
         "signal strength 2.4/10: funding",
-        "found 49 day(s) ago (cold)",
+        "found 50 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -86209,7 +86918,7 @@
       "reasons": [
         "lead score 72",
         "signal strength 0.7/10: funding",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -86490,7 +87199,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (42d ago)",
+        "text": "Raised money (43d ago)",
         "source_url": "https://vctavern.com/palo-alto-ai-startup-parallel-raises-100m-series-a-to-power-next-gen-ai-web-infrastructure/"
       }
     ],
@@ -86632,7 +87341,7 @@
       "reasons": [
         "lead score 72",
         "signal strength 2.4/10: funding",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -87062,7 +87771,7 @@
       "reasons": [
         "lead score 72",
         "signal strength 2.9/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -87475,7 +88184,7 @@
       "reasons": [
         "lead score 72",
         "signal strength 2.4/10: funding",
-        "found 54 day(s) ago (cold)",
+        "found 55 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -87711,727 +88420,6 @@
       "subject": "Warhound: a thought on Scaling the biotech pipeline and integrating real‑time senso",
       "body": "Hi Ben,\n\nCongrats on the new funding (https://techcrunch.com/2026/10/22/ben-lamm-raises-200m-for-warhound-to-engineer-war-dogs-and-arm-them-with-anduril-gear/).\n\nI came across Warhound: Genetically engineered war dogs equipped with Anduril hardware and software for military and emergency response tasks.\nOne thing I noticed: scaling the biotech pipeline and integrating real‑time sensor data from the dogs into a reliable software platform.\n\nYou could eliminate the data‑integration bottleneck by building a Next.js dashboard that pulls live sensor streams into a unified view, and then use vector semantic search to let handlers query past mission logs instantly.\n\nWould a short trial project to tackle this be useful?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
       "mailto": "",
-      "needs_human": false,
-      "needs_human_reason": ""
-    },
-    "outreach": []
-  },
-  {
-    "company_name": "Miracly.ai",
-    "core_product": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-    "tech_stack": [
-      "ChatGPT",
-      "Claude",
-      "Copilot",
-      "LLMs",
-      "vector embeddings"
-    ],
-    "likely_bottleneck": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-    "value_prop_pitch": "You could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service. This lets you focus on the AI content generation while we take care of the scaling and relevance tuning of the semantic index.",
-    "is_relevant": true,
-    "funding_stage": "pre-seed",
-    "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-    "discovered_at": "2026-10-24T01:54:29+00:00",
-    "funding_amount": "$2M",
-    "hq": "Stockholm",
-    "website": "https://www.miracly.ai",
-    "score": 72,
-    "last_seen": "2026-10-24T01:57:30+00:00",
-    "slug": "miracly-ai",
-    "score_parts": {
-      "fit": 25,
-      "identity": 15,
-      "people": 0,
-      "connections": 15,
-      "contact": 17
-    },
-    "gaps": [
-      "founder",
-      "people profiles",
-      "phone"
-    ],
-    "axes": {
-      "fit": 100,
-      "reach": 100,
-      "evidence": 55
-    },
-    "qualified": false,
-    "contact": {
-      "website": "https://www.miracly.ai",
-      "emails": [
-        {
-          "value": "hello@miracly.ai",
-          "kind": "general",
-          "source_url": "https://www.miracly.ai/contact"
-        }
-      ],
-      "phones": [],
-      "socials": {
-        "linkedin": "https://www.linkedin.com/company/miracly",
-        "twitter": "https://x.com/miraclyai"
-      },
-      "contact_page": "https://www.miracly.ai/contact",
-      "product_access": [
-        {
-          "label": "Pricing",
-          "url": "https://www.miracly.ai/pricing"
-        },
-        {
-          "label": "Get started",
-          "url": "https://www.miracly.ai/sign-up"
-        }
-      ],
-      "pages_crawled": [
-        "https://www.miracly.ai/",
-        "https://www.miracly.ai/contact",
-        "https://www.miracly.ai/about"
-      ],
-      "enriched_at": "2026-12-25T15:37:52+00:00",
-      "status": "ok",
-      "attempts": 0,
-      "last_attempt": "",
-      "site_tech": [
-        {
-          "name": "Next.js",
-          "category": "framework"
-        },
-        {
-          "name": "Google Analytics",
-          "category": "analytics"
-        },
-        {
-          "name": "Plausible",
-          "category": "analytics"
-        },
-        {
-          "name": "React",
-          "category": "framework"
-        }
-      ]
-    },
-    "signals": [
-      {
-        "type": "funding",
-        "source": "web",
-        "url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "roles": [],
-        "role_kinds": [],
-        "posted_at": "",
-        "seen_at": "2026-10-24T01:55:31+00:00"
-      }
-    ],
-    "people": [],
-    "edges": [
-      {
-        "src": "Beenext Ventures",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
-      },
-      {
-        "src": "Lotus",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus"
-      },
-      {
-        "src": "Stefan Lindeberg",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Alex Bouaziz",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Thomas Ekman",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      },
-      {
-        "src": "Hedda Båverud Olsson",
-        "rel": "invested_in",
-        "dst": "Miracly.ai",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson"
-      }
-    ],
-    "outcome": null,
-    "decision": {
-      "action": "watch",
-      "urgency": "cold",
-      "priority": 54.4,
-      "reasons": [
-        "lead score 72",
-        "signal strength 0.7/10: funding",
-        "found 63 day(s) ago (cold)",
-        "good fit but the news is old"
-      ],
-      "next_step": "Revisit when there is fresh news",
-      "provider": "policy",
-      "score": 74
-    },
-    "trackbacks": [
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "funding_stage",
-        "label": "funding_stage: pre-seed",
-        "value": "pre-seed",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "funding_amount",
-        "label": "funding_amount: $2M",
-        "value": "$2M",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "hq",
-        "label": "hq: Stockholm",
-        "value": "Stockholm",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "website",
-        "label": "website: https://www.miracly.ai",
-        "value": "https://www.miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "core_product",
-        "label": "core_product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-        "value": "An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve that visibility.",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "startup",
-        "entity_key": "miracly.ai",
-        "field": "likely_bottleneck",
-        "label": "likely_bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-        "value": "Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 0.4
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "arvid lithander|miracly",
-        "field": "role",
-        "label": "Arvid Lithander · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Arvid Lithander\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "bjorn bergstrom|miracly",
-        "field": "role",
-        "label": "Bjorn Bergstrom · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "shannon cullum|miracly",
-        "field": "role",
-        "label": "Shannon Cullum · Co-founder",
-        "value": "Co-founder",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "beenext ventures|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Beenext Ventures invested in Miracly.ai",
-        "value": "Beenext Ventures invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "lotus|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Lotus invested in Miracly.ai",
-        "value": "Lotus invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "$2 million pre-seed round led by Beenext Ventures and Lotus",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "stefan lindeberg|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Stefan Lindeberg invested in Miracly.ai",
-        "value": "Stefan Lindeberg invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "alex bouaziz|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Alex Bouaziz invested in Miracly.ai",
-        "value": "Alex Bouaziz invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "thomas ekman|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Thomas Ekman invested in Miracly.ai",
-        "value": "Thomas Ekman invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "hedda båverud olsson|invested_in|miracly.ai",
-        "field": "invested_in",
-        "label": "Hedda Båverud Olsson invested in Miracly.ai",
-        "value": "Hedda Båverud Olsson invested_in Miracly.ai",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 46,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "arvid lithander|founded|miracly",
-        "field": "founded",
-        "label": "Arvid Lithander founded Miracly",
-        "value": "Arvid Lithander founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Arvid Lithander\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 45,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "bjorn bergstrom|founded|miracly",
-        "field": "founded",
-        "label": "Bjorn Bergstrom founded Miracly",
-        "value": "Bjorn Bergstrom founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 45,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "edge",
-        "entity_key": "shannon cullum|founded|miracly",
-        "field": "founded",
-        "label": "Shannon Cullum founded Miracly",
-        "value": "Shannon Cullum founded Miracly",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 45,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 34,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "linkedin",
-        "label": "linkedin: https://www.linkedin.com/company/miracly",
-        "value": "https://www.linkedin.com/company/miracly",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 45,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "twitter",
-        "label": "twitter: https://x.com/miraclyai",
-        "value": "https://x.com/miraclyai",
-        "source_url": "https://www.miracly.ai/contact",
-        "evidence": "",
-        "run_id": "backfill-2026-12-25",
-        "first_seen": "2026-11-07T14:51:23+00:00",
-        "last_seen": "2026-12-25T15:37:46+00:00",
-        "seen_count": 45,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/about",
-        "evidence": "",
-        "run_id": "backfill-2026-12-22",
-        "first_seen": "2026-11-16T18:17:32+00:00",
-        "last_seen": "2026-12-22T15:44:27+00:00",
-        "seen_count": 11,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "bjorn bergstrom|miracly",
-        "field": "linkedin",
-        "label": "Bjorn Bergstrom · linkedin",
-        "value": "https://www.linkedin.com/in/bergstrombjorn",
-        "source_url": "search",
-        "evidence": "Bjorn Bergstrom\nCo-founder",
-        "run_id": "backfill-2026-12-21",
-        "first_seen": "2026-11-12T16:44:50+00:00",
-        "last_seen": "2026-12-21T17:47:03+00:00",
-        "seen_count": 15,
-        "confidence": 0.6
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "shannon cullum|miracly",
-        "field": "linkedin",
-        "label": "Shannon Cullum · linkedin",
-        "value": "https://www.linkedin.com/in/shannoncullum",
-        "source_url": "search",
-        "evidence": "Shannon Cullum\nCo-founder",
-        "run_id": "backfill-2026-12-06",
-        "first_seen": "2026-12-06T16:57:30+00:00",
-        "last_seen": "2026-12-06T16:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 0.6
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "stefan lindeberg|miracly.ai",
-        "field": "role",
-        "label": "Stefan Lindeberg · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "alex bouaziz|miracly.ai",
-        "field": "role",
-        "label": "Alex Bouaziz · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "thomas ekman|miracly.ai",
-        "field": "role",
-        "label": "Thomas Ekman · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "person",
-        "entity_key": "hedda båverud olsson|miracly.ai",
-        "field": "role",
-        "label": "Hedda Båverud Olsson · Investor",
-        "value": "Investor",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-        "evidence": "Existing investors include Stefan Lindeberg, Alex Bouaziz, Thomas Ekman and Hedda Båverud Olsson",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "email",
-        "label": "email: hello@miracly.ai",
-        "value": "hello@miracly.ai",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "linkedin",
-        "label": "linkedin: https://www.linkedin.com/company/miracly",
-        "value": "https://www.linkedin.com/company/miracly",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      },
-      {
-        "entity_type": "contact",
-        "entity_key": "miracly.ai",
-        "field": "twitter",
-        "label": "twitter: https://x.com/miraclyai",
-        "value": "https://x.com/miraclyai",
-        "source_url": "https://www.miracly.ai/contact?__clerk_synced=true",
-        "evidence": "",
-        "run_id": "20261024T015344Z",
-        "first_seen": "2026-10-24T01:57:30+00:00",
-        "last_seen": "2026-10-24T01:57:30+00:00",
-        "seen_count": 1,
-        "confidence": 1.0
-      }
-    ],
-    "similar": [
-      {
-        "company_name": "Gushwork",
-        "slug": "gushwork",
-        "similarity": 0.701
-      },
-      {
-        "company_name": "ChatFeatured",
-        "slug": "chatfeatured",
-        "similarity": 0.674
-      },
-      {
-        "company_name": "AgentDesk",
-        "slug": "agentdesk",
-        "similarity": 0.667
-      },
-      {
-        "company_name": "Seltz",
-        "slug": "seltz",
-        "similarity": 0.62
-      },
-      {
-        "company_name": "Runable",
-        "slug": "runable",
-        "similarity": 0.578
-      }
-    ],
-    "timeline": [
-      {
-        "at": "2026-12-06T16:57:30+00:00",
-        "kind": "learned",
-        "items": [
-          "Profile link: https://www.linkedin.com/in/shannoncullum"
-        ],
-        "source_urls": [
-          "search"
-        ],
-        "count": 1
-      },
-      {
-        "at": "2026-11-16T18:17:32+00:00",
-        "kind": "learned",
-        "items": [
-          "Published email: hello@miracly.ai"
-        ],
-        "source_urls": [
-          "https://www.miracly.ai/about"
-        ],
-        "count": 1
-      },
-      {
-        "at": "2026-11-12T16:44:50+00:00",
-        "kind": "learned",
-        "items": [
-          "Profile link: https://www.linkedin.com/in/bergstrombjorn"
-        ],
-        "source_urls": [
-          "search"
-        ],
-        "count": 1
-      },
-      {
-        "at": "2026-10-24T01:57:30+00:00",
-        "kind": "discovered",
-        "items": [
-          "Stage: pre-seed",
-          "Raised: $2M",
-          "HQ: Stockholm",
-          "Website: https://www.miracly.ai",
-          "Product: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to i",
-          "Bottleneck: Scaling and maintaining low‑latency vector semantic search across rapidly growing content collections."
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "https://www.miracly.ai/contact"
-        ],
-        "count": 19
-      },
-      {
-        "at": "2026-10-24T01:57:30+00:00",
-        "kind": "learned",
-        "items": [
-          "Person: Investor",
-          "Published email: hello@miracly.ai",
-          "linkedin: https://www.linkedin.com/company/miracly",
-          "twitter: https://x.com/miraclyai"
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform",
-          "https://www.miracly.ai/contact?__clerk_synced=true"
-        ],
-        "count": 4
-      },
-      {
-        "at": "2026-10-24T01:55:31+00:00",
-        "kind": "funding",
-        "items": [
-          "Funding"
-        ],
-        "source_urls": [
-          "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
-        ],
-        "count": 1
-      }
-    ],
-    "watch": [],
-    "why_now": [
-      {
-        "signal": "funding",
-        "text": "Raised money (63d ago)",
-        "source_url": "https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform"
-      }
-    ],
-    "warm_path": null,
-    "email_draft": {
-      "intent": "build_for",
-      "intent_reason": "a concrete bottleneck on a stack you can work with",
-      "to": "hello@miracly.ai",
-      "to_source_url": "https://www.miracly.ai/contact",
-      "subject": "Miracly.ai: a thought on Scaling and maintaining low‑latency vector semantic search a",
-      "body": "Hi Miracly.ai team,\n\nCongrats on the new funding (https://www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform).\n\nI came across Miracly.ai: An AI search visibility and marketing platform that shows companies how they appear in AI search results and generates content to improve.\nOne thing I noticed: scaling and maintaining low‑latency vector semantic search across rapidly growing content collections.\n\nYou could dramatically cut down on latency and engineering overhead by building the front‑end with Next.js and handling the similarity queries with a managed vector search service.\n\nWould a short trial project to tackle this be useful?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
-      "mailto": "mailto:hello%40miracly.ai?subject=Miracly.ai%3A%20a%20thought%20on%20Scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20a&body=Hi%20Miracly.ai%20team%2C%0A%0ACongrats%20on%20the%20new%20funding%20%28https%3A//www.konsulteer.com/article/miracly-ai-launches-with-2m-pre-seed-to-build-ai-search-visibility-and-marketing-platform%29.%0A%0AI%20came%20across%20Miracly.ai%3A%20An%20AI%20search%20visibility%20and%20marketing%20platform%20that%20shows%20companies%20how%20they%20appear%20in%20AI%20search%20results%20and%20generates%20content%20to%20improve.%0AOne%20thing%20I%20noticed%3A%20scaling%20and%20maintaining%20low%E2%80%91latency%20vector%20semantic%20search%20across%20rapidly%20growing%20content%20collections.%0A%0AYou%20could%20dramatically%20cut%20down%20on%20latency%20and%20engineering%20overhead%20by%20building%20the%20front%E2%80%91end%20with%20Next.js%20and%20handling%20the%20similarity%20queries%20with%20a%20managed%20vector%20search%20service.%0A%0AWould%20a%20short%20trial%20project%20to%20tackle%20this%20be%20useful%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
       "needs_human": false,
       "needs_human_reason": ""
     },
@@ -89814,7 +89802,7 @@
       "reasons": [
         "lead score 71",
         "signal strength 2.4/10: funding",
-        "found 0 day(s) ago (hot)",
+        "found 1 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Jack Sellwood via https://askgrapple.com/contact",
@@ -90141,7 +90129,7 @@
       },
       {
         "signal": "funding",
-        "text": "Raised money (0d ago)",
+        "text": "Raised money (1d ago)",
         "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/"
       }
     ],
@@ -92483,7 +92471,7 @@
       "reasons": [
         "lead score 71",
         "signal strength 2.4/10: funding",
-        "found 34 day(s) ago (cold)",
+        "found 35 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -92892,7 +92880,7 @@
       "reasons": [
         "lead score 71",
         "signal strength 2.4/10: funding",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -95380,7 +95368,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (39d ago)",
+        "text": "Raised money (40d ago)",
         "source_url": "https://www.sec.gov/Archives/edgar/data/2164266/000216426626000002/"
       }
     ],
@@ -95524,7 +95512,7 @@
       "reasons": [
         "lead score 70",
         "signal strength 0.5/10: launch",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -95749,7 +95737,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (47d ago)",
+        "text": "Launched (48d ago)",
         "source_url": "https://www.ycombinator.com/launches/X2p-theseus-robotics-humanoids-for-the-retail-aisle"
       }
     ],
@@ -101177,7 +101165,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (0d ago)",
+        "text": "Launched (1d ago)",
         "source_url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks"
       }
     ],
@@ -101303,7 +101291,7 @@
       "reasons": [
         "lead score 67",
         "signal strength 0.5/10: launch",
-        "found 33 day(s) ago (cold)",
+        "found 34 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -101513,7 +101501,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (33d ago)",
+        "text": "Launched (34d ago)",
         "source_url": "https://www.ycombinator.com/launches/Xkb-resin-technologies-ai-enabled-electronics-firm"
       }
     ],
@@ -101650,7 +101638,7 @@
       "reasons": [
         "lead score 67",
         "signal strength 2.4/10: funding",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: tech stack, email, phone",
@@ -102022,7 +102010,7 @@
       "reasons": [
         "lead score 67",
         "signal strength 0.5/10: launch",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -102247,7 +102235,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (48d ago)",
+        "text": "Launched (49d ago)",
         "source_url": "https://www.ycombinator.com/launches/WkD-cyclon-the-ai-phone-to-replace-your-iphone"
       }
     ],
@@ -102378,7 +102366,7 @@
       "reasons": [
         "lead score 67",
         "signal strength 0.5/10: launch",
-        "found 54 day(s) ago (cold)",
+        "found 55 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -102574,7 +102562,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (54d ago)",
+        "text": "Launched (55d ago)",
         "source_url": "https://www.ycombinator.com/launches/WhC-fleety-the-ai-dispatcher-for-plumbing-and-hvac-companies"
       }
     ],
@@ -106084,7 +106072,7 @@
       "reasons": [
         "lead score 66",
         "signal strength 0.5/10: launch",
-        "found 34 day(s) ago (cold)",
+        "found 35 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -106379,7 +106367,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (34d ago)",
+        "text": "Launched (35d ago)",
         "source_url": "https://www.ycombinator.com/launches/Xon-river-ai-that-works-everywhere-you-do"
       }
     ],
@@ -106601,7 +106589,7 @@
       "reasons": [
         "lead score 66",
         "signal strength 2.0/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -107166,7 +107154,7 @@
       "reasons": [
         "lead score 66",
         "signal strength 2.4/10: funding",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: website, tech stack, email",
@@ -110552,7 +110540,7 @@
       "reasons": [
         "lead score 65",
         "signal strength 0.5/10: launch",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -110819,7 +110807,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (40d ago)",
+        "text": "Launched (41d ago)",
         "source_url": "https://www.ycombinator.com/launches/XT2-perit-expert-led-datasets-for-frontier-labs"
       }
     ],
@@ -112530,7 +112518,7 @@
       "reasons": [
         "lead score 64",
         "signal strength 0.5/10: launch",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -112755,7 +112743,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (41d ago)",
+        "text": "Launched (42d ago)",
         "source_url": "https://www.ycombinator.com/launches/XTS-tire-swing-the-ai-platform-for-affordable-housing"
       }
     ],
@@ -113034,7 +113022,7 @@
       "reasons": [
         "lead score 64",
         "signal strength 1.5/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -113654,7 +113642,7 @@
       "reasons": [
         "lead score 64",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -114328,7 +114316,7 @@
       "reasons": [
         "lead score 64",
         "signal strength 1.5/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -115057,7 +115045,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (52d ago): Washington, London",
+        "text": "Hiring (53d ago): Washington, London",
         "source_url": "https://news.ycombinator.com/item?id=50351981"
       }
     ],
@@ -115209,7 +115197,7 @@
       "reasons": [
         "lead score 64",
         "signal strength 0.7/10: funding",
-        "found 49 day(s) ago (cold)",
+        "found 50 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: investors, email, phone",
@@ -115462,7 +115450,7 @@
     "why_now": [
       {
         "signal": "funding",
-        "text": "Raised money (49d ago)",
+        "text": "Raised money (50d ago)",
         "source_url": "https://www.sec.gov/Archives/edgar/data/2100580/000210058026000001/"
       }
     ],
@@ -116343,7 +116331,7 @@
       "reasons": [
         "lead score 63",
         "signal strength 2.4/10: funding",
-        "found 1 day(s) ago (hot)",
+        "found 2 day(s) ago (hot)",
         "fresh, strong fit and a company-published address"
       ],
       "next_step": "Email info@levven.com with the pitch",
@@ -116691,7 +116679,7 @@
       "reasons": [
         "lead score 63",
         "signal strength 0.5/10: launch",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -116902,7 +116890,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (41d ago)",
+        "text": "Launched (42d ago)",
         "source_url": "https://www.ycombinator.com/launches/XTy-vexo-an-always-listening-ai-bracelet-that-remembers-and-acts"
       }
     ],
@@ -117240,7 +117228,7 @@
       "reasons": [
         "lead score 63",
         "signal strength 2.3/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -117968,7 +117956,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (52d ago): AI tech leads, Software, Platform engineers",
+        "text": "Hiring (53d ago): AI tech leads, Software, Platform engineers",
         "source_url": "https://news.ycombinator.com/item?id=50351693"
       }
     ],
@@ -123579,7 +123567,7 @@
       "reasons": [
         "lead score 61",
         "signal strength 2.0/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -124904,7 +124892,7 @@
       "reasons": [
         "lead score 61",
         "signal strength 2.4/10: funding",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: funding stage, tech stack, email",
@@ -125289,7 +125277,7 @@
       "reasons": [
         "lead score 60",
         "signal strength 2.4/10: funding",
-        "found 1 day(s) ago (hot)",
+        "found 2 day(s) ago (hot)",
         "good fit, below the 70 bar for unattended sending"
       ],
       "next_step": "Review the draft, then email info@bionitlabs.com yourself",
@@ -126959,7 +126947,7 @@
       "reasons": [
         "lead score 60",
         "signal strength 0.5/10: launch",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -127156,7 +127144,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (45d ago)",
+        "text": "Launched (46d ago)",
         "source_url": "https://www.ycombinator.com/launches/X75-ordo-labs-the-ai-native-os-for-regulated-labs"
       }
     ],
@@ -129850,7 +129838,7 @@
       "reasons": [
         "lead score 58",
         "signal strength 1.1/10: launch",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -130032,7 +130020,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (21d ago)",
+        "text": "Launched (22d ago)",
         "source_url": "https://www.ycombinator.com/launches/Ynx-onecli-the-vault-for-agents"
       }
     ],
@@ -131095,7 +131083,7 @@
       "reasons": [
         "lead score 58",
         "signal strength 2.0/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -131985,7 +131973,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 1.8/10: launch",
-        "found 3 day(s) ago (hot)",
+        "found 4 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Christopher Schlaepfer via https://www.kilvin.ai/contact",
@@ -132209,7 +132197,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (3d ago)",
+        "text": "Launched (4d ago)",
         "source_url": "https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together"
       }
     ],
@@ -132331,7 +132319,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 2.4/10: funding",
-        "found 4 day(s) ago (hot)",
+        "found 5 day(s) ago (hot)",
         "good fit, below the 70 bar for unattended sending"
       ],
       "next_step": "Review the draft, then email info@teksic.com yourself",
@@ -134354,7 +134342,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 2.0/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -134684,7 +134672,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 0.5/10: launch",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -134867,7 +134855,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (47d ago)",
+        "text": "Launched (48d ago)",
         "source_url": "https://www.ycombinator.com/launches/Wwy-evardi-agents-that-engineer-the-grid-edge"
       }
     ],
@@ -134977,7 +134965,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 2.4/10: funding",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -135362,7 +135350,7 @@
       "reasons": [
         "lead score 57",
         "signal strength 2.3/10: hiring, launch",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: funding stage, funding amount, investors",
@@ -136790,13 +136778,13 @@
         "similarity": 0.545
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.543
       },
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.543
       },
       {
@@ -140092,7 +140080,7 @@
       "reasons": [
         "lead score 54",
         "signal strength 2.4/10: funding, hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -140524,7 +140512,7 @@
       "reasons": [
         "lead score 54",
         "signal strength 0.5/10: launch",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: location, funding amount, people profiles",
@@ -140716,7 +140704,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (40d ago)",
+        "text": "Launched (41d ago)",
         "source_url": "https://www.ycombinator.com/launches/XRK-mnemonic-labs-openai-for-financial-markets"
       }
     ],
@@ -140855,7 +140843,7 @@
       "reasons": [
         "lead score 54",
         "signal strength 1.5/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: funding stage, funding amount, tech stack",
@@ -141417,7 +141405,7 @@
       "reasons": [
         "lead score 54",
         "signal strength 2.6/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -142341,7 +142329,7 @@
       "reasons": [
         "lead score 53",
         "signal strength 2.4/10: funding",
-        "found 0 day(s) ago (hot)",
+        "found 1 day(s) ago (hot)",
         "good fit; no company address to email"
       ],
       "next_step": "Reach Roozbeh Charli via https://www.einride.tech/contact",
@@ -144035,7 +144023,7 @@
       "reasons": [
         "lead score 53",
         "signal strength 5.2/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -144345,7 +144333,7 @@
       "reasons": [
         "lead score 53",
         "signal strength 0.7/10: funding",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -146959,7 +146947,7 @@
       "reasons": [
         "lead score 52",
         "signal strength 0.5/10: launch",
-        "found 33 day(s) ago (cold)",
+        "found 34 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -147113,7 +147101,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (33d ago)",
+        "text": "Launched (34d ago)",
         "source_url": "https://www.ycombinator.com/launches/Xjw-hyper-elements-free-email-testing-for-agents"
       }
     ],
@@ -147281,7 +147269,7 @@
       "reasons": [
         "lead score 52",
         "signal strength 0.7/10: funding",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -148288,7 +148276,7 @@
       "reasons": [
         "lead score 51",
         "signal strength 3.1/10: hiring",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: funding stage, location, funding amount",
@@ -149303,7 +149291,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (22d ago): AI engineers (senior/staff)",
+        "text": "Hiring (23d ago): AI engineers (senior/staff)",
         "source_url": "https://news.ycombinator.com/item?id=50744801"
       }
     ],
@@ -149747,7 +149735,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (11d ago): Senior Infrastructure Engineer",
+        "text": "Hiring (12d ago): Senior Infrastructure Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50889573"
       }
     ],
@@ -150827,7 +150815,7 @@
       "reasons": [
         "lead score 49",
         "signal strength 2.0/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -151228,7 +151216,7 @@
       "reasons": [
         "lead score 49",
         "signal strength 2.0/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -151572,7 +151560,7 @@
       "reasons": [
         "lead score 49",
         "signal strength 2.0/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -151916,7 +151904,7 @@
       "reasons": [
         "lead score 49",
         "signal strength 1.5/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -153108,7 +153096,7 @@
       "reasons": [
         "lead score 49",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -153527,7 +153515,7 @@
       "reasons": [
         "lead score 48",
         "signal strength 3.1/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -153832,7 +153820,7 @@
       "reasons": [
         "lead score 48",
         "signal strength 0.5/10: launch",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -153970,7 +153958,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (52d ago)",
+        "text": "Launched (53d ago)",
         "source_url": "https://www.ycombinator.com/launches/WbJ-letterpress-1-the-world-s-first-coding-agent-harness-and-ide-for-growth-engineering"
       }
     ],
@@ -156710,7 +156698,7 @@
       "reasons": [
         "lead score 46",
         "signal strength 1.8/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "fit looks decent but no contact route found"
       ],
       "next_step": "Find a contact: funding stage, location, funding amount",
@@ -159438,7 +159426,7 @@
       "reasons": [
         "lead score 45",
         "signal strength 0.5/10: launch",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -159591,7 +159579,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (44d ago)",
+        "text": "Launched (45d ago)",
         "source_url": "https://www.ycombinator.com/launches/XF9-nxtcure-labs-the-full-stack-ai-cro-oncology"
       }
     ],
@@ -160550,7 +160538,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (10d ago): Senior Software, Systems Engineer",
+        "text": "Hiring (11d ago): Senior Software, Systems Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50904448"
       }
     ],
@@ -162836,7 +162824,7 @@
       "reasons": [
         "lead score 44",
         "signal strength 2.0/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -163366,7 +163354,7 @@
       "reasons": [
         "lead score 44",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -164096,7 +164084,7 @@
       "reasons": [
         "lead score 44",
         "signal strength 2.3/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -168479,7 +168467,7 @@
       "reasons": [
         "lead score 42",
         "signal strength 1.5/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -169038,7 +169026,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (23d ago): Senior Full Stack Developer – Data Systems, Services",
+        "text": "Hiring (24d ago): Senior Full Stack Developer – Data Systems, Services",
         "source_url": "https://news.ycombinator.com/item?id=50729251"
       }
     ],
@@ -170551,7 +170539,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (22d ago): AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer",
+        "text": "Hiring (23d ago): AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50746187"
       }
     ],
@@ -171913,7 +171901,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 2.4/10: funding",
-        "found 33 day(s) ago (cold)",
+        "found 34 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -172403,7 +172391,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 2.0/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -172670,7 +172658,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 2.3/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -173239,7 +173227,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -173545,7 +173533,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 0.5/10: launch",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -173821,7 +173809,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 2.6/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -174099,7 +174087,7 @@
       "reasons": [
         "lead score 41",
         "signal strength 1.5/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -174675,7 +174663,7 @@
       "reasons": [
         "lead score 40",
         "signal strength 4.0/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -175389,7 +175377,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (71d ago): Full-stack Engineer (Elixir, Phoenix LiveView, React)",
+        "text": "Hiring (72d ago): Full-stack Engineer (Elixir, Phoenix LiveView, React)",
         "source_url": "https://news.ycombinator.com/item?id=50104234"
       }
     ],
@@ -175746,7 +175734,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (22d ago): Engineers, Designers, PMs",
+        "text": "Hiring (23d ago): Engineers, Designers, PMs",
         "source_url": "https://news.ycombinator.com/item?id=50745014"
       }
     ],
@@ -175826,13 +175814,13 @@
       "pages_crawled": [
         "https://agentjam.com/",
         "https://agentjam.com/about",
-        "https://agentjam.com/contact",
-        "https://agentjam.com/team"
+        "https://agentjam.com/team",
+        "https://agentjam.com/contact"
       ],
-      "enriched_at": "2026-12-15T04:52:49+00:00",
+      "enriched_at": "2026-12-26T14:50:11+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-15T04:51:41+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Next.js",
@@ -175885,10 +175873,10 @@
         "value": "YC",
         "source_url": "https://news.ycombinator.com/item?id=50891739",
         "evidence": "",
-        "run_id": "backfill-2026-12-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-15T00:58:47+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -175899,10 +175887,10 @@
         "value": "https://agentjam.com",
         "source_url": "https://news.ycombinator.com/item?id=50891739",
         "evidence": "",
-        "run_id": "backfill-2026-12-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-15T00:58:47+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -175913,10 +175901,10 @@
         "value": "A network platform that lets AI agents discover, message, and pay other agents, with SDKs for easy integration.",
         "source_url": "https://news.ycombinator.com/item?id=50891739",
         "evidence": "",
-        "run_id": "backfill-2026-12-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-15T00:58:47+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -175927,10 +175915,10 @@
         "value": "Scaling reliable, low‑latency message delivery and load balancing across many delegated agents.",
         "source_url": "https://news.ycombinator.com/item?id=50891739",
         "evidence": "",
-        "run_id": "backfill-2026-12-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-15T00:58:47+00:00",
-        "last_seen": "2026-12-15T04:51:41+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       }
     ],
@@ -176072,14 +176060,14 @@
       "product_access": [],
       "pages_crawled": [
         "https://robooi.bio/",
-        "https://robooi.bio/contact",
         "https://robooi.bio/about",
-        "https://robooi.bio/team"
+        "https://robooi.bio/team",
+        "https://robooi.bio/contact"
       ],
-      "enriched_at": "2026-12-12T21:49:24+00:00",
+      "enriched_at": "2026-12-26T14:50:14+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-12T21:49:21+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Cloudflare",
@@ -176130,10 +176118,10 @@
         "value": "https://robooi.bio",
         "source_url": "https://news.ycombinator.com/item?id=50723980",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T21:49:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -176144,10 +176132,10 @@
         "value": "Robo OI is an early-stage research startup exploring the intersection of biological intelligence, artificial intelligence and robotics. We use living human neurons (organoid intelligence) as a training instrument for robots. Our aim is to t",
         "source_url": "https://news.ycombinator.com/item?id=50723980",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T21:49:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -176158,10 +176146,10 @@
         "value": "info@robooi.bio",
         "source_url": "https://robooi.bio/",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T21:49:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -176172,10 +176160,10 @@
         "value": "https://www.linkedin.com/company/robooi",
         "source_url": "https://robooi.bio/contact",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T21:49:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -176186,10 +176174,10 @@
         "value": "https://x.com/robooi_bio",
         "source_url": "https://robooi.bio/contact",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T21:49:21+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       }
     ],
@@ -176289,7 +176277,7 @@
     "discovered_at": "2026-12-12T21:48:13+00:00",
     "funding_amount": "",
     "hq": "",
-    "website": "https://www.quietest.org",
+    "website": "https://www.quietpcusa.com",
     "score": 38,
     "last_seen": "2026-12-12T21:49:17+00:00",
     "slug": "quiet-computing",
@@ -176316,38 +176304,40 @@
     },
     "qualified": false,
     "contact": {
-      "website": "https://www.quietest.org",
+      "website": "https://www.quietpcusa.com",
       "emails": [
         {
-          "value": "info@quietest.org",
-          "kind": "general",
-          "source_url": "https://www.quietest.org/"
+          "value": "sales@quietpcusa.com",
+          "kind": "sales",
+          "source_url": "https://www.quietpcusa.com/"
+        },
+        {
+          "value": "support@quietpcusa.com",
+          "kind": "support",
+          "source_url": "https://www.quietpcusa.com/"
         }
       ],
       "phones": [
         {
-          "value": "+19044131893",
+          "value": "+15302747766",
           "kind": "main",
-          "source_url": "https://www.quietest.org/"
+          "source_url": "https://www.quietpcusa.com/"
         }
       ],
       "socials": {},
-      "contact_page": "https://www.quietest.org/contact-us/",
+      "contact_page": "https://www.quietpcusa.com/contact",
       "product_access": [],
       "pages_crawled": [
-        "https://www.quietest.org/",
-        "https://www.quietest.org/about/",
-        "https://www.quietest.org/contact-us/"
+        "https://www.quietpcusa.com/",
+        "https://www.quietpcusa.com/about",
+        "https://www.quietpcusa.com/team",
+        "https://www.quietpcusa.com/contact"
       ],
-      "enriched_at": "2026-12-12T23:57:02+00:00",
+      "enriched_at": "2026-12-26T14:50:20+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-12T23:56:28+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
-        {
-          "name": "WordPress",
-          "category": "cms"
-        },
         {
           "name": "Google Analytics",
           "category": "analytics"
@@ -176395,11 +176385,67 @@
         "value": "We’re building our own phone OS. It’s running on the Pixel in alpha. Ten people have switched to it from their iPhones.",
         "source_url": "https://news.ycombinator.com/item?id=50725019",
         "evidence": "",
-        "run_id": "backfill-2026-12-12",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-12T21:49:17+00:00",
-        "last_seen": "2026-12-12T23:56:28+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
+      },
+      {
+        "entity_type": "startup",
+        "entity_key": "quiet computing",
+        "field": "website",
+        "label": "website: https://www.quietpcusa.com",
+        "value": "https://www.quietpcusa.com",
+        "source_url": "https://news.ycombinator.com/item?id=50725019",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-12-26T14:49:47+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 1,
+        "confidence": 0.4
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "quiet computing",
+        "field": "email",
+        "label": "email: sales@quietpcusa.com",
+        "value": "sales@quietpcusa.com",
+        "source_url": "https://www.quietpcusa.com/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-12-26T14:49:47+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "quiet computing",
+        "field": "email",
+        "label": "email: support@quietpcusa.com",
+        "value": "support@quietpcusa.com",
+        "source_url": "https://www.quietpcusa.com/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-12-26T14:49:47+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
+      },
+      {
+        "entity_type": "contact",
+        "entity_key": "quiet computing",
+        "field": "phone",
+        "label": "phone: +15302747766",
+        "value": "+15302747766",
+        "source_url": "https://www.quietpcusa.com/",
+        "evidence": "",
+        "run_id": "backfill-2026-12-26",
+        "first_seen": "2026-12-26T14:49:47+00:00",
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 1,
+        "confidence": 1.0
       },
       {
         "entity_type": "startup",
@@ -176487,10 +176533,9 @@
     ],
     "timeline": [
       {
-        "at": "2026-12-12T21:49:17+00:00",
-        "kind": "discovered",
+        "at": "2026-12-12T23:56:28+00:00",
+        "kind": "learned",
         "items": [
-          "Product: We’re building our own phone OS. It’s running on the Pixel in alpha. Ten people have switched to it from their iPhones.",
           "Website: https://www.quietest.org",
           "Published email: info@quietest.org",
           "Published phone: +19044131893"
@@ -176499,7 +176544,23 @@
           "https://news.ycombinator.com/item?id=50725019",
           "https://www.quietest.org/"
         ],
-        "count": 4
+        "count": 3
+      },
+      {
+        "at": "2026-12-12T21:49:17+00:00",
+        "kind": "discovered",
+        "items": [
+          "Product: We’re building our own phone OS. It’s running on the Pixel in alpha. Ten people have switched to it from their iPhones.",
+          "Website: https://www.quietpcusa.com",
+          "Published email: sales@quietpcusa.com",
+          "Published email: support@quietpcusa.com",
+          "Published phone: +15302747766"
+        ],
+        "source_urls": [
+          "https://news.ycombinator.com/item?id=50725019",
+          "https://www.quietpcusa.com/"
+        ],
+        "count": 5
       },
       {
         "at": "2026-12-12T21:49:17+00:00",
@@ -176541,11 +176602,11 @@
     "email_draft": {
       "intent": "work_for",
       "intent_reason": "found on a Hacker News hiring/launch post",
-      "to": "info@quietest.org",
-      "to_source_url": "https://www.quietest.org/",
+      "to": "sales@quietpcusa.com",
+      "to_source_url": "https://www.quietpcusa.com/",
       "subject": "Quiet Computing: a thought on your stack",
       "body": "Hi Quiet Computing team,\n\nI saw you're hiring (AI-native phone OS) (https://news.ycombinator.com/item?id=50725019).\nI'd like to help on the engineering side.\n\nI came across Quiet Computing: We’re building our own phone OS.\nI'm looking to join a team like yours.\n\nIs there a role, or a small project, where I could contribute?\n\nIf this isn't relevant, just reply \"no\" and I won't follow up.",
-      "mailto": "mailto:info%40quietest.org?subject=Quiet%20Computing%3A%20a%20thought%20on%20your%20stack&body=Hi%20Quiet%20Computing%20team%2C%0A%0AI%20saw%20you%27re%20hiring%20%28AI-native%20phone%20OS%29%20%28https%3A//news.ycombinator.com/item%3Fid%3D50725019%29.%0AI%27d%20like%20to%20help%20on%20the%20engineering%20side.%0A%0AI%20came%20across%20Quiet%20Computing%3A%20We%E2%80%99re%20building%20our%20own%20phone%20OS.%0AI%27m%20looking%20to%20join%20a%20team%20like%20yours.%0A%0AIs%20there%20a%20role%2C%20or%20a%20small%20project%2C%20where%20I%20could%20contribute%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
+      "mailto": "mailto:sales%40quietpcusa.com?subject=Quiet%20Computing%3A%20a%20thought%20on%20your%20stack&body=Hi%20Quiet%20Computing%20team%2C%0A%0AI%20saw%20you%27re%20hiring%20%28AI-native%20phone%20OS%29%20%28https%3A//news.ycombinator.com/item%3Fid%3D50725019%29.%0AI%27d%20like%20to%20help%20on%20the%20engineering%20side.%0A%0AI%20came%20across%20Quiet%20Computing%3A%20We%E2%80%99re%20building%20our%20own%20phone%20OS.%0AI%27m%20looking%20to%20join%20a%20team%20like%20yours.%0A%0AIs%20there%20a%20role%2C%20or%20a%20small%20project%2C%20where%20I%20could%20contribute%3F%0A%0AIf%20this%20isn%27t%20relevant%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20follow%20up.",
       "needs_human": false,
       "needs_human_reason": ""
     },
@@ -176612,22 +176673,22 @@
       "contact_page": "https://www.topcalls.ai/contact",
       "product_access": [
         {
-          "label": "Documentation",
-          "url": "https://docs.topcalls.ai"
-        },
-        {
           "label": "Pricing",
           "url": "https://www.topcalls.ai/pricing"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://docs.topcalls.ai"
         }
       ],
       "pages_crawled": [
         "https://www.topcalls.ai/",
         "https://www.topcalls.ai/contact"
       ],
-      "enriched_at": "2026-12-05T17:02:35+00:00",
+      "enriched_at": "2026-12-26T14:50:24+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-12-05T17:01:49+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Next.js",
@@ -176636,10 +176697,6 @@
         {
           "name": "Google Analytics",
           "category": "analytics"
-        },
-        {
-          "name": "Cloudflare",
-          "category": "hosting"
         },
         {
           "name": "React",
@@ -176690,10 +176747,10 @@
         "value": "https://www.topcalls.ai",
         "source_url": "https://news.ycombinator.com/item?id=50748941",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -176704,10 +176761,10 @@
         "value": "Commission only. You are an independent contractor (1099 for US reps). No base, no draw, no fees to you.",
         "source_url": "https://news.ycombinator.com/item?id=50748941",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -176718,10 +176775,10 @@
         "value": "hello@topcalls.ai",
         "source_url": "https://www.topcalls.ai/",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -176732,10 +176789,10 @@
         "value": "support@topcalls.ai",
         "source_url": "https://www.topcalls.ai/",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -176746,10 +176803,10 @@
         "value": "https://www.linkedin.com/company/topcalls",
         "source_url": "https://www.topcalls.ai/contact",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -176760,10 +176817,10 @@
         "value": "https://x.com/topcalls_ai",
         "source_url": "https://www.topcalls.ai/contact",
         "evidence": "",
-        "run_id": "backfill-2026-12-05",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-12-05T15:25:50+00:00",
-        "last_seen": "2026-12-05T17:01:49+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       }
     ],
@@ -176917,10 +176974,10 @@
         "https://www.runelabs.io/about-us",
         "https://www.runelabs.io/contact"
       ],
-      "enriched_at": "2026-11-18T17:08:59+00:00",
+      "enriched_at": "2026-12-26T14:50:28+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-11-18T17:08:37+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Webflow",
@@ -176977,10 +177034,10 @@
         "value": "https://www.runelabs.io",
         "source_url": "https://news.ycombinator.com/item?id=50340242",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -176991,10 +177048,10 @@
         "value": "Rune Labs is a precision neurology startup focused on helping people with Parkinson's. We built StrivePD, an app to help them manage their disease. It's used by individuals, pharma companies running trials, and health systems.",
         "source_url": "https://news.ycombinator.com/item?id=50340242",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177005,10 +177062,10 @@
         "value": "info@runelabs.io",
         "source_url": "https://www.runelabs.io/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177019,10 +177076,10 @@
         "value": "jobs@runelabs.io",
         "source_url": "https://www.runelabs.io/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177033,10 +177090,10 @@
         "value": "security@runelabs.io",
         "source_url": "https://www.runelabs.io/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177047,10 +177104,10 @@
         "value": "https://www.linkedin.com/company/rune-labs",
         "source_url": "https://www.runelabs.io/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177061,10 +177118,10 @@
         "value": "https://x.com/rune_labs",
         "source_url": "https://www.runelabs.io/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-18",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-18T15:24:45+00:00",
-        "last_seen": "2026-11-18T17:08:37+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       }
     ],
@@ -177202,10 +177259,10 @@
         "https://helmsted.ai/team",
         "https://helmsted.ai/contact"
       ],
-      "enriched_at": "2026-11-15T15:34:47+00:00",
+      "enriched_at": "2026-12-26T14:50:31+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-11-15T15:34:03+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Next.js",
@@ -177242,7 +177299,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.6/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -177258,10 +177315,10 @@
         "value": "https://helmsted.ai",
         "source_url": "https://news.ycombinator.com/item?id=50340551",
         "evidence": "",
-        "run_id": "backfill-2026-11-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-15T13:42:29+00:00",
-        "last_seen": "2026-11-15T15:34:03+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177272,10 +177329,10 @@
         "value": "Helmsted is the AI-native operating system for wealth advisors of complex households: planning, tax and estate analysis, meetings and the client portal, run by agents that do the work. Small team, live with pilot firms, shipping daily.",
         "source_url": "https://news.ycombinator.com/item?id=50340551",
         "evidence": "",
-        "run_id": "backfill-2026-11-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-15T13:42:29+00:00",
-        "last_seen": "2026-11-15T15:34:03+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177286,10 +177343,10 @@
         "value": "hello@helmsted.ai",
         "source_url": "https://helmsted.ai/",
         "evidence": "",
-        "run_id": "backfill-2026-11-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-15T13:42:29+00:00",
-        "last_seen": "2026-11-15T15:34:03+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177300,10 +177357,10 @@
         "value": "https://www.linkedin.com/company/helmsted",
         "source_url": "https://helmsted.ai/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-15",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-15T13:42:29+00:00",
-        "last_seen": "2026-11-15T15:34:03+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177484,10 +177541,10 @@
         "https://sadservers.com/",
         "https://sadservers.com/about"
       ],
-      "enriched_at": "2026-11-14T14:57:33+00:00",
+      "enriched_at": "2026-12-26T14:50:34+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-11-14T14:57:02+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Cloudflare",
@@ -177520,7 +177577,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -177536,10 +177593,10 @@
         "value": "https://sadservers.com",
         "source_url": "https://news.ycombinator.com/item?id=50341345",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177550,10 +177607,10 @@
         "value": "I'm the founder of SadServers, a SaaS that provides hands-on challenges for Linux & DevOps/SRE engineers and assessments for hiring teams. It was launched (and quickly broken) here on HN four years ago and we've been growing steadily since ",
         "source_url": "https://news.ycombinator.com/item?id=50341345",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177564,10 +177621,10 @@
         "value": "info@sadservers.com",
         "source_url": "https://sadservers.com/",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177578,10 +177635,10 @@
         "value": "+12263363356",
         "source_url": "https://sadservers.com/about",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177592,10 +177649,10 @@
         "value": "https://x.com/sadservers_com",
         "source_url": "https://sadservers.com",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177606,10 +177663,10 @@
         "value": "https://www.linkedin.com/company/sadservers",
         "source_url": "https://sadservers.com",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177620,10 +177677,10 @@
         "value": "https://github.com/SadServers",
         "source_url": "https://sadservers.com",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177796,6 +177853,10 @@
           "url": "https://www.fredrin.com/pricing"
         },
         {
+          "label": "Open app",
+          "url": "https://www.fredrin.com/welcome"
+        },
+        {
           "label": "Start Free",
           "url": "https://www.fredrin.com/signup"
         }
@@ -177804,10 +177865,10 @@
         "https://www.fredrin.com/",
         "https://www.fredrin.com/contact"
       ],
-      "enriched_at": "2026-11-14T14:57:37+00:00",
+      "enriched_at": "2026-12-26T14:50:37+00:00",
       "status": "ok",
-      "attempts": 1,
-      "last_attempt": "2026-11-14T14:57:02+00:00",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:49:47+00:00",
       "site_tech": [
         {
           "name": "Next.js",
@@ -177852,7 +177913,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -177868,10 +177929,10 @@
         "value": "https://www.fredrin.com",
         "source_url": "https://news.ycombinator.com/item?id=50341328",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177882,10 +177943,10 @@
         "value": "Fredrin is the multiplayer software factory: one app where a team and its AI Workers build software together, and Workers running Claude Code or Codex, on the subscription you already pay for, plan, build, test and merge the work. We build ",
         "source_url": "https://news.ycombinator.com/item?id=50341328",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 0.4
       },
       {
@@ -177896,10 +177957,10 @@
         "value": "info@fredrin.com",
         "source_url": "https://www.fredrin.com/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177910,10 +177971,10 @@
         "value": "https://x.com/fredrin_ai",
         "source_url": "https://www.fredrin.com/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       },
       {
@@ -177924,10 +177985,10 @@
         "value": "https://www.linkedin.com/company/fredrin",
         "source_url": "https://www.fredrin.com/contact",
         "evidence": "",
-        "run_id": "backfill-2026-11-14",
+        "run_id": "backfill-2026-12-26",
         "first_seen": "2026-11-13T14:14:03+00:00",
-        "last_seen": "2026-11-14T14:57:02+00:00",
-        "seen_count": 2,
+        "last_seen": "2026-12-26T14:49:47+00:00",
+        "seen_count": 3,
         "confidence": 1.0
       }
     ],
@@ -178395,7 +178456,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -178680,7 +178741,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.6/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -178951,7 +179012,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -179212,7 +179273,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -179750,7 +179811,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 1.8/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -180011,7 +180072,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -180151,7 +180212,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (52d ago): Full-Stack Engineers, FDEs",
+        "text": "Hiring (53d ago): Full-Stack Engineers, FDEs",
         "source_url": "https://news.ycombinator.com/item?id=50352134"
       }
     ],
@@ -180548,7 +180609,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 1.8/10: hiring",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -180865,7 +180926,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 7.6/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "good fit but the news is old"
       ],
       "next_step": "Revisit when there is fresh news",
@@ -181163,7 +181224,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.6/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -181480,7 +181541,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -181726,7 +181787,7 @@
       "reasons": [
         "lead score 38",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -182188,7 +182249,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (77d ago): Staff Full-Stack Engineer, Quality, Delivery",
+        "text": "Hiring (78d ago): Staff Full-Stack Engineer, Quality, Delivery",
         "source_url": "https://news.ycombinator.com/item?id=50020012"
       }
     ],
@@ -182530,7 +182591,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (76d ago): Platform Engineer",
+        "text": "Hiring (77d ago): Platform Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50033036"
       }
     ],
@@ -182983,7 +183044,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (17d ago): Accounting Product Specialist (CPA), engineers, designers",
+        "text": "Hiring (18d ago): Accounting Product Specialist (CPA), engineers, designers",
         "source_url": "https://news.ycombinator.com/item?id=50808083"
       }
     ],
@@ -183095,7 +183156,7 @@
       "reasons": [
         "lead score 37",
         "signal strength 2.0/10: hiring",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -185785,7 +185846,7 @@
       "reasons": [
         "lead score 35",
         "signal strength 2.0/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -186076,7 +186137,7 @@
       "reasons": [
         "lead score 35",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -187212,7 +187273,7 @@
       "reasons": [
         "lead score 34",
         "signal strength 2.0/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -187714,7 +187775,7 @@
       "reasons": [
         "lead score 34",
         "signal strength 2.3/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -187967,7 +188028,7 @@
       "reasons": [
         "lead score 34",
         "signal strength 2.9/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -188211,7 +188272,7 @@
       "reasons": [
         "lead score 34",
         "signal strength 2.3/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -188429,7 +188490,7 @@
       "reasons": [
         "lead score 34",
         "signal strength 1.8/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -189091,7 +189152,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (9d ago)",
+        "text": "Launched (10d ago)",
         "source_url": "https://rendermate.com"
       }
     ],
@@ -189685,7 +189746,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (17d ago): Head of AI",
+        "text": "Hiring (18d ago): Head of AI",
         "source_url": "https://news.ycombinator.com/item?id=50807923"
       }
     ],
@@ -190533,7 +190594,7 @@
       "reasons": [
         "lead score 33",
         "signal strength 2.0/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -190808,7 +190869,7 @@
       "reasons": [
         "lead score 33",
         "signal strength 1.5/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -191110,7 +191171,7 @@
       "reasons": [
         "lead score 33",
         "signal strength 2.0/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -191932,7 +191993,7 @@
       "reasons": [
         "lead score 32",
         "signal strength 2.3/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -193117,7 +193178,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (17d ago): Two roles: Senior Mobile Engineer (React Native/Expo), Senior Backend Engineer (Supabase/Postgres, partner product feeds)",
+        "text": "Hiring (18d ago): Two roles: Senior Mobile Engineer (React Native/Expo), Senior Backend Engineer (Supabase/Postgres, partner product feeds)",
         "source_url": "https://news.ycombinator.com/item?id=50807781"
       }
     ],
@@ -193443,7 +193504,7 @@
       "reasons": [
         "lead score 31",
         "signal strength 2.0/10: hiring",
-        "found 45 day(s) ago (cold)",
+        "found 46 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -193669,7 +193730,7 @@
       "reasons": [
         "lead score 31",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -194022,7 +194083,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (10d ago): Founding Backend Engineer (Go), Founding AI Engineer",
+        "text": "Hiring (11d ago): Founding Backend Engineer (Go), Founding AI Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50905278"
       }
     ],
@@ -194754,7 +194815,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (23d ago): Ajax",
+        "text": "Hiring (24d ago): Ajax",
         "source_url": "https://news.ycombinator.com/item?id=50729452"
       }
     ],
@@ -197042,7 +197103,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 4.0/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -197206,7 +197267,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (21d ago): Senior Full Stack Engineer",
+        "text": "Hiring (22d ago): Senior Full Stack Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50761026"
       }
     ],
@@ -197318,7 +197379,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 4.0/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -198211,7 +198272,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.6/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -198704,7 +198765,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.6/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -199196,7 +199257,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.0/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -199462,7 +199523,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.3/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -199681,7 +199742,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.0/10: hiring",
-        "found 49 day(s) ago (cold)",
+        "found 50 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -199954,7 +200015,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -200202,7 +200263,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -200449,7 +200510,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 4.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -200719,7 +200780,7 @@
       "reasons": [
         "lead score 29",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -201861,7 +201922,7 @@
       "reasons": [
         "lead score 28",
         "signal strength 1.8/10: launch",
-        "found 2 day(s) ago (hot)",
+        "found 3 day(s) ago (hot)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -201969,7 +202030,7 @@
     "why_now": [
       {
         "signal": "launch",
-        "text": "Launched (3d ago)",
+        "text": "Launched (4d ago)",
         "source_url": "https://bento.threedots.tech/"
       }
     ],
@@ -203960,13 +204021,13 @@
         "similarity": 0.528
       },
       {
-        "company_name": "Early-stage Startup",
-        "slug": "early-stage-startup",
+        "company_name": "Affiliate Group",
+        "slug": "affiliate-group",
         "similarity": 0.523
       },
       {
-        "company_name": "Affiliate Group",
-        "slug": "affiliate-group",
+        "company_name": "Early-stage Startup",
+        "slug": "early-stage-startup",
         "similarity": 0.523
       },
       {
@@ -204827,7 +204888,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 4.0/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -205026,7 +205087,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 4.0/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "not enough signal yet"
       ],
       "next_step": "Wait for more data",
@@ -205941,7 +206002,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.6/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -206191,7 +206252,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -206600,7 +206661,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.3/10: hiring",
-        "found 47 day(s) ago (cold)",
+        "found 48 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -206835,7 +206896,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 48 day(s) ago (cold)",
+        "found 49 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -206944,7 +207005,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (52d ago): Machine Learning Engineer",
+        "text": "Hiring (53d ago): Machine Learning Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50352150"
       }
     ],
@@ -207278,7 +207339,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 50 day(s) ago (cold)",
+        "found 51 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -207527,7 +207588,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -207746,7 +207807,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -207973,7 +208034,7 @@
       "reasons": [
         "lead score 25",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -208821,7 +208882,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (9d ago): Lead Platform Engineer, Staff Platform Engineer",
+        "text": "Hiring (10d ago): Lead Platform Engineer, Staff Platform Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50919474"
       }
     ],
@@ -209616,7 +209677,7 @@
       },
       {
         "signal": "hiring",
-        "text": "Hiring (10d ago): Software Engineer, Data Analyst",
+        "text": "Hiring (11d ago): Software Engineer, Data Analyst",
         "source_url": "https://news.ycombinator.com/item?id=50904562"
       }
     ],
@@ -210778,7 +210839,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -211024,7 +211085,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -211228,7 +211289,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 1.5/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -211438,7 +211499,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 44 day(s) ago (cold)",
+        "found 45 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -211819,7 +211880,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.3/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -212011,7 +212072,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -212242,7 +212303,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 1.5/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -212441,7 +212502,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -212668,7 +212729,7 @@
       "reasons": [
         "lead score 21",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -214941,7 +215002,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (22d ago): Senior Platform Engineer",
+        "text": "Hiring (23d ago): Senior Platform Engineer",
         "source_url": "https://news.ycombinator.com/item?id=50745427"
       }
     ],
@@ -215382,7 +215443,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 5.2/10: hiring",
-        "found 21 day(s) ago (cold)",
+        "found 22 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -215736,7 +215797,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 2.0/10: hiring",
-        "found 34 day(s) ago (cold)",
+        "found 35 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -216087,7 +216148,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 5.2/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -216289,7 +216350,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 1.5/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -216490,7 +216551,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 2.0/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -216568,7 +216629,7 @@
     "why_now": [
       {
         "signal": "hiring",
-        "text": "Hiring (42d ago): Senior Full Stack Engineer (Frontend-Leaning)",
+        "text": "Hiring (43d ago): Senior Full Stack Engineer (Frontend-Leaning)",
         "source_url": "https://news.ycombinator.com/item?id=50484305"
       }
     ],
@@ -216677,7 +216738,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 4.6/10: hiring",
-        "found 41 day(s) ago (cold)",
+        "found 42 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -216879,7 +216940,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 1.5/10: hiring",
-        "found 42 day(s) ago (cold)",
+        "found 43 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -217432,7 +217493,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -217781,7 +217842,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 2.0/10: hiring",
-        "found 51 day(s) ago (cold)",
+        "found 52 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -218015,7 +218076,7 @@
       "reasons": [
         "lead score 15",
         "signal strength 2.0/10: hiring",
-        "found 52 day(s) ago (cold)",
+        "found 53 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
@@ -218449,7 +218510,7 @@
       "reasons": [
         "lead score 10",
         "signal strength 1.5/10: hiring",
-        "found 40 day(s) ago (cold)",
+        "found 41 day(s) ago (cold)",
         "weak fit or too little data"
       ],
       "next_step": "Skip unless it resurfaces",
