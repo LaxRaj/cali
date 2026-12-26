@@ -1,0 +1,412 @@
+{
+  "run_id": "20261226T123854Z",
+  "started_at": "2026-12-26T12:38:54+00:00",
+  "duration_s": 107.5,
+  "passed": true,
+  "status": "passed",
+  "funnel": {
+    "candidates": 226,
+    "selected": 4,
+    "crawled": 3,
+    "extracted": 3,
+    "relevant": 3,
+    "valid": 3
+  },
+  "tokens": 9158,
+  "token_budget": 400000,
+  "sources": {
+    "yc": 12,
+    "rss": 26,
+    "hiring": 120,
+    "hn": 40,
+    "edgar": 10,
+    "web": 18
+  },
+  "failures": [],
+  "plan": {
+    "web_queries": [
+      "seed round launch AI\u2011powered semantic search platform founded by ex\u2011Google engineer",
+      "Series A funding for developer tooling startup building Next.js vector search API",
+      "pre\u2011seed funding announcement for RAG\u2011based knowledge base startup targeting freelancers",
+      "early\u2011stage startup raises capital for data\u2011heavy web app analytics engine",
+      "founder interview with startup offering searchable code snippets using vector embeddings"
+    ],
+    "hn_keywords": [
+      "semantic search",
+      "RAG startup",
+      "vector search",
+      "developer tooling",
+      "Next.js"
+    ]
+  },
+  "feedback": {
+    "source_stats": {
+      "rss": {
+        "crawled": 33,
+        "accepted": 30,
+        "score_sum": 2097,
+        "yield": 0.909,
+        "avg_score": 69.9
+      },
+      "yc": {
+        "crawled": 11,
+        "accepted": 11,
+        "score_sum": 690,
+        "yield": 1.0,
+        "avg_score": 62.7
+      },
+      "hiring": {
+        "crawled": 28,
+        "accepted": 28,
+        "score_sum": 900,
+        "yield": 1.0,
+        "avg_score": 32.1
+      },
+      "edgar": {
+        "crawled": 25,
+        "accepted": 3,
+        "score_sum": 227,
+        "yield": 0.12,
+        "avg_score": 75.7
+      },
+      "web": {
+        "crawled": 15,
+        "accepted": 14,
+        "score_sum": 1014,
+        "yield": 0.933,
+        "avg_score": 72.4
+      },
+      "launch_hn": {
+        "crawled": 1,
+        "accepted": 1,
+        "score_sum": 38,
+        "yield": 1.0,
+        "avg_score": 38.0
+      },
+      "hn": {
+        "crawled": 5,
+        "accepted": 2,
+        "score_sum": 61,
+        "yield": 0.4,
+        "avg_score": 30.5
+      }
+    },
+    "caps": {
+      "edgar": 2,
+      "hiring": 2,
+      "hn": 2,
+      "launch_hn": 2,
+      "rss": 3,
+      "web": 3,
+      "yc": 2
+    }
+  },
+  "decisions": {
+    "provider": "jev",
+    "calls": 50,
+    "fallbacks": 0,
+    "avg_latency_ms": 62.1,
+    "jev_input_tokens": 23718,
+    "gated_pages": 0,
+    "tokens_saved_est": 0
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "started_at": "2026-12-26T12:38:54+00:00",
+      "offset_s": 0.0,
+      "duration_s": 43.83,
+      "status": "ok",
+      "counts": {
+        "candidates": 226,
+        "src_hn": 39,
+        "src_launch_hn": 1,
+        "src_rss": 26,
+        "src_yc": 12,
+        "src_web": 18,
+        "src_edgar": 10,
+        "src_hiring": 120
+      },
+      "notes": []
+    },
+    {
+      "name": "triage",
+      "started_at": "2026-12-26T12:39:38+00:00",
+      "offset_s": 43.83,
+      "duration_s": 3.02,
+      "status": "ok",
+      "counts": {
+        "in": 226,
+        "selected": 4,
+        "hiring_lane": 0,
+        "hiring_refreshed": 0
+      },
+      "notes": [
+        "crawl caps by source: {'edgar': 2, 'hiring': 2, 'hn': 2, 'launch_hn': 2, 'rss': 3, 'web': 3, 'yc': 2}",
+        "decider: jev"
+      ]
+    },
+    {
+      "name": "crawl",
+      "started_at": "2026-12-26T12:39:41+00:00",
+      "offset_s": 46.86,
+      "duration_s": 9.49,
+      "status": "ok",
+      "counts": {
+        "requested": 4,
+        "crawled": 3
+      },
+      "notes": []
+    },
+    {
+      "name": "extract",
+      "started_at": "2026-12-26T12:39:50+00:00",
+      "offset_s": 56.35,
+      "duration_s": 3.95,
+      "status": "ok",
+      "counts": {
+        "extracted": 3,
+        "relevant": 3,
+        "valid": 3
+      },
+      "notes": []
+    },
+    {
+      "name": "enrich",
+      "started_at": "2026-12-26T12:39:54+00:00",
+      "offset_s": 60.3,
+      "duration_s": 31.55,
+      "status": "ok",
+      "counts": {
+        "startups": 3,
+        "websites": 3,
+        "emails": 3,
+        "phones": 0
+      },
+      "notes": [
+        "structured data: 1 people",
+        "team llm: 0 people proposed, 0 grounded",
+        "team page: +0 people, +0 edges"
+      ]
+    },
+    {
+      "name": "gates",
+      "started_at": "2026-12-26T12:40:26+00:00",
+      "offset_s": 91.85,
+      "duration_s": 0.0,
+      "status": "ok",
+      "counts": {
+        "passed": 1,
+        "avg_score": 75
+      },
+      "notes": []
+    },
+    {
+      "name": "store",
+      "started_at": "2026-12-26T12:40:26+00:00",
+      "offset_s": 91.85,
+      "duration_s": 3.06,
+      "status": "ok",
+      "counts": {
+        "startups": 3,
+        "people": 10,
+        "edges": 8
+      },
+      "notes": []
+    },
+    {
+      "name": "backfill",
+      "started_at": "2026-12-26T12:40:29+00:00",
+      "offset_s": 94.91,
+      "duration_s": 7.22,
+      "status": "ok",
+      "counts": {
+        "startups": 1,
+        "emails": 0
+      },
+      "notes": [
+        "Cowrie Pro, Inc.: ok, score 64"
+      ]
+    }
+  ],
+  "source_health": {
+    "yc": {
+      "candidates": 12,
+      "seconds": 0.43,
+      "error": ""
+    },
+    "rss": {
+      "candidates": 26,
+      "seconds": 0.94,
+      "error": ""
+    },
+    "hiring": {
+      "candidates": 120,
+      "seconds": 1.37,
+      "error": ""
+    },
+    "hn": {
+      "candidates": 40,
+      "seconds": 2.17,
+      "error": ""
+    },
+    "edgar": {
+      "candidates": 10,
+      "seconds": 7.14,
+      "error": ""
+    },
+    "web": {
+      "candidates": 18,
+      "seconds": 43.83,
+      "error": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 6910,
+    "completion_tokens": 2248,
+    "total_tokens": 9158,
+    "calls": 4,
+    "by_purpose": {
+      "extract": {
+        "prompt_tokens": 5667,
+        "completion_tokens": 2211,
+        "total_tokens": 7878,
+        "calls": 3
+      },
+      "team": {
+        "prompt_tokens": 1243,
+        "completion_tokens": 37,
+        "total_tokens": 1280,
+        "calls": 1
+      }
+    },
+    "by_model": {
+      "openai/gpt-oss-120b": {
+        "prompt_tokens": 6910,
+        "completion_tokens": 2248,
+        "total_tokens": 9158,
+        "calls": 4
+      }
+    },
+    "by_key": {
+      "key1": {
+        "prompt_tokens": 6910,
+        "completion_tokens": 2248,
+        "total_tokens": 9158,
+        "calls": 4
+      }
+    },
+    "quota_hits": []
+  },
+  "quality": {
+    "candidates": 226,
+    "crawled": 3,
+    "extracted": 3,
+    "relevant": 3,
+    "valid": 3,
+    "sources": {
+      "web": 2,
+      "edgar": 1
+    },
+    "people": 10,
+    "edges": 8,
+    "dropped_ungrounded": 0,
+    "gated": 0,
+    "quota_exhausted": false,
+    "enriched": 3,
+    "with_website": 3,
+    "with_email": 2,
+    "with_phone": 0,
+    "people_linked": 8,
+    "avg_score": 75.7,
+    "qualified": 2,
+    "avg_qualified_score": 81.5,
+    "issues": {
+      "warn: empty tech_stack": 1
+    },
+    "failures": [],
+    "passed": true,
+    "deferred_urls": [],
+    "skipped": "",
+    "validity_rate": 1.0
+  },
+  "accepted": [
+    {
+      "company": "Golden Analytics",
+      "url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+      "source": "web",
+      "people": 1,
+      "edges": 4,
+      "score": 84,
+      "gaps": [
+        "location",
+        "phone"
+      ],
+      "website": "https://goldenanalytics.com",
+      "emails": 2,
+      "phones": 0
+    },
+    {
+      "company": "StableBrowse",
+      "url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+      "source": "web",
+      "people": 4,
+      "edges": 4,
+      "score": 79,
+      "gaps": [
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "website": "https://docs.stablebrowse.com",
+      "emails": 1,
+      "phones": 0
+    },
+    {
+      "company": "Cowrie Pro, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/",
+      "source": "edgar",
+      "people": 5,
+      "edges": 0,
+      "score": 64,
+      "gaps": [
+        "investors",
+        "email",
+        "phone"
+      ],
+      "website": "https://cowrie.io",
+      "emails": 0,
+      "phones": 0
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2171694/000217169426000001/",
+      "source": "edgar",
+      "reasons": [
+        "no company website found"
+      ]
+    }
+  ],
+  "errors": [],
+  "diff": {
+    "added": [
+      {
+        "company": "Golden Analytics",
+        "score": 84,
+        "source": "web"
+      },
+      {
+        "company": "StableBrowse",
+        "score": 79,
+        "source": "web"
+      },
+      {
+        "company": "Cowrie Pro, Inc.",
+        "score": 64,
+        "source": "edgar"
+      }
+    ],
+    "updated": []
+  }
+}

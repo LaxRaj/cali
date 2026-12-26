@@ -1,310 +1,66 @@
 {
-  "generated_at": "2026-12-25T13:19:21+00:00",
+  "generated_at": "2026-12-26T12:40:26+00:00",
   "findings": [
     {
-      "company_name": "Grapple",
-      "core_product": "An AI‑powered platform that compiles business data from databases, spreadsheets and apps like Salesforce and Quickbooks so non‑technical teams can quickly access trends and generate reports.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling reliable data integration across heterogeneous sources while keeping latency low for end‑users.",
-      "value_prop_pitch": "We can rebuild your ingestion layer with Next.js API routes and a vector‑based semantic search layer to normalize and query disparate data sources in real time. This will cut integration latency dramatically and let your product scale without hiring a dedicated data‑engineering team.",
-      "is_relevant": true,
-      "funding_stage": "pre‑seed",
-      "funding_amount": "$1 million",
-      "hq": "Omaha, Nebraska",
-      "website": "https://askgrapple.com",
-      "source_url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
-      "discovered_at": "2026-12-25T13:18:44+00:00",
-      "source": "web",
-      "score": 81,
-      "gaps": [
-        "tech stack",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://askgrapple.com",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://askgrapple.com/contact",
-        "product_access": [
-          {
-            "label": "Pricing",
-            "url": "https://askgrapple.com/pricing"
-          },
-          {
-            "label": "Docs",
-            "url": "https://askgrapple.com/docs"
-          },
-          {
-            "label": "Get Started",
-            "url": "https://app.askgrapple.com/"
-          }
-        ],
-        "pages_crawled": [
-          "https://askgrapple.com/",
-          "https://askgrapple.com/about",
-          "https://askgrapple.com/team",
-          "https://askgrapple.com/contact"
-        ],
-        "enriched_at": "2026-12-25T13:18:57+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Astro",
-            "category": "framework"
-          },
-          {
-            "name": "Mixpanel",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://siliconprairienews.com/2026/04/omaha-based-grapple-raises-1-million-to-remove-barriers-to-data-analytics/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-25T13:18:55+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Jack Sellwood",
-          "role": "Founder & CEO",
-          "org": "Grapple",
-          "evidence": "Jack Sellwood, Grapple founder and CEO, announced that the startup has raised $1 million in a pre‑seed round",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Ben Jackson",
-          "role": "CEO",
-          "org": "Guardify",
-          "evidence": "Guardify CEO Ben Jackson said in an email to SPN",
-          "linkedin": "https://www.linkedin.com/in/ben-jackson-8575b261",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Charlie Cuddy",
-          "role": "Managing Partner",
-          "org": "MOVE Venture Capital",
-          "evidence": "MOVE VC Managing Partner Charlie Cuddy said in an email to SPN",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Jack Sellwood",
-          "rel": "founded",
-          "dst": "Grapple",
-          "evidence": "Jack Sellwood, Grapple founder and CEO, announced that the startup has raised $1 million"
-        },
-        {
-          "src": "Jack Sellwood",
-          "rel": "previously_at",
-          "dst": "Flywheel",
-          "evidence": "Sellwood, who came to Omaha from Minnesota to work for the prominent startup Flywheel"
-        },
-        {
-          "src": "Invest Nebraska",
-          "rel": "invested_in",
-          "dst": "Grapple",
-          "evidence": "Invest Nebraska and Nelnet led the round"
-        },
-        {
-          "src": "Nelnet",
-          "rel": "invested_in",
-          "dst": "Grapple",
-          "evidence": "Invest Nebraska and Nelnet led the round"
-        },
-        {
-          "src": "MOVE Venture Capital",
-          "rel": "invested_in",
-          "dst": "Grapple",
-          "evidence": "Other investors include MOVE Venture Capital"
-        },
-        {
-          "src": "Nebraska Angels",
-          "rel": "invested_in",
-          "dst": "Grapple",
-          "evidence": "Other investors include ... Nebraska Angels"
-        },
-        {
-          "src": "Charlie Cuddy",
-          "rel": "works_at",
-          "dst": "MOVE Venture Capital",
-          "evidence": "MOVE VC Managing Partner Charlie Cuddy said in an email to SPN"
-        },
-        {
-          "src": "Guardify",
-          "rel": "customer_of",
-          "dst": "Grapple",
-          "evidence": "early customers ... including Guardify"
-        }
-      ]
-    },
-    {
-      "company_name": "Einride",
-      "core_product": "Electric and autonomous freight trucks combined with an AI‑powered SaaS platform for freight‑as‑a‑service.",
+      "company_name": "Golden Analytics",
+      "core_product": "An AI‑native business intelligence platform that lets users upload a dataset, ask questions in natural language and instantly get dashboards and presentation‑ready visualizations.",
       "tech_stack": [
         "AI",
-        "cloud",
-        "electric‑vehicle hardware"
+        "NLP",
+        "Data Visualization"
       ],
-      "likely_bottleneck": "Scaling real‑time data ingestion and decision‑making for a growing fleet of autonomous trucks.",
-      "value_prop_pitch": "I can help you build a Next.js front‑end that surfaces your fleet telemetry instantly, while a vector‑based semantic search layer lets your operators query any historical route or incident in seconds. This will cut down the time your engineers spend building custom dashboards and let you focus on improving the autonomous driving algorithms.",
+      "likely_bottleneck": "Scaling AI inference and real‑time data processing as user volume grows",
+      "value_prop_pitch": "I can help you scale your AI inference layer by moving the UI to Next.js and using a vector semantic search backend to cache and retrieve insights instantly. This will reduce latency and let your platform serve dashboards in seconds even as data volumes grow.",
       "is_relevant": true,
-      "funding_stage": "non‑dilutive",
-      "funding_amount": "€18.72 million",
-      "hq": "Stockholm, Sweden",
-      "website": "https://www.einride.tech",
-      "source_url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
-      "discovered_at": "2026-12-25T13:18:44+00:00",
-      "source": "rss",
-      "score": 53,
-      "gaps": [
-        "funding stage",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://www.einride.tech",
-        "emails": [],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/einride",
-          "twitter": "https://x.com/einrideofficial"
-        },
-        "contact_page": "https://www.einride.tech/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://www.einride.tech/",
-          "https://www.einride.tech/about",
-          "https://www.einride.tech/contact",
-          "https://www.einride.tech/team"
-        ],
-        "enriched_at": "2026-12-25T13:19:05+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Framer",
-            "category": "cms"
-          },
-          {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
-          {
-            "name": "Amplitude",
-            "category": "analytics"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Wed, 23 Dec 2026 05:15:16 +0000",
-          "seen_at": "2026-12-25T13:18:55+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Roozbeh Charli",
-          "role": "CEO",
-          "org": "Einride",
-          "evidence": "said Roozbeh Charli , CEO of Einride",
-          "linkedin": "https://www.linkedin.com/in/roozbeh-charli-81a802a",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": []
-    },
-    {
-      "company_name": "HarnessRouter",
-      "core_product": "Realtime Harness lets you assemble a voice agent from existing models, skills, tools and memory via a single API.",
-      "tech_stack": [
-        "OpenAI GPT‑realtime‑2.1",
-        "Google Gemini Live",
-        "WebSocket",
-        "WebRTC",
-        "Apache 2.0"
-      ],
-      "likely_bottleneck": "efficiently routing and persisting real‑time voice calls across multiple model providers while keeping tool execution reliable",
-      "value_prop_pitch": "I can build a Next.js front‑end that abstracts away the low‑level WebSocket plumbing and gives you a unified UI for managing agents, models and calls. Then I’ll add a vector‑based semantic store so you can instantly retrieve prior call context and tool results without rebuilding state on every request.",
-      "is_relevant": true,
-      "funding_stage": "YC",
-      "funding_amount": "",
+      "funding_stage": "seed",
+      "funding_amount": "$7M",
       "hq": "",
-      "website": "https://harnessrouter.ai",
-      "source_url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
-      "discovered_at": "2026-12-25T13:18:44+00:00",
-      "source": "yc",
-      "score": 57,
+      "website": "https://goldenanalytics.com",
+      "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+      "discovered_at": "2026-12-26T12:39:50+00:00",
+      "source": "web",
+      "score": 84,
       "gaps": [
         "location",
-        "funding amount",
-        "people profiles",
-        "investors",
-        "email",
         "phone"
       ],
       "contact": {
-        "website": "https://harnessrouter.ai",
-        "emails": [],
+        "website": "https://goldenanalytics.com",
+        "emails": [
+          {
+            "value": "hello@goldenanalytics.com",
+            "kind": "general",
+            "source_url": "https://goldenanalytics.com/about/contact"
+          },
+          {
+            "value": "press@goldenanalytics.com",
+            "kind": "press",
+            "source_url": "https://goldenanalytics.com/about/contact"
+          }
+        ],
         "phones": [],
         "socials": {
-          "github": "https://github.com/HarnessRouter",
-          "linkedin": "https://www.linkedin.com/company/harnessrouter",
-          "twitter": "https://x.com/HARNESSROUTER"
+          "linkedin": "https://www.linkedin.com/company/goldenanalytics",
+          "twitter": "https://x.com/datarockstar"
         },
-        "contact_page": "https://harnessrouter.ai/contact",
+        "contact_page": "https://goldenanalytics.com/about/contact",
         "product_access": [
           {
             "label": "Pricing",
-            "url": "https://harnessrouter.ai/pricing"
+            "url": "https://goldenanalytics.com/pricing"
           },
           {
             "label": "Docs",
-            "url": "https://harnessrouter.ai/docs"
-          },
-          {
-            "label": "Start building",
-            "url": "https://app.harnessrouter.ai/start"
+            "url": "https://goldenanalytics.com/docs"
           }
         ],
         "pages_crawled": [
-          "https://harnessrouter.ai/",
-          "https://harnessrouter.ai/about",
-          "https://harnessrouter.ai/contact",
-          "https://harnessrouter.ai/team"
+          "https://goldenanalytics.com/",
+          "https://goldenanalytics.com/about/contact",
+          "https://goldenanalytics.com/about",
+          "https://goldenanalytics.com/solutions/teams/people"
         ],
-        "enriched_at": "2026-12-25T13:19:14+00:00",
+        "enriched_at": "2026-12-26T12:39:58+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -314,12 +70,111 @@
             "category": "framework"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
-          },
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-26T12:39:54+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Francois Ajenstat",
+          "role": "Founder",
+          "org": "Golden Analytics",
+          "evidence": "The company was started by Francois Ajenstat, a longtime figure in analytics who began at Cognos, later led product work at Microsoft across SQL Server and Office, and then served as Chief Product Officer at Tableau through its IPO and eventual sale to Salesforce.",
+          "linkedin": "https://www.linkedin.com/in/francoisajenstat",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Francois Ajenstat",
+          "rel": "founded",
+          "dst": "Golden Analytics",
+          "evidence": "The company was started by Francois Ajenstat"
+        },
+        {
+          "src": "NEA",
+          "rel": "invested_in",
+          "dst": "Golden Analytics",
+          "evidence": "seed funding from NEA"
+        },
+        {
+          "src": "Madrona",
+          "rel": "invested_in",
+          "dst": "Golden Analytics",
+          "evidence": "seed funding from ... Madrona"
+        },
+        {
+          "src": "Breakers",
+          "rel": "invested_in",
+          "dst": "Golden Analytics",
+          "evidence": "participation from Breakers"
+        }
+      ]
+    },
+    {
+      "company_name": "StableBrowse",
+      "core_product": "A web engine designed specifically for AI agents to natively understand and interact with web content without visual rendering.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling a custom browser engine to reliably handle the constantly changing and messy web at AI‑agent scale.",
+      "value_prop_pitch": "You could replace the fragile DOM‑parsing layer with a Next.js front‑end that streams page content into a vector store for instant semantic lookup, eliminating the need for costly visual rendering. Then a lightweight semantic search layer lets your AI agents retrieve exactly the data they need in milliseconds, sidestepping the engine’s scalability bottleneck.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$125,000",
+      "hq": "San Francisco",
+      "website": "https://docs.stablebrowse.com",
+      "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+      "discovered_at": "2026-12-26T12:39:50+00:00",
+      "source": "web",
+      "score": 79,
+      "gaps": [
+        "tech stack",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://docs.stablebrowse.com",
+        "emails": [
           {
-            "name": "Calendly",
-            "category": "scheduling"
+            "value": "team@stablebrowse.ai",
+            "kind": "general",
+            "source_url": "https://docs.stablebrowse.com/introduction"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "github": "https://github.com/StableBrowse"
+        },
+        "contact_page": "https://docs.stablebrowse.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://docs.stablebrowse.com/introduction",
+          "https://docs.stablebrowse.com/about",
+          "https://docs.stablebrowse.com/contact",
+          "https://docs.stablebrowse.com/team"
+        ],
+        "enriched_at": "2026-12-26T12:40:12+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
           },
           {
             "name": "React",
@@ -329,21 +184,21 @@
       },
       "signals": [
         {
-          "type": "launch",
-          "source": "yc",
-          "url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
+          "type": "funding",
+          "source": "web",
+          "url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-25T13:18:55+00:00"
+          "seen_at": "2026-12-26T12:39:54+00:00"
         }
       ],
       "people": [
         {
-          "name": "Kuanze Ma",
-          "role": "Co‑founder",
-          "org": "HarnessRouter",
-          "evidence": "**Kuanze Ma, Co‑founder**",
+          "name": "Sarthak Awasthi",
+          "role": "Founder",
+          "org": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -351,54 +206,209 @@
           "link_source": ""
         },
         {
-          "name": "Richard Song",
-          "role": "Co‑founder",
-          "org": "HarnessRouter",
-          "evidence": "**Richard Song, Co‑founder**",
-          "linkedin": "",
+          "name": "Jay Mehta",
+          "role": "Founder",
+          "org": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+          "linkedin": "https://www.linkedin.com/in/jaymehta003",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": ""
+          "link_source": "search"
+        },
+        {
+          "name": "Deepit Shah",
+          "role": "Founder",
+          "org": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+          "linkedin": "https://www.linkedin.com/in/deepit-shah",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Somansh Shah",
+          "role": "Founder",
+          "org": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+          "linkedin": "https://www.linkedin.com/in/somanshshah",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
         }
       ],
       "edges": [
         {
-          "src": "Kuanze Ma",
-          "rel": "cofounded",
-          "dst": "HarnessRouter",
-          "evidence": "**Kuanze Ma, Co‑founder**"
+          "src": "Sarthak Awasthi",
+          "rel": "founded",
+          "dst": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
         },
         {
-          "src": "Richard Song",
-          "rel": "cofounded",
-          "dst": "HarnessRouter",
-          "evidence": "**Richard Song, Co‑founder**"
+          "src": "Jay Mehta",
+          "rel": "founded",
+          "dst": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+        },
+        {
+          "src": "Deepit Shah",
+          "rel": "founded",
+          "dst": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+        },
+        {
+          "src": "Somansh Shah",
+          "rel": "founded",
+          "dst": "StableBrowse",
+          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
         }
       ]
+    },
+    {
+      "company_name": "Cowrie Pro, Inc.",
+      "core_product": "Full-service advisory firm providing tax compliance and entity structuring for decentralized protocols.",
+      "tech_stack": [
+        "blockchain analysis",
+        "on-chain reporting"
+      ],
+      "likely_bottleneck": "Scaling the delivery of customized regulatory compliance advice across many decentralized projects.",
+      "value_prop_pitch": "Hey Cowrie, you could streamline client onboarding and knowledge retrieval by building a Next.js portal that surfaces relevant compliance guidance instantly. Pair it with a vector semantic search layer to let your team query past advisory reports and blockchain analysis results in natural language.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$2.00M",
+      "hq": "Cheyenne, WY",
+      "website": "https://cowrie.io",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/",
+      "discovered_at": "2026-12-26T12:39:50+00:00",
+      "source": "edgar",
+      "score": 64,
+      "gaps": [
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://cowrie.io",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/cowrieio",
+          "linkedin": "https://www.linkedin.com/company/cowrieio",
+          "github": "https://github.com/cowrie-dev"
+        },
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://cowrie.io/",
+          "https://cowrie.io/about"
+        ],
+        "enriched_at": "2026-12-26T12:40:24+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-23T15:54:15-05:00",
+          "seen_at": "2026-12-26T12:39:54+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "William Porteous",
+          "role": "Director",
+          "org": "Cowrie Pro, Inc.",
+          "evidence": "William Porteous — Director",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "David Kerr",
+          "role": "Chief Executive Officer",
+          "org": "Cowrie Pro, Inc.",
+          "evidence": "Signed by David Kerr, Chief Executive Officer.",
+          "linkedin": "https://www.linkedin.com/in/david-kerr-jd",
+          "twitter": "https://x.com/cowrieio",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/"
+        },
+        {
+          "name": "Justin Childres",
+          "role": "Executive Officer, Promoter",
+          "org": "Cowrie Pro, Inc.",
+          "evidence": "Justin Childres — Executive Officer, Promoter",
+          "linkedin": "https://www.linkedin.com/in/justin-childres-cpa-19187a75",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://cowrie.io/about"
+        },
+        {
+          "name": "Kyle Thornton",
+          "role": "Executive Officer",
+          "org": "Cowrie Pro, Inc.",
+          "evidence": "Kyle Thornton — Executive Officer",
+          "linkedin": "https://www.linkedin.com/in/k-thornton",
+          "twitter": "https://x.com/_kylethornton_",
+          "github": "https://github.com/k-thornton",
+          "homepage": "",
+          "link_source": "https://cowrie.io/about"
+        },
+        {
+          "name": "Pil Gyu Jeong",
+          "role": "Executive Officer",
+          "org": "Cowrie Pro, Inc.",
+          "evidence": "Pil Gyu Jeong — Executive Officer",
+          "linkedin": "https://www.linkedin.com/in/pil-gyu-jeong-a51a9274",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://cowrie.io/about"
+        }
+      ],
+      "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Grapple",
-        "score": 81,
+        "company": "Golden Analytics",
+        "score": 84,
         "source": "web"
       },
       {
-        "company": "Einride",
-        "score": 53,
-        "source": "rss"
+        "company": "StableBrowse",
+        "score": 79,
+        "source": "web"
+      },
+      {
+        "company": "Cowrie Pro, Inc.",
+        "score": 64,
+        "source": "edgar"
       }
     ],
-    "updated": [
-      {
-        "company": "HarnessRouter",
-        "score": 57,
-        "score_before": 72,
-        "source": "yc"
-      }
-    ]
+    "updated": []
   },
   "watchlist_hits": []
 }

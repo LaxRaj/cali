@@ -764,7 +764,7 @@
       "type": "startup",
       "degree": 6,
       "website": "https://www.miracly.ai",
-      "score": 87
+      "score": 72
     },
     {
       "id": "elman bio ltd",
@@ -1261,6 +1261,22 @@
       "degree": 4,
       "website": "https://www.cytacoat.com",
       "score": 75
+    },
+    {
+      "id": "golden analytics",
+      "label": "Golden Analytics",
+      "type": "startup",
+      "degree": 4,
+      "website": "https://goldenanalytics.com",
+      "score": 84
+    },
+    {
+      "id": "stablebrowse",
+      "label": "StableBrowse",
+      "type": "startup",
+      "degree": 4,
+      "website": "https://docs.stablebrowse.com",
+      "score": 79
     },
     {
       "id": "miles pines",
@@ -10681,6 +10697,54 @@
       }
     },
     {
+      "id": "francois ajenstat",
+      "label": "Francois Ajenstat",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/francoisajenstat"
+      }
+    },
+    {
+      "id": "sarthak awasthi",
+      "label": "Sarthak Awasthi",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {}
+    },
+    {
+      "id": "jay mehta",
+      "label": "Jay Mehta",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/jaymehta003"
+      }
+    },
+    {
+      "id": "deepit shah",
+      "label": "Deepit Shah",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/deepit-shah"
+      }
+    },
+    {
+      "id": "somansh shah",
+      "label": "Somansh Shah",
+      "type": "person",
+      "degree": 1,
+      "role": "Founder",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/somanshshah"
+      }
+    },
+    {
       "id": "endgrate",
       "label": "Endgrate",
       "type": "org",
@@ -13213,6 +13277,24 @@
       "degree": 1
     },
     {
+      "id": "nea",
+      "label": "NEA",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "madrona",
+      "label": "Madrona",
+      "type": "org",
+      "degree": 1
+    },
+    {
+      "id": "breakers",
+      "label": "Breakers",
+      "type": "org",
+      "degree": 1
+    },
+    {
       "id": "quantufai, inc",
       "label": "QuantufAi, Inc",
       "type": "startup",
@@ -15203,6 +15285,14 @@
       "degree": 0,
       "website": "https://tandemhealth.ai",
       "score": 39
+    },
+    {
+      "id": "cowrie pro, inc.",
+      "label": "Cowrie Pro, Inc.",
+      "type": "startup",
+      "degree": 0,
+      "website": "https://cowrie.io",
+      "score": 64
     },
     {
       "id": "kevin hartz",
@@ -18682,6 +18772,57 @@
       "degree": 0,
       "role": "",
       "links": {}
+    },
+    {
+      "id": "william porteous",
+      "label": "William Porteous",
+      "type": "person",
+      "degree": 0,
+      "role": "Director",
+      "links": {}
+    },
+    {
+      "id": "david kerr",
+      "label": "David Kerr",
+      "type": "person",
+      "degree": 0,
+      "role": "Chief Executive Officer",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/david-kerr-jd",
+        "twitter": "https://x.com/cowrieio"
+      }
+    },
+    {
+      "id": "justin childres",
+      "label": "Justin Childres",
+      "type": "person",
+      "degree": 0,
+      "role": "Executive Officer, Promoter",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/justin-childres-cpa-19187a75"
+      }
+    },
+    {
+      "id": "kyle thornton",
+      "label": "Kyle Thornton",
+      "type": "person",
+      "degree": 0,
+      "role": "Executive Officer",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/k-thornton",
+        "twitter": "https://x.com/_kylethornton_",
+        "github": "https://github.com/k-thornton"
+      }
+    },
+    {
+      "id": "pil gyu jeong",
+      "label": "Pil Gyu Jeong",
+      "type": "person",
+      "degree": 0,
+      "role": "Executive Officer",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/pil-gyu-jeong-a51a9274"
+      }
     }
   ],
   "edges": [
@@ -40187,6 +40328,118 @@
           "run_id": "backfill-2026-12-25",
           "first_seen": "2026-12-06T16:57:30+00:00",
           "last_seen": "2026-12-25T15:37:46+00:00"
+        }
+      ]
+    },
+    {
+      "source": "francois ajenstat",
+      "target": "golden analytics",
+      "rel": "founded",
+      "evidence": "The company was started by Francois Ajenstat",
+      "sources": [
+        {
+          "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nea",
+      "target": "golden analytics",
+      "rel": "invested_in",
+      "evidence": "seed funding from NEA",
+      "sources": [
+        {
+          "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "madrona",
+      "target": "golden analytics",
+      "rel": "invested_in",
+      "evidence": "seed funding from ... Madrona",
+      "sources": [
+        {
+          "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "breakers",
+      "target": "golden analytics",
+      "rel": "invested_in",
+      "evidence": "participation from Breakers",
+      "sources": [
+        {
+          "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sarthak awasthi",
+      "target": "stablebrowse",
+      "rel": "founded",
+      "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+      "sources": [
+        {
+          "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jay mehta",
+      "target": "stablebrowse",
+      "rel": "founded",
+      "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+      "sources": [
+        {
+          "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "deepit shah",
+      "target": "stablebrowse",
+      "rel": "founded",
+      "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+      "sources": [
+        {
+          "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
+        }
+      ]
+    },
+    {
+      "source": "somansh shah",
+      "target": "stablebrowse",
+      "rel": "founded",
+      "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+      "sources": [
+        {
+          "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
+          "run_id": "20261226T123854Z",
+          "first_seen": "2026-12-26T12:40:26+00:00",
+          "last_seen": "2026-12-26T12:40:26+00:00"
         }
       ]
     }
