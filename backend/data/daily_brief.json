@@ -1,66 +1,62 @@
 {
-  "generated_at": "2026-12-26T12:40:26+00:00",
+  "generated_at": "2026-12-28T15:53:42+00:00",
   "findings": [
     {
-      "company_name": "Golden Analytics",
-      "core_product": "An AI‑native business intelligence platform that lets users upload a dataset, ask questions in natural language and instantly get dashboards and presentation‑ready visualizations.",
+      "company_name": "SomebodyMakeIt",
+      "core_product": "An AI‑powered platform that connects brands with producers and sales partners for distributed production and licensing.",
       "tech_stack": [
         "AI",
-        "NLP",
-        "Data Visualization"
+        "SaaS",
+        "Web"
       ],
-      "likely_bottleneck": "Scaling AI inference and real‑time data processing as user volume grows",
-      "value_prop_pitch": "I can help you scale your AI inference layer by moving the UI to Next.js and using a vector semantic search backend to cache and retrieve insights instantly. This will reduce latency and let your platform serve dashboards in seconds even as data volumes grow.",
+      "likely_bottleneck": "Scaling the matching algorithm and data pipelines to handle thousands of brand‑producer connections efficiently.",
+      "value_prop_pitch": "I can help you accelerate your matching engine by rebuilding it with Next.js for a fast, SEO‑friendly UI and integrating a vector semantic search layer to instantly surface the best producers for each brand. This will cut latency, improve relevance, and let you scale to thousands of concurrent requests without overhauling your backend.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$7M",
-      "hq": "",
-      "website": "https://goldenanalytics.com",
-      "source_url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
-      "discovered_at": "2026-12-26T12:39:50+00:00",
-      "source": "web",
-      "score": 84,
+      "funding_amount": "€570K",
+      "hq": "Oslo, Norway",
+      "website": "https://www.somebodymakeit.com",
+      "source_url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+      "discovered_at": "2026-12-28T15:52:16+00:00",
+      "source": "rss",
+      "score": 83,
       "gaps": [
-        "location",
+        "people profiles",
         "phone"
       ],
       "contact": {
-        "website": "https://goldenanalytics.com",
+        "website": "https://www.somebodymakeit.com",
         "emails": [
           {
-            "value": "hello@goldenanalytics.com",
+            "value": "hello@somebodymakeit.com",
             "kind": "general",
-            "source_url": "https://goldenanalytics.com/about/contact"
-          },
-          {
-            "value": "press@goldenanalytics.com",
-            "kind": "press",
-            "source_url": "https://goldenanalytics.com/about/contact"
+            "source_url": "https://www.somebodymakeit.com/"
           }
         ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/goldenanalytics",
-          "twitter": "https://x.com/datarockstar"
+          "linkedin": "https://www.linkedin.com/company/somebodymakeit"
         },
-        "contact_page": "https://goldenanalytics.com/about/contact",
+        "contact_page": "",
         "product_access": [
           {
             "label": "Pricing",
-            "url": "https://goldenanalytics.com/pricing"
+            "url": "https://www.somebodymakeit.com/pricing"
           },
           {
-            "label": "Docs",
-            "url": "https://goldenanalytics.com/docs"
+            "label": "Sign up",
+            "url": "https://www.somebodymakeit.com/signup?from=home"
+          },
+          {
+            "label": "Sign up",
+            "url": "https://www.somebodymakeit.com/signup?from=about"
           }
         ],
         "pages_crawled": [
-          "https://goldenanalytics.com/",
-          "https://goldenanalytics.com/about/contact",
-          "https://goldenanalytics.com/about",
-          "https://goldenanalytics.com/solutions/teams/people"
+          "https://www.somebodymakeit.com/",
+          "https://www.somebodymakeit.com/about"
         ],
-        "enriched_at": "2026-12-26T12:39:58+00:00",
+        "enriched_at": "2026-12-28T15:53:07+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -68,6 +64,14 @@
           {
             "name": "Next.js",
             "category": "framework"
+          },
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          },
+          {
+            "name": "Supabase",
+            "category": "backend"
           },
           {
             "name": "React",
@@ -78,127 +82,20 @@
       "signals": [
         {
           "type": "funding",
-          "source": "web",
-          "url": "https://techstartups.com/2026/04/07/golden-analytics-emerges-from-stealth-with-7m-in-funding-to-build-ai-native-bi-platform-that-turns-raw-data-into-dashboards-in-seconds/",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-26T12:39:54+00:00"
+          "posted_at": "Mon, 28 Dec 2026 07:35:54 +0000",
+          "seen_at": "2026-12-28T15:53:02+00:00"
         }
       ],
       "people": [
         {
-          "name": "Francois Ajenstat",
-          "role": "Founder",
-          "org": "Golden Analytics",
-          "evidence": "The company was started by Francois Ajenstat, a longtime figure in analytics who began at Cognos, later led product work at Microsoft across SQL Server and Office, and then served as Chief Product Officer at Tableau through its IPO and eventual sale to Salesforce.",
-          "linkedin": "https://www.linkedin.com/in/francoisajenstat",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Francois Ajenstat",
-          "rel": "founded",
-          "dst": "Golden Analytics",
-          "evidence": "The company was started by Francois Ajenstat"
-        },
-        {
-          "src": "NEA",
-          "rel": "invested_in",
-          "dst": "Golden Analytics",
-          "evidence": "seed funding from NEA"
-        },
-        {
-          "src": "Madrona",
-          "rel": "invested_in",
-          "dst": "Golden Analytics",
-          "evidence": "seed funding from ... Madrona"
-        },
-        {
-          "src": "Breakers",
-          "rel": "invested_in",
-          "dst": "Golden Analytics",
-          "evidence": "participation from Breakers"
-        }
-      ]
-    },
-    {
-      "company_name": "StableBrowse",
-      "core_product": "A web engine designed specifically for AI agents to natively understand and interact with web content without visual rendering.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling a custom browser engine to reliably handle the constantly changing and messy web at AI‑agent scale.",
-      "value_prop_pitch": "You could replace the fragile DOM‑parsing layer with a Next.js front‑end that streams page content into a vector store for instant semantic lookup, eliminating the need for costly visual rendering. Then a lightweight semantic search layer lets your AI agents retrieve exactly the data they need in milliseconds, sidestepping the engine’s scalability bottleneck.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$125,000",
-      "hq": "San Francisco",
-      "website": "https://docs.stablebrowse.com",
-      "source_url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
-      "discovered_at": "2026-12-26T12:39:50+00:00",
-      "source": "web",
-      "score": 79,
-      "gaps": [
-        "tech stack",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://docs.stablebrowse.com",
-        "emails": [
-          {
-            "value": "team@stablebrowse.ai",
-            "kind": "general",
-            "source_url": "https://docs.stablebrowse.com/introduction"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "github": "https://github.com/StableBrowse"
-        },
-        "contact_page": "https://docs.stablebrowse.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://docs.stablebrowse.com/introduction",
-          "https://docs.stablebrowse.com/about",
-          "https://docs.stablebrowse.com/contact",
-          "https://docs.stablebrowse.com/team"
-        ],
-        "enriched_at": "2026-12-26T12:40:12+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "web",
-          "url": "https://dealroom.co/news/130859-stablebrowse-raises-125k-seed-to-build-an-ai-native-web-engine/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "",
-          "seen_at": "2026-12-26T12:39:54+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Sarthak Awasthi",
-          "role": "Founder",
-          "org": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
+          "name": "Tonje Brattås",
+          "role": "Co‑founder & CEO",
+          "org": "SomebodyMakeIt",
+          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -206,136 +103,295 @@
           "link_source": ""
         },
         {
-          "name": "Jay Mehta",
-          "role": "Founder",
-          "org": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
-          "linkedin": "https://www.linkedin.com/in/jaymehta003",
+          "name": "Weronika Budnik",
+          "role": "Co‑founder",
+          "org": "SomebodyMakeIt",
+          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
+          "link_source": ""
         },
         {
-          "name": "Deepit Shah",
-          "role": "Founder",
-          "org": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
-          "linkedin": "https://www.linkedin.com/in/deepit-shah",
+          "name": "Peter Vesterbacka",
+          "role": "Investor",
+          "org": "",
+          "evidence": "Angry Birds’ founder Peter Vesterbacka",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Somansh Shah",
-          "role": "Founder",
-          "org": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah",
-          "linkedin": "https://www.linkedin.com/in/somanshshah",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
+          "link_source": ""
         }
       ],
       "edges": [
         {
-          "src": "Sarthak Awasthi",
+          "src": "Tonje Brattås",
           "rel": "founded",
-          "dst": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+          "dst": "SomebodyMakeIt",
+          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik"
         },
         {
-          "src": "Jay Mehta",
-          "rel": "founded",
-          "dst": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+          "src": "Weronika Budnik",
+          "rel": "cofounded",
+          "dst": "SomebodyMakeIt",
+          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik"
         },
         {
-          "src": "Deepit Shah",
-          "rel": "founded",
-          "dst": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+          "src": "Peter Vesterbacka",
+          "rel": "invested_in",
+          "dst": "SomebodyMakeIt",
+          "evidence": "Angry Birds’ founder Peter Vesterbacka"
         },
         {
-          "src": "Somansh Shah",
-          "rel": "founded",
-          "dst": "StableBrowse",
-          "evidence": "Founded by Sarthak Awasthi, Jay Mehta, Deepit Shah, and Somansh Shah"
+          "src": "Random Ventures",
+          "rel": "invested_in",
+          "dst": "SomebodyMakeIt",
+          "evidence": "Finnish investors include Random Ventures; Angry Birds’ founder Peter Vesterbacka"
         }
       ]
     },
     {
-      "company_name": "Cowrie Pro, Inc.",
-      "core_product": "Full-service advisory firm providing tax compliance and entity structuring for decentralized protocols.",
-      "tech_stack": [
-        "blockchain analysis",
-        "on-chain reporting"
-      ],
-      "likely_bottleneck": "Scaling the delivery of customized regulatory compliance advice across many decentralized projects.",
-      "value_prop_pitch": "Hey Cowrie, you could streamline client onboarding and knowledge retrieval by building a Next.js portal that surfaces relevant compliance guidance instantly. Pair it with a vector semantic search layer to let your team query past advisory reports and blockchain analysis results in natural language.",
+      "company_name": "Atlas Machina Inc.",
+      "core_product": "An AI‑driven scheduling system that lets manufacturers adapt their plant operations using natural language inputs.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling the ingestion of heterogeneous plant data and delivering real‑time schedule updates.",
+      "value_prop_pitch": "I can build a Next.js front‑end that streams schedule queries to a vector‑based semantic search layer, letting you retrieve relevant constraints instantly. This will cut latency and let your planners get answers in seconds instead of minutes, freeing your backend to focus on optimization.",
       "is_relevant": true,
       "funding_stage": "seed",
-      "funding_amount": "$2.00M",
-      "hq": "Cheyenne, WY",
-      "website": "https://cowrie.io",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/",
-      "discovered_at": "2026-12-26T12:39:50+00:00",
+      "funding_amount": "$150K",
+      "hq": "San Francisco, CALIFORNIA",
+      "website": "https://atlasmachina.com",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/",
+      "discovered_at": "2026-12-28T15:52:16+00:00",
       "source": "edgar",
-      "score": 64,
+      "score": 61,
       "gaps": [
+        "tech stack",
         "investors",
         "email",
         "phone"
       ],
       "contact": {
-        "website": "https://cowrie.io",
+        "website": "https://atlasmachina.com",
         "emails": [],
         "phones": [],
-        "socials": {
-          "twitter": "https://x.com/cowrieio",
-          "linkedin": "https://www.linkedin.com/company/cowrieio",
-          "github": "https://github.com/cowrie-dev"
-        },
-        "contact_page": "",
+        "socials": {},
+        "contact_page": "https://atlasmachina.com/contact",
         "product_access": [],
         "pages_crawled": [
-          "https://cowrie.io/",
-          "https://cowrie.io/about"
+          "https://atlasmachina.com/",
+          "https://atlasmachina.com/about",
+          "https://atlasmachina.com/contact",
+          "https://atlasmachina.com/team/"
         ],
-        "enriched_at": "2026-12-26T12:40:24+00:00",
+        "enriched_at": "2026-12-28T15:53:16+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
-        "site_tech": [
-          {
-            "name": "Next.js",
-            "category": "framework"
-          },
-          {
-            "name": "React",
-            "category": "framework"
-          }
-        ]
+        "site_tech": []
       },
       "signals": [
         {
           "type": "funding",
           "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/",
+          "url": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/",
           "roles": [],
           "role_kinds": [],
-          "posted_at": "2026-12-23T15:54:15-05:00",
-          "seen_at": "2026-12-26T12:39:54+00:00"
+          "posted_at": "2026-12-23T18:21:28-05:00",
+          "seen_at": "2026-12-28T15:53:02+00:00"
         }
       ],
       "people": [
         {
-          "name": "William Porteous",
-          "role": "Director",
-          "org": "Cowrie Pro, Inc.",
-          "evidence": "William Porteous — Director",
+          "name": "James Kahmann",
+          "role": "CEO and co‑founder",
+          "org": "Atlas Machina Inc.",
+          "evidence": "CEO and co-founder",
+          "linkedin": "https://www.linkedin.com/in/jameskahmann/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/"
+        },
+        {
+          "name": "Sina Dibay",
+          "role": "CTO and co‑founder",
+          "org": "Atlas Machina Inc.",
+          "evidence": "CTO and co-founder",
+          "linkedin": "https://www.linkedin.com/in/sina-dibay-0a7a4536/",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "James Kahmann",
+          "rel": "founded",
+          "dst": "Atlas Machina Inc.",
+          "evidence": "CEO and co-founder"
+        },
+        {
+          "src": "Sina Dibay",
+          "rel": "cofounded",
+          "dst": "Atlas Machina Inc.",
+          "evidence": "CTO and co-founder"
+        }
+      ]
+    },
+    {
+      "company_name": "Vertical Future Inc.",
+      "core_product": "An AI platform that takes a video from first idea to finished cut using AI agents and expert oversight.",
+      "tech_stack": [
+        "AI models",
+        "video editing software",
+        "web platform"
+      ],
+      "likely_bottleneck": "Scaling the orchestration of multiple AI agents for video production while maintaining low latency and high quality.",
+      "value_prop_pitch": "You could wrap the entire AI orchestration layer in a Next.js front‑end that lazily loads each agent’s UI and caches results, dramatically reducing latency. Then add a vector‑based semantic search over generated cuts so editors can instantly retrieve the most promising scenes without manual sifting.",
+      "is_relevant": true,
+      "funding_stage": "pre-seed",
+      "funding_amount": "$300K",
+      "hq": "Sheboygan, Wisconsin",
+      "website": "https://verticalfuture.co",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/",
+      "discovered_at": "2026-12-28T15:52:16+00:00",
+      "source": "edgar",
+      "score": 70,
+      "gaps": [
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://verticalfuture.co",
+        "emails": [
+          {
+            "value": "yaeltamar@verticalfuture.co",
+            "kind": "person",
+            "source_url": "https://verticalfuture.co/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/microdra-ma"
+        },
+        "contact_page": "https://verticalfuture.co/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://verticalfuture.co/",
+          "https://verticalfuture.co/contact"
+        ],
+        "enriched_at": "2026-12-28T15:53:18+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-28T07:28:44-05:00",
+          "seen_at": "2026-12-28T15:53:02+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Yael Tsemach",
+          "role": "CEO",
+          "org": "Vertical Future Inc.",
+          "evidence": "Signed by Yael Tamar Tsemach, CEO.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "https://verticalfuture.co",
+          "link_source": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/"
+        }
+      ],
+      "edges": [
+        {
+          "src": "Yael Tsemach",
+          "rel": "founded",
+          "dst": "Vertical Future Inc.",
+          "evidence": "Signed by Yael Tamar Tsemach, CEO."
+        }
+      ]
+    },
+    {
+      "company_name": "Daydream",
+      "core_product": "An AI‑powered e‑commerce search engine that lets shoppers find products using natural language and image queries, starting with fashion.",
+      "tech_stack": [
+        "generative AI",
+        "machine learning",
+        "computer vision",
+        "off‑the‑shelf models",
+        "vector embeddings"
+      ],
+      "likely_bottleneck": "building and scaling a low‑latency vector‑search infrastructure for multimodal queries",
+      "value_prop_pitch": "You could replace your custom search layer with a Next.js front‑end backed by a managed vector‑semantic search service, cutting latency and dev effort dramatically. This lets your engineers focus on fine‑tuning models and UI rather than building distributed indexing pipelines.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$50M",
+      "hq": "",
+      "website": "https://daydream.ing/",
+      "source_url": "https://techcrunch.com/2024/06/20/former-stitch-fix-coo-julie-bornstein-secures-50m-to-build-a-new-age-e-commerce-search-engine/",
+      "discovered_at": "2026-12-28T15:52:16+00:00",
+      "source": "web",
+      "score": 72,
+      "gaps": [
+        "location",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://daydream.ing",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-28T15:53:38+00:00",
+        "status": "crawl_failed",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "web",
+          "url": "https://techcrunch.com/2024/06/20/former-stitch-fix-coo-julie-bornstein-secures-50m-to-build-a-new-age-e-commerce-search-engine/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "",
+          "seen_at": "2026-12-28T15:53:02+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Julie Bornstein",
+          "role": "Founder & CEO",
+          "org": "Daydream",
+          "evidence": "Founded by e‑commerce veteran Julie Bornstein",
+          "linkedin": "https://www.linkedin.com/in/juliebornstein",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": "search"
+        },
+        {
+          "name": "Matt Fisher",
+          "role": "Chief Technology Officer",
+          "org": "Daydream",
+          "evidence": "Daydream’s CTO is Matt Fisher, who led data and applied science at Microsoft",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -343,69 +399,161 @@
           "link_source": ""
         },
         {
-          "name": "David Kerr",
-          "role": "Chief Executive Officer",
-          "org": "Cowrie Pro, Inc.",
-          "evidence": "Signed by David Kerr, Chief Executive Officer.",
-          "linkedin": "https://www.linkedin.com/in/david-kerr-jd",
-          "twitter": "https://x.com/cowrieio",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/"
-        },
-        {
-          "name": "Justin Childres",
-          "role": "Executive Officer, Promoter",
-          "org": "Cowrie Pro, Inc.",
-          "evidence": "Justin Childres — Executive Officer, Promoter",
-          "linkedin": "https://www.linkedin.com/in/justin-childres-cpa-19187a75",
+          "name": "Lisa Green",
+          "role": "Chief Commercial Officer",
+          "org": "Daydream",
+          "evidence": "its chief commercial officer is Lisa Green, who has worked in tech, fashion and business development at Google, The Yes and Condé Nast",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://cowrie.io/about"
+          "link_source": ""
         },
         {
-          "name": "Kyle Thornton",
-          "role": "Executive Officer",
-          "org": "Cowrie Pro, Inc.",
-          "evidence": "Kyle Thornton — Executive Officer",
-          "linkedin": "https://www.linkedin.com/in/k-thornton",
-          "twitter": "https://x.com/_kylethornton_",
-          "github": "https://github.com/k-thornton",
-          "homepage": "",
-          "link_source": "https://cowrie.io/about"
-        },
-        {
-          "name": "Pil Gyu Jeong",
-          "role": "Executive Officer",
-          "org": "Cowrie Pro, Inc.",
-          "evidence": "Pil Gyu Jeong — Executive Officer",
-          "linkedin": "https://www.linkedin.com/in/pil-gyu-jeong-a51a9274",
+          "name": "Richard Kim",
+          "role": "Chief Strategy Officer",
+          "org": "Daydream",
+          "evidence": "its chief strategy officer is Richard Kim, who was the head of shopping strategy and operations at Pinterest",
+          "linkedin": "",
           "twitter": "",
           "github": "",
           "homepage": "",
-          "link_source": "https://cowrie.io/about"
+          "link_source": ""
         }
       ],
+      "edges": [
+        {
+          "src": "Julie Bornstein",
+          "rel": "founded",
+          "dst": "Daydream",
+          "evidence": "Founded by e‑commerce veteran Julie Bornstein"
+        },
+        {
+          "src": "Matt Fisher",
+          "rel": "works_at",
+          "dst": "Daydream",
+          "evidence": "Daydream’s CTO is Matt Fisher, who led data and applied science at Microsoft"
+        },
+        {
+          "src": "Lisa Green",
+          "rel": "works_at",
+          "dst": "Daydream",
+          "evidence": "its chief commercial officer is Lisa Green, who has worked in tech, fashion and business development at Google, The Yes and Condé Nast"
+        },
+        {
+          "src": "Richard Kim",
+          "rel": "works_at",
+          "dst": "Daydream",
+          "evidence": "its chief strategy officer is Richard Kim, who was the head of shopping strategy and operations at Pinterest"
+        },
+        {
+          "src": "Forerunner Ventures",
+          "rel": "invested_in",
+          "dst": "Daydream",
+          "evidence": "Forerunner Ventures ... co‑led the round"
+        },
+        {
+          "src": "Index Ventures",
+          "rel": "invested_in",
+          "dst": "Daydream",
+          "evidence": "Index Ventures ... co‑led the round"
+        },
+        {
+          "src": "Google Ventures",
+          "rel": "invested_in",
+          "dst": "Daydream",
+          "evidence": "participation from Google Ventures"
+        },
+        {
+          "src": "True Ventures",
+          "rel": "invested_in",
+          "dst": "Daydream",
+          "evidence": "participation from ... True Ventures"
+        }
+      ]
+    },
+    {
+      "company_name": "Crowdster",
+      "core_product": "A crowdlending platform that finances real estate developments by connecting developers with investors and offering AI‑driven credit assessment and compliance tools.",
+      "tech_stack": [
+        "AI",
+        "stablecoin",
+        "cloud"
+      ],
+      "likely_bottleneck": "Scaling the AI‑based credit assessment and compliance pipeline to handle pan‑European loan volumes.",
+      "value_prop_pitch": "I can refactor your AI credit‑scoring service into a Next.js front‑end with server‑side rendering to dramatically reduce latency for lenders and borrowers. Then I’ll integrate a vector‑semantic search layer so you can instantly retrieve comparable loan histories and compliance documents, keeping your pipeline fast as you scale across Europe.",
+      "is_relevant": true,
+      "funding_stage": "pre-Seed",
+      "funding_amount": "€1.68 million",
+      "hq": "Malmö, Sweden",
+      "website": "",
+      "source_url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+      "discovered_at": "2026-12-28T15:52:16+00:00",
+      "source": "rss",
+      "score": 34,
+      "gaps": [
+        "website",
+        "founder",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [],
+        "enriched_at": "2026-12-28T15:53:42+00:00",
+        "status": "no_website",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Mon, 28 Dec 2026 08:35:05 +0000",
+          "seen_at": "2026-12-28T15:53:02+00:00"
+        }
+      ],
+      "people": [],
       "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "Golden Analytics",
-        "score": 84,
-        "source": "web"
+        "company": "SomebodyMakeIt",
+        "score": 83,
+        "source": "rss"
       },
       {
-        "company": "StableBrowse",
-        "score": 79,
-        "source": "web"
-      },
-      {
-        "company": "Cowrie Pro, Inc.",
-        "score": 64,
+        "company": "Atlas Machina Inc.",
+        "score": 61,
         "source": "edgar"
+      },
+      {
+        "company": "Vertical Future Inc.",
+        "score": 70,
+        "source": "edgar"
+      },
+      {
+        "company": "Daydream",
+        "score": 72,
+        "source": "web"
+      },
+      {
+        "company": "Crowdster",
+        "score": 34,
+        "source": "rss"
       }
     ],
     "updated": []
