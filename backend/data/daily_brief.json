@@ -1,62 +1,392 @@
 {
-  "generated_at": "2026-12-28T15:53:42+00:00",
+  "generated_at": "2026-12-29T14:45:58+00:00",
   "findings": [
     {
-      "company_name": "SomebodyMakeIt",
-      "core_product": "An AI‑powered platform that connects brands with producers and sales partners for distributed production and licensing.",
-      "tech_stack": [
-        "AI",
-        "SaaS",
-        "Web"
-      ],
-      "likely_bottleneck": "Scaling the matching algorithm and data pipelines to handle thousands of brand‑producer connections efficiently.",
-      "value_prop_pitch": "I can help you accelerate your matching engine by rebuilding it with Next.js for a fast, SEO‑friendly UI and integrating a vector semantic search layer to instantly surface the best producers for each brand. This will cut latency, improve relevance, and let you scale to thousands of concurrent requests without overhauling your backend.",
+      "company_name": "Sablefell",
+      "core_product": "AI-powered defensive cyber models and a simulation platform for critical infrastructure operators, enterprises and governments",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling and maintaining high‑performance defensive AI models while providing fast, searchable insights to analysts",
+      "value_prop_pitch": "You can accelerate your threat detection UI by building a Next.js front‑end that queries a vector‑semantic search layer over your model outputs, letting analysts find relevant alerts instantly. This reduces the engineering load of building custom dashboards and speeds up incident response.",
       "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "€570K",
-      "hq": "Oslo, Norway",
-      "website": "https://www.somebodymakeit.com",
-      "source_url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
-      "discovered_at": "2026-12-28T15:52:16+00:00",
+      "funding_stage": "pre-seed",
+      "funding_amount": "$7M",
+      "hq": "United Kingdom",
+      "website": "https://sablefell.com",
+      "source_url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+      "discovered_at": "2026-12-29T14:44:18+00:00",
       "source": "rss",
-      "score": 83,
+      "score": 84,
       "gaps": [
+        "tech stack",
         "people profiles",
         "phone"
       ],
       "contact": {
-        "website": "https://www.somebodymakeit.com",
+        "website": "https://sablefell.com",
         "emails": [
           {
-            "value": "hello@somebodymakeit.com",
+            "value": "contact@sablefell.com",
             "kind": "general",
-            "source_url": "https://www.somebodymakeit.com/"
+            "source_url": "https://sablefell.com/"
           }
         ],
         "phones": [],
         "socials": {
-          "linkedin": "https://www.linkedin.com/company/somebodymakeit"
+          "linkedin": "https://www.linkedin.com/company/sablefell"
+        },
+        "contact_page": "https://sablefell.com/contact",
+        "product_access": [],
+        "pages_crawled": [
+          "https://sablefell.com/",
+          "https://sablefell.com/about",
+          "https://sablefell.com/contact",
+          "https://sablefell.com/team"
+        ],
+        "enriched_at": "2026-12-29T14:45:20+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Cloudflare",
+            "category": "hosting"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Fri, 18 Dec 2026 09:00:00 +0000",
+          "seen_at": "2026-12-29T14:45:18+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Daniel Pointon",
+          "role": "Founder",
+          "org": "Sablefell",
+          "evidence": "Founded by Daniel Pointon and Dr Felix Laumann",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Dr Felix Laumann",
+          "role": "Co‑founder",
+          "org": "Sablefell",
+          "evidence": "Founded by Daniel Pointon and Dr Felix Laumann",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "James Wise",
+          "role": "Partner",
+          "org": "Balderton",
+          "evidence": "James Wise, partner at Balderton, said: “Daniel and Felix bring experience from two sides of the problem...",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "Daniel Pointon",
+          "rel": "founded",
+          "dst": "Sablefell",
+          "evidence": "Founded by Daniel Pointon and Dr Felix Laumann"
+        },
+        {
+          "src": "Dr Felix Laumann",
+          "rel": "cofounded",
+          "dst": "Sablefell",
+          "evidence": "Founded by Daniel Pointon and Dr Felix Laumann"
+        },
+        {
+          "src": "Balderton",
+          "rel": "invested_in",
+          "dst": "Sablefell",
+          "evidence": "Balderton led the round, with participation from Revent, Seedcamp and Entrepreneurs First"
+        },
+        {
+          "src": "Revent",
+          "rel": "invested_in",
+          "dst": "Sablefell",
+          "evidence": "Balderton led the round, with participation from Revent, Seedcamp and Entrepreneurs First"
+        },
+        {
+          "src": "Seedcamp",
+          "rel": "invested_in",
+          "dst": "Sablefell",
+          "evidence": "Balderton led the round, with participation from Revent, Seedcamp and Entrepreneurs First"
+        },
+        {
+          "src": "Entrepreneurs First",
+          "rel": "invested_in",
+          "dst": "Sablefell",
+          "evidence": "Balderton led the round, with participation from Revent, Seedcamp and Entrepreneurs First"
+        },
+        {
+          "src": "James Wise",
+          "rel": "works_at",
+          "dst": "Balderton",
+          "evidence": "James Wise, partner at Balderton, said:"
+        }
+      ]
+    },
+    {
+      "company_name": "Ray Systems",
+      "core_product": "Uncrewed underwater vehicles powered by RayDrive propulsion and the NelsonOS autonomy software for maritime defence missions.",
+      "tech_stack": [
+        "NelsonOS",
+        "C++",
+        "Python"
+      ],
+      "likely_bottleneck": "Scaling the autonomous navigation software and efficiently searching large volumes of sensor and mission data.",
+      "value_prop_pitch": "We can refactor your NelsonOS backend with Next.js to serve a unified API layer, and integrate a vector semantic search to instantly retrieve sensor logs and mission data. This will cut your data latency and let your engineers focus on vehicle control rather than building search infrastructure.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "€299.4k",
+      "hq": "United Kingdom",
+      "website": "https://www.raysystems.com",
+      "source_url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+      "discovered_at": "2026-12-29T14:44:18+00:00",
+      "source": "rss",
+      "score": 59,
+      "gaps": [
+        "founder",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.raysystems.com",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "https://raysystems.com/contact/",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.raysystems.com/",
+          "https://raysystems.com/contact/"
+        ],
+        "enriched_at": "2026-12-29T14:45:33+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Google Analytics",
+            "category": "analytics"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Tue, 29 Dec 2026 07:46:58 +0000",
+          "seen_at": "2026-12-29T14:45:18+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jim Mellon",
+          "role": "Non-Executive Chair of SEED Innovations",
+          "org": "SEED Innovations",
+          "evidence": "Jim Mellon, the Non-Executive Chair of SEED Innovations, is also contributing €120k (£100k) through his company, Galloway Limited",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": [
+        {
+          "src": "SEED Innovations",
+          "rel": "invested_in",
+          "dst": "Ray Systems",
+          "evidence": "SEED Innovations as part of a funding round targeting €2.4 million"
+        },
+        {
+          "src": "Twelve Below",
+          "rel": "invested_in",
+          "dst": "Ray Systems",
+          "evidence": "Venture capital firms Twelve Below and blisce led the SAFE"
+        },
+        {
+          "src": "blisce",
+          "rel": "invested_in",
+          "dst": "Ray Systems",
+          "evidence": "Venture capital firms Twelve Below and blisce led the SAFE"
+        },
+        {
+          "src": "Jim Mellon",
+          "rel": "invested_in",
+          "dst": "Ray Systems",
+          "evidence": "Jim Mellon, the Non-Executive Chair of SEED Innovations, is also contributing €120k (£100k) through his company, Galloway Limited"
+        }
+      ]
+    },
+    {
+      "company_name": "XIOS/3",
+      "core_product": "A Claude‑integrated studio that lets developers generate, secure, maintain and scale apps from prompts using a compact low‑token AI output format",
+      "tech_stack": [
+        "Anthropic Claude",
+        "Device Edge Computing runtime",
+        "CloudBackend"
+      ],
+      "likely_bottleneck": "Ensuring low‑latency, high‑throughput execution of the distributed edge runtime as app usage scales",
+      "value_prop_pitch": "I can refactor your edge runtime to run on a Next.js serverless layer backed by vector semantic search, giving you instant, low‑latency code retrieval across distributed nodes. This will cut down latency spikes and simplify scaling while keeping your AI‑generated apps secure and maintainable.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "€12M",
+      "hq": "Sweden",
+      "website": "https://xios3.com",
+      "source_url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+      "discovered_at": "2026-12-29T14:44:18+00:00",
+      "source": "rss",
+      "score": 68,
+      "gaps": [
+        "people profiles",
+        "investors",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://xios3.com",
+        "emails": [
+          {
+            "value": "hello@xios3.com",
+            "kind": "general",
+            "source_url": "https://xios3.com/"
+          }
+        ],
+        "phones": [],
+        "socials": {
+          "linkedin": "https://www.linkedin.com/company/xios3",
+          "twitter": "https://x.com/XIOS3"
         },
         "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://xios3.com/"
+        ],
+        "enriched_at": "2026-12-29T14:45:36+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": []
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "rss",
+          "url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "Fri, 18 Dec 2026 09:54:08 +0000",
+          "seen_at": "2026-12-29T14:45:18+00:00"
+        }
+      ],
+      "people": [
+        {
+          "name": "Karl Hyltberg",
+          "role": "CEO, XIOS/3 AB",
+          "org": "XIOS/3",
+          "evidence": "\"AI is now creating software at an unparalleled speed...\" said Karl Hyltberg, CEO, XIOS/3 AB.",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        },
+        {
+          "name": "Daniel Arthursson",
+          "role": "Chairman, Xcerion",
+          "org": "Xcerion",
+          "evidence": "\"The AI output format for apps is the new frontier...\" said Daniel Arthursson, Chairman, Xcerion",
+          "linkedin": "",
+          "twitter": "",
+          "github": "",
+          "homepage": "",
+          "link_source": ""
+        }
+      ],
+      "edges": []
+    },
+    {
+      "company_name": "Vectara",
+      "core_product": "Vectara is an end-to-end retrieval‑augmented generation‑as‑a‑service (RAGaaS) platform that lets product builders embed generative AI features into their applications without training on their own data.",
+      "tech_stack": [
+        "retrieval augmented generation",
+        "large language model",
+        "hybrid search"
+      ],
+      "likely_bottleneck": "Scaling low‑latency semantic search over massive vector indexes as usage grows",
+      "value_prop_pitch": "I can integrate Next.js with a vector‑semantic search layer to give you instant, cache‑friendly query responses while keeping the UI ultra‑responsive. This will eliminate latency bottlenecks and let your RAGaaS platform scale smoothly as traffic spikes.",
+      "is_relevant": true,
+      "funding_stage": "Series A",
+      "funding_amount": "$25.0M",
+      "hq": "Palo Alto, CA",
+      "website": "https://www.vectara.com",
+      "source_url": "https://www.thesaasnews.com/news/vectara-secures-25-million-in-series-a/",
+      "discovered_at": "2026-12-29T14:44:18+00:00",
+      "source": "web",
+      "score": 63,
+      "gaps": [
+        "founder",
+        "people profiles",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.vectara.com",
+        "emails": [],
+        "phones": [],
+        "socials": {
+          "twitter": "https://x.com/vectara",
+          "linkedin": "https://www.linkedin.com/company/vectara",
+          "github": "https://github.com/vectara"
+        },
+        "contact_page": "https://www.vectara.com/contact-us",
         "product_access": [
           {
+            "label": "Docs",
+            "url": "https://docs.vectara.com/"
+          },
+          {
+            "label": "Demo apps",
+            "url": "https://www.vectara.com/demos"
+          },
+          {
             "label": "Pricing",
-            "url": "https://www.somebodymakeit.com/pricing"
+            "url": "https://www.vectara.com/pricing"
           },
           {
-            "label": "Sign up",
-            "url": "https://www.somebodymakeit.com/signup?from=home"
-          },
-          {
-            "label": "Sign up",
-            "url": "https://www.somebodymakeit.com/signup?from=about"
+            "label": "Docs",
+            "url": "https://docs.vectara.com"
           }
         ],
         "pages_crawled": [
-          "https://www.somebodymakeit.com/",
-          "https://www.somebodymakeit.com/about"
+          "https://www.vectara.com/",
+          "https://www.vectara.com/company/about-us",
+          "https://www.vectara.com/contact-us"
         ],
-        "enriched_at": "2026-12-28T15:53:07+00:00",
+        "enriched_at": "2026-12-29T14:45:47+00:00",
         "status": "ok",
         "attempts": 0,
         "last_attempt": "",
@@ -66,12 +396,12 @@
             "category": "framework"
           },
           {
-            "name": "Google Analytics",
-            "category": "analytics"
+            "name": "HubSpot",
+            "category": "marketing"
           },
           {
-            "name": "Supabase",
-            "category": "backend"
+            "name": "Greenhouse",
+            "category": "hiring"
           },
           {
             "name": "React",
@@ -82,338 +412,151 @@
       "signals": [
         {
           "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Mon, 28 Dec 2026 07:35:54 +0000",
-          "seen_at": "2026-12-28T15:53:02+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Tonje Brattås",
-          "role": "Co‑founder & CEO",
-          "org": "SomebodyMakeIt",
-          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Weronika Budnik",
-          "role": "Co‑founder",
-          "org": "SomebodyMakeIt",
-          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Peter Vesterbacka",
-          "role": "Investor",
-          "org": "",
-          "evidence": "Angry Birds’ founder Peter Vesterbacka",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        }
-      ],
-      "edges": [
-        {
-          "src": "Tonje Brattås",
-          "rel": "founded",
-          "dst": "SomebodyMakeIt",
-          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik"
-        },
-        {
-          "src": "Weronika Budnik",
-          "rel": "cofounded",
-          "dst": "SomebodyMakeIt",
-          "evidence": "Founded in 2025 by Tonje Brattås and Weronika Budnik"
-        },
-        {
-          "src": "Peter Vesterbacka",
-          "rel": "invested_in",
-          "dst": "SomebodyMakeIt",
-          "evidence": "Angry Birds’ founder Peter Vesterbacka"
-        },
-        {
-          "src": "Random Ventures",
-          "rel": "invested_in",
-          "dst": "SomebodyMakeIt",
-          "evidence": "Finnish investors include Random Ventures; Angry Birds’ founder Peter Vesterbacka"
-        }
-      ]
-    },
-    {
-      "company_name": "Atlas Machina Inc.",
-      "core_product": "An AI‑driven scheduling system that lets manufacturers adapt their plant operations using natural language inputs.",
-      "tech_stack": [],
-      "likely_bottleneck": "Scaling the ingestion of heterogeneous plant data and delivering real‑time schedule updates.",
-      "value_prop_pitch": "I can build a Next.js front‑end that streams schedule queries to a vector‑based semantic search layer, letting you retrieve relevant constraints instantly. This will cut latency and let your planners get answers in seconds instead of minutes, freeing your backend to focus on optimization.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$150K",
-      "hq": "San Francisco, CALIFORNIA",
-      "website": "https://atlasmachina.com",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/",
-      "discovered_at": "2026-12-28T15:52:16+00:00",
-      "source": "edgar",
-      "score": 61,
-      "gaps": [
-        "tech stack",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://atlasmachina.com",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "https://atlasmachina.com/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://atlasmachina.com/",
-          "https://atlasmachina.com/about",
-          "https://atlasmachina.com/contact",
-          "https://atlasmachina.com/team/"
-        ],
-        "enriched_at": "2026-12-28T15:53:16+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-23T18:21:28-05:00",
-          "seen_at": "2026-12-28T15:53:02+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "James Kahmann",
-          "role": "CEO and co‑founder",
-          "org": "Atlas Machina Inc.",
-          "evidence": "CEO and co-founder",
-          "linkedin": "https://www.linkedin.com/in/jameskahmann/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/"
-        },
-        {
-          "name": "Sina Dibay",
-          "role": "CTO and co‑founder",
-          "org": "Atlas Machina Inc.",
-          "evidence": "CTO and co-founder",
-          "linkedin": "https://www.linkedin.com/in/sina-dibay-0a7a4536/",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "James Kahmann",
-          "rel": "founded",
-          "dst": "Atlas Machina Inc.",
-          "evidence": "CEO and co-founder"
-        },
-        {
-          "src": "Sina Dibay",
-          "rel": "cofounded",
-          "dst": "Atlas Machina Inc.",
-          "evidence": "CTO and co-founder"
-        }
-      ]
-    },
-    {
-      "company_name": "Vertical Future Inc.",
-      "core_product": "An AI platform that takes a video from first idea to finished cut using AI agents and expert oversight.",
-      "tech_stack": [
-        "AI models",
-        "video editing software",
-        "web platform"
-      ],
-      "likely_bottleneck": "Scaling the orchestration of multiple AI agents for video production while maintaining low latency and high quality.",
-      "value_prop_pitch": "You could wrap the entire AI orchestration layer in a Next.js front‑end that lazily loads each agent’s UI and caches results, dramatically reducing latency. Then add a vector‑based semantic search over generated cuts so editors can instantly retrieve the most promising scenes without manual sifting.",
-      "is_relevant": true,
-      "funding_stage": "pre-seed",
-      "funding_amount": "$300K",
-      "hq": "Sheboygan, Wisconsin",
-      "website": "https://verticalfuture.co",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/",
-      "discovered_at": "2026-12-28T15:52:16+00:00",
-      "source": "edgar",
-      "score": 70,
-      "gaps": [
-        "people profiles",
-        "investors",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://verticalfuture.co",
-        "emails": [
-          {
-            "value": "yaeltamar@verticalfuture.co",
-            "kind": "person",
-            "source_url": "https://verticalfuture.co/"
-          }
-        ],
-        "phones": [],
-        "socials": {
-          "linkedin": "https://www.linkedin.com/company/microdra-ma"
-        },
-        "contact_page": "https://verticalfuture.co/contact",
-        "product_access": [],
-        "pages_crawled": [
-          "https://verticalfuture.co/",
-          "https://verticalfuture.co/contact"
-        ],
-        "enriched_at": "2026-12-28T15:53:18+00:00",
-        "status": "ok",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "edgar",
-          "url": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "2026-12-28T07:28:44-05:00",
-          "seen_at": "2026-12-28T15:53:02+00:00"
-        }
-      ],
-      "people": [
-        {
-          "name": "Yael Tsemach",
-          "role": "CEO",
-          "org": "Vertical Future Inc.",
-          "evidence": "Signed by Yael Tamar Tsemach, CEO.",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "https://verticalfuture.co",
-          "link_source": "https://www.sec.gov/Archives/edgar/data/2171989/000217198926000001/"
-        }
-      ],
-      "edges": [
-        {
-          "src": "Yael Tsemach",
-          "rel": "founded",
-          "dst": "Vertical Future Inc.",
-          "evidence": "Signed by Yael Tamar Tsemach, CEO."
-        }
-      ]
-    },
-    {
-      "company_name": "Daydream",
-      "core_product": "An AI‑powered e‑commerce search engine that lets shoppers find products using natural language and image queries, starting with fashion.",
-      "tech_stack": [
-        "generative AI",
-        "machine learning",
-        "computer vision",
-        "off‑the‑shelf models",
-        "vector embeddings"
-      ],
-      "likely_bottleneck": "building and scaling a low‑latency vector‑search infrastructure for multimodal queries",
-      "value_prop_pitch": "You could replace your custom search layer with a Next.js front‑end backed by a managed vector‑semantic search service, cutting latency and dev effort dramatically. This lets your engineers focus on fine‑tuning models and UI rather than building distributed indexing pipelines.",
-      "is_relevant": true,
-      "funding_stage": "seed",
-      "funding_amount": "$50M",
-      "hq": "",
-      "website": "https://daydream.ing/",
-      "source_url": "https://techcrunch.com/2024/06/20/former-stitch-fix-coo-julie-bornstein-secures-50m-to-build-a-new-age-e-commerce-search-engine/",
-      "discovered_at": "2026-12-28T15:52:16+00:00",
-      "source": "web",
-      "score": 72,
-      "gaps": [
-        "location",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "https://daydream.ing",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-28T15:53:38+00:00",
-        "status": "crawl_failed",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
           "source": "web",
-          "url": "https://techcrunch.com/2024/06/20/former-stitch-fix-coo-julie-bornstein-secures-50m-to-build-a-new-age-e-commerce-search-engine/",
+          "url": "https://www.thesaasnews.com/news/vectara-secures-25-million-in-series-a/",
           "roles": [],
           "role_kinds": [],
           "posted_at": "",
-          "seen_at": "2026-12-28T15:53:02+00:00"
+          "seen_at": "2026-12-29T14:45:18+00:00"
+        },
+        {
+          "type": "hiring",
+          "source": "greenhouse",
+          "url": "https://boards.greenhouse.io/vectara",
+          "roles": [
+            "Account Executive ( AE)",
+            "Senior Product Manager",
+            "Senior/Staff Software Engineer",
+            "Senior/Staff Software Engineer"
+          ],
+          "role_kinds": [
+            "sales",
+            "product",
+            "eng"
+          ],
+          "posted_at": "2026-12-16T17:36:17-05:00",
+          "seen_at": "2026-12-29T14:45:48+00:00"
+        }
+      ],
+      "people": [],
+      "edges": [
+        {
+          "src": "FPV Ventures",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "The round was led by FPV Ventures and Race Capital"
+        },
+        {
+          "src": "Race Capital",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "The round was led by FPV Ventures and Race Capital"
+        },
+        {
+          "src": "Alumni Ventures",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        },
+        {
+          "src": "WVV Capital",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        },
+        {
+          "src": "Samsung Next",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        },
+        {
+          "src": "Fusion Fund",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        },
+        {
+          "src": "Green Sands Equity",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        },
+        {
+          "src": "Mack Ventures",
+          "rel": "invested_in",
+          "dst": "Vectara",
+          "evidence": "participation from Alumni Ventures, WVV Capital, Samsung Next, Fusion Fund, Green Sands Equity, and Mack Ventures"
+        }
+      ]
+    },
+    {
+      "company_name": "withCORI, Inc.",
+      "core_product": "An AI coaching assistant that interacts via voice or text to help clients and coaches manage workouts between sessions.",
+      "tech_stack": [],
+      "likely_bottleneck": "Scaling real‑time voice and natural‑language processing for many concurrent users.",
+      "value_prop_pitch": "You could offload the heavy lifting to a Next.js front‑end that streams user queries to a vector‑based semantic search layer, dramatically cutting latency. That way your AI coach stays responsive even as you scale to thousands of simultaneous workouts.",
+      "is_relevant": true,
+      "funding_stage": "seed",
+      "funding_amount": "$5.00M",
+      "hq": "Boston, MASSACHUSETTS",
+      "website": "https://www.withcori.com",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2172130/000217213026000001/",
+      "discovered_at": "2026-12-29T14:44:18+00:00",
+      "source": "edgar",
+      "score": 47,
+      "gaps": [
+        "tech stack",
+        "people profiles",
+        "investors",
+        "email",
+        "phone"
+      ],
+      "contact": {
+        "website": "https://www.withcori.com",
+        "emails": [],
+        "phones": [],
+        "socials": {},
+        "contact_page": "",
+        "product_access": [],
+        "pages_crawled": [
+          "https://www.withcori.com/",
+          "https://www.withcori.com/signin?next=%2Fabout",
+          "https://www.withcori.com/signin?next=%2Fcontact",
+          "https://www.withcori.com/signin?next=%2Fteam"
+        ],
+        "enriched_at": "2026-12-29T14:45:50+00:00",
+        "status": "ok",
+        "attempts": 0,
+        "last_attempt": "",
+        "site_tech": [
+          {
+            "name": "Next.js",
+            "category": "framework"
+          },
+          {
+            "name": "React",
+            "category": "framework"
+          }
+        ]
+      },
+      "signals": [
+        {
+          "type": "funding",
+          "source": "edgar",
+          "url": "https://www.sec.gov/Archives/edgar/data/2172130/000217213026000001/",
+          "roles": [],
+          "role_kinds": [],
+          "posted_at": "2026-12-28T21:37:40-05:00",
+          "seen_at": "2026-12-29T14:45:18+00:00"
         }
       ],
       "people": [
         {
-          "name": "Julie Bornstein",
-          "role": "Founder & CEO",
-          "org": "Daydream",
-          "evidence": "Founded by e‑commerce veteran Julie Bornstein",
-          "linkedin": "https://www.linkedin.com/in/juliebornstein",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": "search"
-        },
-        {
-          "name": "Matt Fisher",
-          "role": "Chief Technology Officer",
-          "org": "Daydream",
-          "evidence": "Daydream’s CTO is Matt Fisher, who led data and applied science at Microsoft",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Lisa Green",
-          "role": "Chief Commercial Officer",
-          "org": "Daydream",
-          "evidence": "its chief commercial officer is Lisa Green, who has worked in tech, fashion and business development at Google, The Yes and Condé Nast",
-          "linkedin": "",
-          "twitter": "",
-          "github": "",
-          "homepage": "",
-          "link_source": ""
-        },
-        {
-          "name": "Richard Kim",
-          "role": "Chief Strategy Officer",
-          "org": "Daydream",
-          "evidence": "its chief strategy officer is Richard Kim, who was the head of shopping strategy and operations at Pinterest",
+          "name": "Christopher White Jr.",
+          "role": "President, Executive Officer, Director, Promoter",
+          "org": "withCORI, Inc.",
+          "evidence": "Signed by Christopher White Jr., President.",
           "linkedin": "",
           "twitter": "",
           "github": "",
@@ -423,137 +566,40 @@
       ],
       "edges": [
         {
-          "src": "Julie Bornstein",
-          "rel": "founded",
-          "dst": "Daydream",
-          "evidence": "Founded by e‑commerce veteran Julie Bornstein"
-        },
-        {
-          "src": "Matt Fisher",
+          "src": "Christopher White Jr.",
           "rel": "works_at",
-          "dst": "Daydream",
-          "evidence": "Daydream’s CTO is Matt Fisher, who led data and applied science at Microsoft"
-        },
-        {
-          "src": "Lisa Green",
-          "rel": "works_at",
-          "dst": "Daydream",
-          "evidence": "its chief commercial officer is Lisa Green, who has worked in tech, fashion and business development at Google, The Yes and Condé Nast"
-        },
-        {
-          "src": "Richard Kim",
-          "rel": "works_at",
-          "dst": "Daydream",
-          "evidence": "its chief strategy officer is Richard Kim, who was the head of shopping strategy and operations at Pinterest"
-        },
-        {
-          "src": "Forerunner Ventures",
-          "rel": "invested_in",
-          "dst": "Daydream",
-          "evidence": "Forerunner Ventures ... co‑led the round"
-        },
-        {
-          "src": "Index Ventures",
-          "rel": "invested_in",
-          "dst": "Daydream",
-          "evidence": "Index Ventures ... co‑led the round"
-        },
-        {
-          "src": "Google Ventures",
-          "rel": "invested_in",
-          "dst": "Daydream",
-          "evidence": "participation from Google Ventures"
-        },
-        {
-          "src": "True Ventures",
-          "rel": "invested_in",
-          "dst": "Daydream",
-          "evidence": "participation from ... True Ventures"
+          "dst": "withCORI, Inc.",
+          "evidence": "Signed by Christopher White Jr., President."
         }
       ]
-    },
-    {
-      "company_name": "Crowdster",
-      "core_product": "A crowdlending platform that finances real estate developments by connecting developers with investors and offering AI‑driven credit assessment and compliance tools.",
-      "tech_stack": [
-        "AI",
-        "stablecoin",
-        "cloud"
-      ],
-      "likely_bottleneck": "Scaling the AI‑based credit assessment and compliance pipeline to handle pan‑European loan volumes.",
-      "value_prop_pitch": "I can refactor your AI credit‑scoring service into a Next.js front‑end with server‑side rendering to dramatically reduce latency for lenders and borrowers. Then I’ll integrate a vector‑semantic search layer so you can instantly retrieve comparable loan histories and compliance documents, keeping your pipeline fast as you scale across Europe.",
-      "is_relevant": true,
-      "funding_stage": "pre-Seed",
-      "funding_amount": "€1.68 million",
-      "hq": "Malmö, Sweden",
-      "website": "",
-      "source_url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
-      "discovered_at": "2026-12-28T15:52:16+00:00",
-      "source": "rss",
-      "score": 34,
-      "gaps": [
-        "website",
-        "founder",
-        "people profiles",
-        "investors",
-        "email",
-        "phone"
-      ],
-      "contact": {
-        "website": "",
-        "emails": [],
-        "phones": [],
-        "socials": {},
-        "contact_page": "",
-        "product_access": [],
-        "pages_crawled": [],
-        "enriched_at": "2026-12-28T15:53:42+00:00",
-        "status": "no_website",
-        "attempts": 0,
-        "last_attempt": "",
-        "site_tech": []
-      },
-      "signals": [
-        {
-          "type": "funding",
-          "source": "rss",
-          "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
-          "roles": [],
-          "role_kinds": [],
-          "posted_at": "Mon, 28 Dec 2026 08:35:05 +0000",
-          "seen_at": "2026-12-28T15:53:02+00:00"
-        }
-      ],
-      "people": [],
-      "edges": []
     }
   ],
   "diff": {
     "added": [
       {
-        "company": "SomebodyMakeIt",
-        "score": 83,
+        "company": "Sablefell",
+        "score": 84,
         "source": "rss"
       },
       {
-        "company": "Atlas Machina Inc.",
-        "score": 61,
-        "source": "edgar"
+        "company": "Ray Systems",
+        "score": 59,
+        "source": "rss"
       },
       {
-        "company": "Vertical Future Inc.",
-        "score": 70,
-        "source": "edgar"
+        "company": "XIOS/3",
+        "score": 68,
+        "source": "rss"
       },
       {
-        "company": "Daydream",
-        "score": 72,
+        "company": "Vectara",
+        "score": 63,
         "source": "web"
       },
       {
-        "company": "Crowdster",
-        "score": 34,
-        "source": "rss"
+        "company": "withCORI, Inc.",
+        "score": 47,
+        "source": "edgar"
       }
     ],
     "updated": []
