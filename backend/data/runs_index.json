@@ -2147,6 +2147,34 @@
         "only 1 valid startups (< 3)",
         "only 1 discovery sources produced valid startups (< 2)"
       ]
+    },
+    {
+      "run_id": "20261231T140241Z",
+      "started_at": "2026-12-31T14:02:41+00:00",
+      "duration_s": 208.2,
+      "passed": false,
+      "status": "failed",
+      "funnel": {
+        "candidates": 192,
+        "selected": 5,
+        "crawled": 3,
+        "extracted": 3,
+        "relevant": 3,
+        "valid": 3
+      },
+      "tokens": 11532,
+      "token_budget": 400000,
+      "sources": {
+        "yc": 12,
+        "rss": 20,
+        "hiring": 120,
+        "edgar": 4,
+        "hn": 36,
+        "web": 0
+      },
+      "failures": [
+        "only 1 discovery sources produced valid startups (< 2)"
+      ]
     }
   ]
 }
