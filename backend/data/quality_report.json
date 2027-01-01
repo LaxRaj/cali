@@ -1,31 +1,33 @@
 {
-  "generated_at": "2026-12-31T14:06:03+00:00",
-  "candidates": 192,
+  "generated_at": "2027-01-01T14:43:18+00:00",
+  "candidates": 212,
   "crawled": 3,
   "extracted": 3,
-  "relevant": 3,
-  "valid": 3,
+  "relevant": 2,
+  "valid": 2,
   "sources": {
-    "rss": 3
+    "rss": 1,
+    "web": 1
   },
-  "people": 11,
-  "edges": 19,
+  "people": 4,
+  "edges": 5,
   "dropped_ungrounded": 3,
   "gated": 0,
   "quota_exhausted": false,
-  "enriched": 1,
-  "with_website": 1,
-  "with_email": 1,
-  "with_phone": 0,
-  "people_linked": 0,
-  "avg_score": 70.3,
+  "enriched": 2,
+  "with_website": 2,
+  "with_email": 2,
+  "with_phone": 2,
+  "people_linked": 3,
+  "avg_score": 79.5,
   "qualified": 1,
-  "avg_qualified_score": 81.0,
+  "avg_qualified_score": 97.0,
   "issues": {
-    "warn: empty tech_stack": 2
+    "warn: empty tech_stack": 1,
+    "not a relevant startup page": 1
   },
   "failures": [
-    "only 1 discovery sources produced valid startups (< 2)"
+    "only 2 valid startups (< 3)"
   ],
   "passed": false,
   "deferred_urls": [],

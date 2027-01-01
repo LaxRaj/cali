@@ -2175,6 +2175,34 @@
       "failures": [
         "only 1 discovery sources produced valid startups (< 2)"
       ]
+    },
+    {
+      "run_id": "20270101T144211Z",
+      "started_at": "2027-01-01T14:42:11+00:00",
+      "duration_s": 74.8,
+      "passed": false,
+      "status": "failed",
+      "funnel": {
+        "candidates": 212,
+        "selected": 5,
+        "crawled": 3,
+        "extracted": 3,
+        "relevant": 2,
+        "valid": 2
+      },
+      "tokens": 11191,
+      "token_budget": 400000,
+      "sources": {
+        "yc": 12,
+        "rss": 21,
+        "hiring": 120,
+        "edgar": 7,
+        "hn": 34,
+        "web": 18
+      },
+      "failures": [
+        "only 2 valid startups (< 3)"
+      ]
     }
   ]
 }
